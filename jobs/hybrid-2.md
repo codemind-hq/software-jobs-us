@@ -4,10 +4,12 @@
 
 Hybrid jobs in the US, newest first.
 
-543 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+545 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Sr. Embedded Software Engineer**<br>Medtronic<br>C, Python, RTOS, TCP/IP | Lafayette, CO · Hybrid | $151K–$187K | 1d | [Details & Match](https://jobs.codemind.site/jobs/sr-embedded-software-engineer-medtronic-6b111f3169994ef38908b5f2?utm_source=github-software-us)<br>[Apply Directly](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Lafayette-Colorado-United-States-of-America/Sr-Embedded-Software-Engineer_R82530-1) |
+| **Senior Software Engineer (AI, Node, AWS)**<br>Travelers<br>AWS, Azure, REST, GraphQL | Hartford, CT · Hybrid | $143K–$236K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ai-node-aws-travelers-6b126ee42ecacd37dc65d252?utm_source=github-software-us)<br>[Apply Directly](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Senior-Software-Engineer--AI--Node--AWS-_R-53858) |
 | **Principal, Quality Assurance Architect**<br>Theocc<br>Selenium, Cucumber, CI/CD, SQL Server | Chicago, IL · Hybrid | $153K–$262K | 1d | [Details & Match](https://jobs.codemind.site/jobs/principal-quality-assurance-architect-theocc-6b126ecc2ecacd37dc65d165?utm_source=github-software-us)<br>[Apply Directly](https://theocc.wd5.myworkdayjobs.com/careers/job/Chicago---125-S-Franklin/Principal--Quality-Assurance-Architect_REQ-4898-1) |
 | **AI Engineer**<br>Soterahealth<br>Power Automate, Azure | Broadview Heights · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-soterahealth-6b1266f52ecacd37dc65a7c3?utm_source=github-software-us)<br>[Apply Directly](https://soterahealth.wd501.myworkdayjobs.com/External/job/Broadview-Heights/AI-Engineer_R-2026-1215) |
 | **Penetration Tester**<br>Northwestern Mutual<br>AWS, Azure, Docker, Kubernetes | Milwaukee · Hybrid | $108K–$162K | 1d | [Details & Match](https://jobs.codemind.site/jobs/penetration-tester-northwestern-mutual-6b1266782ecacd37dc65a322?utm_source=github-software-us)<br>[Apply Directly](https://northwesternmutual.wd5.myworkdayjobs.com/CORPORATE-CAREERS/job/Milwaukee-WI-Corporate/Penetration-Tester_JR-46507-1) |
@@ -106,12 +108,10 @@ Hybrid jobs in the US, newest first.
 | **Software Engineering - Professional 3**<br>Omnissa<br>Java, Python, Machine Learning | CA · Hybrid | $151K–$251K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineering-professional-3-omnissa-6b106aea69994ef38903fdf5?utm_source=github-software-us)<br>[Apply Directly](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-3_R-102564) |
 | **Software Engineering - Professional 5**<br>Omnissa<br>Distributed Systems, C#, C++, Java | CA · Hybrid | $206K–$343K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineering-professional-5-omnissa-6b106aea69994ef38903fe01?utm_source=github-software-us)<br>[Apply Directly](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-5_R-102561) |
 | **Software Developer III**<br>ACV Auctions<br>Python, FastAPI, pytest, PostgreSQL | Buffalo, NY · Hybrid | $115K–$150K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-developer-iii-acv-auctions-6b11bbb62ecacd37dc614633?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/acv/CANDIDATEPORTAL/jobs/41456/apply) |
-| **Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel**<br>Comcast Advertising<br>AWS, Kubernetes, Docker, Terraform | Reston, VA · Hybrid | $94K–$141K | 1d | [Details & Match](https://jobs.codemind.site/jobs/site-reliability-engineer-infrastructure-reston-va-hybrid-freewheel-comcast-adve-6b10611969994ef38903b786?utm_source=github-software-us)<br>[Apply Directly](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Site-Reliability-Engineer---Infrastructure----Reston--VA-Hybrid--FreeWheel_R449910) |
-| **Forward Deployed Engineer**<br>Ford Model-e U.S.<br>Python, API, Data Pipelines, GCP | Dearborn, MI · Hybrid | $68K–$193K | 1d | [Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-ford-model-e-u-s-6b10658f69994ef38903d8b5?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Ford-Model-e/job/74420) |
 
 [← Previous](hybrid.md) · Page 2 of 6 · [Next →](hybrid-3.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

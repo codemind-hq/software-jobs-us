@@ -4,10 +4,12 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-852 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+854 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Computational Engineer**<br>Brewer Science<br>Ansys, Python, MATLAB, Tableau | Rolla, MO · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/computational-engineer-brewer-science-6b0f151a254fdccafc507393?utm_source=github-software-us)<br>[Apply Directly](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7883a8a1f5f44e01a23238ff1370c7) |
+| **Automation Programmer**<br>Health Care Service<br>SQL, C++, C#, Microsoft Access | Remote (US) | $70K–$126K | 2d | [Details & Match](https://jobs.codemind.site/jobs/automation-programmer-remote-health-care-service-corporation-6b0ee9c6254fdccafc4f270f?utm_source=github-software-us)<br>[Apply Directly](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/National-Remote/Automation-Programmer--REMOTE-_R0049300) |
 | **Angular Developer**<br>Endava<br>TypeScript, RXJS, HTML, CSS | Remote (US) | $100K–$170K | 2d | [Details & Match](https://jobs.codemind.site/jobs/angular-developer-endava-6b0ef623254fdccafc4f7ea3?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/Endava/744000164580608-angular-developer?oga=true) |
 | **AI Developer**<br>CareSource<br>Python, TensorFlow, PyTorch, scikit-learn | Remote (US) | $94K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/ai-developer-caresource-6b0f1b08254fdccafc50980e?utm_source=github-software-us)<br>[Apply Directly](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Developer_R12673-1) |
 | **AI Infrastructure Architect**<br>Healthfirst<br>AI Infrastructure Architect role at Healthfirst in a hybrid Florida position. | FL · Hybrid | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/ai-infrastructure-architect-healthfirst-6b0ede36254fdccafc4eb56f?utm_source=github-software-us)<br>[Apply Directly](https://healthfirst.wd1.myworkdayjobs.com/healthfirst/job/Hybrid---FL/AI-Infrastructure-Architect_R022152) |
@@ -106,12 +108,10 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 | **SAP GTS ABAP Developer**<br>RTX<br>ABAP | Remote (US) | $87K–$165K | 3d | [Details & Match](https://jobs.codemind.site/jobs/sap-gts-abap-developer-rtx-6b0f2147254fdccafc50cb6b?utm_source=github-software-us)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-REMOTE/SAP-GTS-ABAP-Developer_01889418) |
 | **Deployment Engineer**<br>ManTech<br>Active Directory, DNS, PKI, VMware | VA · On-site | $92K–$154K | 3d | [Details & Match](https://jobs.codemind.site/jobs/deployment-engineer-mantech-6b0f46b6254fdccafc52097a?utm_source=github-software-us)<br>[Apply Directly](https://careers.mantech.com/en_US/careers/JobDetail/Deployment-Engineer/67342) |
 | **Software Engineer, Full-Stack – Platform**<br>SmithRx<br>Go, Java, JavaScript, React | Remote (US) | $106K–$158K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-full-stack-platform-smithrx-6b0f2ed8254fdccafc5150b2?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/smithrx/jobs/8966090002) |
-| **Software Development Engineer, EC2 UltraServer Availability**<br>Amazon<br>AWS | Seattle, WA · On-site | $144K–$194K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-ec2-ultraserver-availability-amazon-6b0f3c3e254fdccafc51c4fd?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10617916/apply) |
-| **Software Development Engineer, Eva Trust Team**<br>Amazon<br>Java, C++, C#, Perl | Bellevue, WA · On-site | $144K–$194K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-eva-trust-team-amazon-6b0f3c3c254fdccafc51c413?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10617882/apply) |
 
 [← Previous](level-unspecified-5.md) · Page 6 of 9 · [Next →](level-unspecified-7.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

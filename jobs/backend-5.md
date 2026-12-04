@@ -4,10 +4,11 @@
 
 Backend jobs open to people in the US: remote, hybrid and on-site.
 
-437 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+438 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Senior Software Engineer**<br>Mercury Insurance Services<br>Java, Python, Go, C++ | Remote (US) | $94K–$179K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-mercury-insurance-services-llc-6b0e17a69116455cddc63035?utm_source=github-software-us)<br>[Apply Directly](https://careers-mercuryinsurance.icims.com/jobs/8343/senior-software-engineer/job) |
 | **M365 OneDrive Migration Engineer**<br>Bridge Core (BCore) | Chantilly, VA · On-site | $190K–$220K | 4d | [Details & Match](https://jobs.codemind.site/jobs/m365-onedrive-migration-engineer-bridge-core-bcore-6b0db2af9116455cddc36f87?utm_source=github-software-us)<br>[Apply Directly](https://careers-bcore.icims.com/jobs/3463/m365-onedrive-migration-engineer/job) |
 | **Distinguished Engineer, Simulation and System**<br>Marvell<br>Uvm, SystemVerilog, C, C++ | Santa Clara, CA · On-site | $205K–$306K | 4d | [Details & Match](https://jobs.codemind.site/jobs/distinguished-engineer-simulation-and-system-marvell-6b0e44fb9116455cddc732f0?utm_source=github-software-us)<br>[Apply Directly](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Distinguished-Engineer--Simulation-and-System_2605548-1) |
 | **ArcGIS Systems Engineer Subject Matter Expert**<br>Platinum Technologies<br>SQL, Python, PowerShell, Active Directory | Fort Belvoir, VA · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/arcgis-systems-engineer-subject-matter-expert-platinum-technologies-6b0d3db1b5e9b00c4e95f3b9?utm_source=github-software-us)<br>[Apply Directly](https://jobs.lever.co/pt78/098aa362-0beb-4267-b512-da7979466f27/apply) |
@@ -48,7 +49,7 @@ Backend jobs open to people in the US: remote, hybrid and on-site.
 
 [← Previous](backend-4.md) · Page 5 of 5
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,10 +4,12 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-852 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+854 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Software Development Engineer, EC2 UltraServer Availability**<br>Amazon<br>AWS | Seattle, WA · On-site | $144K–$194K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-ec2-ultraserver-availability-amazon-6b0f3c3e254fdccafc51c4fd?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10617916/apply) |
+| **Software Development Engineer, Eva Trust Team**<br>Amazon<br>Java, C++, C#, Perl | Bellevue, WA · On-site | $144K–$194K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-eva-trust-team-amazon-6b0f3c3c254fdccafc51c413?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10617882/apply) |
 | **Full Stack Software Engineer (Angular, Java/Spring Boot, Node.js)**<br>Fmr<br>Angular, Java, Spring, Node.js | Merrimack, NH · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-software-engineer-angular-java-spring-boot-node-js-fmr-6b0edce8254fdccafc4ead30?utm_source=github-software-us)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Merrimack-NH/Full-Stack-Software-Engineer--Angular--Java-Spring-Boot--Nodejs-_2137227) |
 | **Internal Platform Engineer**<br>Bland<br>TypeScript, Python, API | San Francisco, CA · On-site | $120K–$180K | 3d | [Details & Match](https://jobs.codemind.site/jobs/internal-platform-engineer-bland-6b0e538b9116455cddc79bc0?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/bland/649affe5-cec0-40f3-88cd-50d51ba48971/application) |
 | **GEN AI Software Engineer**<br>Woongjin<br>Python, Java, API, LLM | Plano, TX · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/gen-ai-software-engineer-woongjin-inc-6b0e11c59116455cddc60ddb?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/WJCompany/744000164416449-gen-ai-software-engineer?oga=true) |
@@ -106,12 +108,10 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 | **R&amp;D Software Engineer**<br>Heartland Food Products Group<br>Data Warehousing | Indianapolis, IN · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/r-d-software-engineer-heartland-food-products-group-6b0dc6519116455cddc3f9ae?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a9d8429a-5356-4228-86f5-cd2dac5863b5&jobId=959236) |
 | **Systems Integration/Test Engineer Asc - E1**<br>Lockheed Martin<br>LabVIEW, C, C++, Python | Orlando, FL · On-site | $58K–$108K | 3d | [Details & Match](https://jobs.codemind.site/jobs/systems-integration-test-engineer-asc-e1-lockheed-martin-6b0dd84d9116455cddc46497?utm_source=github-software-us)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478129775) |
 | **Data Engineer**<br>Fmr<br>SQL, Snowflake, PostgreSQL, SQL Server | Westlake, TX · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-fmr-6b0dc8339116455cddc40490?utm_source=github-software-us)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Westlake-TX/Data-Engineer_2138541-1) |
-| **Associate AI/ML Engineer**<br>Mayo Clinic<br>Python, TensorFlow, PyTorch, scikit-learn | Rochester, MN · On-site | $93K–$130K | 3d | [Details & Match](https://jobs.codemind.site/jobs/associate-ai-ml-engineer-mayo-clinic-6b0dd9209116455cddc469aa?utm_source=github-software-us)<br>[Apply Directly](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396632) |
-| **AI/ML Engineer**<br>Mayo Clinic | Rochester, MN · On-site | $116K–$168K | 3d | [Details & Match](https://jobs.codemind.site/jobs/ai-ml-engineer-mayo-clinic-6b0dd9209116455cddc469b0?utm_source=github-software-us)<br>[Apply Directly](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396633) |
 
 [← Previous](level-unspecified-6.md) · Page 7 of 9 · [Next →](level-unspecified-8.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

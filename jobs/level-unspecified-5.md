@@ -4,10 +4,12 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-852 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+854 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Cloud-Native Test Automation Engineer**<br>Bright Vision Technologies<br>Networking, Infrastructure as Code, Automation, Version Control | Remote (US) | $115K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/cloud-native-test-automation-engineer-bright-vision-technologies-6b0f315a254fdccafc5168ae?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/k4LRjDDw0e/CloudNative-Test-Automation-Engineer) |
+| **Cucumber BDD Engineer**<br>Bright Vision Technologies<br>CI/CD, Version Control | Remote (US) | $115K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/cucumber-bdd-engineer-bright-vision-technologies-6b0f315a254fdccafc5168b4?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/EPQEigm3Dc/Cucumber-BDD-Engineer) |
 | **Database Test Engineer**<br>Bright Vision Technologies<br>SQL, Python, Scala, Data Modeling | Remote (US) | $115K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/database-test-engineer-bright-vision-technologies-6b0f315a254fdccafc5168c0?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/QDbqZ2HF0l/Database-Test-Engineer) |
 | **Data Quality Automation Engineer**<br>Bright Vision Technologies<br>SQL, Python, Scala, Data Modeling | Remote (US) | $115K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/data-quality-automation-engineer-bright-vision-technologies-6b0f315a254fdccafc5168c6?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/h62m6tLN5h/Data-Quality-Automation-Engineer) |
 | **LLM Evaluation Engineer**<br>Bright Vision Technologies<br>LLM Evaluation Engineer to contribute to AI-enabled software and intelligent applications. | Remote (US) | $115K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/llm-evaluation-engineer-bright-vision-technologies-6b0f315a254fdccafc5168d8?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/TFVrvUU8Sv/LLM-Evaluation-Engineer) |
@@ -106,12 +108,10 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 | **DevOps Engineer**<br>First Gen Financial<br>CI/CD, Infrastructure as Code, Terraform, CloudFormation | Remote (US) | $150K–$160K | 2d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-first-gen-financial-6b1018661d3937a233ee0f62?utm_source=github-software-us)<br>[Apply Directly](https://ats.rippling.com/first-gen-careers/jobs/29b78cfe-8540-4fa4-8445-e37b57a7c4ff) |
 | **Cyber Security Engineer – TS/SCI Clearance**<br>Cambridge International Systems | Charleston, SC · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/cyber-security-engineer-ts-sci-clearance-cambridge-international-systems-inc-6b0ee8ba254fdccafc4f2041?utm_source=github-software-us)<br>[Apply Directly](https://cambridgeinternationalsystems.applytojob.com/apply/Ck6FRJxZ7i/Cyber-Security-Engineer-TSSCI-Clearance-Charleston-SC) |
 | **EDA Infrastructure &amp; License Management Engineer**<br>GlobalFoundries<br>Bash, Python, Perl, Networking | Austin, TX +3 · On-site | $85K–$146K | 2d | [Details & Match](https://jobs.codemind.site/jobs/eda-infrastructure-license-management-engineer-globalfoundries-6b0ee7bb254fdccafc4f1b59?utm_source=github-software-us)<br>[Apply Directly](https://careers.gf.com/careers/job/563980771117017) |
-| **Computational Engineer**<br>Brewer Science<br>Ansys, Python, MATLAB, Tableau | Rolla, MO · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/computational-engineer-brewer-science-6b0f151a254fdccafc507393?utm_source=github-software-us)<br>[Apply Directly](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7883a8a1f5f44e01a23238ff1370c7) |
-| **Automation Programmer**<br>Health Care Service<br>SQL, C++, C#, Microsoft Access | Remote (US) | $70K–$126K | 2d | [Details & Match](https://jobs.codemind.site/jobs/automation-programmer-remote-health-care-service-corporation-6b0ee9c6254fdccafc4f270f?utm_source=github-software-us)<br>[Apply Directly](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/National-Remote/Automation-Programmer--REMOTE-_R0049300) |
 
 [← Previous](level-unspecified-4.md) · Page 5 of 9 · [Next →](level-unspecified-6.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,10 +4,12 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-852 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+854 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Application Security Engineer**<br>Doterra<br>Penetration Testing, Authentication, Version Control | Pleasant Grove, UT · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/application-security-engineer-doterra-6b0e46839116455cddc73f1b?utm_source=github-software-us)<br>[Apply Directly](https://doterra.wd1.myworkdayjobs.com/doTERRACareers/job/Pleasant-Grove-UT/Application-Security-Engineer_JR2707) |
+| **Infrastructure/Systems Administration**<br>CACI International<br>Ubuntu, macOS, AWS, Azure | Danbury, CT · On-site | $104K–$218K | 4d | [Details & Match](https://jobs.codemind.site/jobs/infrastructure-systems-administration-caci-international-inc-6b0e458c9116455cddc73512?utm_source=github-software-us)<br>[Apply Directly](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Infrastructure-Systems-Administration_332141-1) |
 | **Multimedia Programmer, Libraries**<br>Nshe | University of, NV · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/multimedia-programmer-libraries-nshe-6b0e433c9116455cddc72b3b?utm_source=github-software-us)<br>[Apply Directly](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1) |
 | **Software Engineer**<br>ServiceTitan<br>JavaScript, TypeScript, React, Angular | Remote (US) | $126K–$202K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-servicetitan-6b0e40fe9116455cddc71b0c?utm_source=github-software-us)<br>[Apply Directly](https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Software-Engineer_JR116177) |
 | **ArcGIS Systems Engineer Subject Matter Expert**<br>Platinum Technologies<br>SQL, Python, PowerShell, Active Directory | Fort Belvoir, VA · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/arcgis-systems-engineer-subject-matter-expert-platinum-technologies-6b0d3db1b5e9b00c4e95f3b9?utm_source=github-software-us)<br>[Apply Directly](https://jobs.lever.co/pt78/098aa362-0beb-4267-b512-da7979466f27/apply) |
@@ -63,7 +65,7 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 
 [← Previous](level-unspecified-8.md) · Page 9 of 9
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

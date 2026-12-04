@@ -4,10 +4,12 @@
 
 Hybrid jobs in the US, newest first.
 
-543 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+545 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Staff Systems Engineer, IVI Software**<br>Ford Model-e U.S.<br>Android, Linux, Wireshark | Palo Alto, CA · Hybrid | $150K–$284K | 3d | [Details & Match](https://jobs.codemind.site/jobs/staff-systems-engineer-ivi-software-ford-model-e-u-s-6b0e2fd79116455cddc6b07f?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Ford-Model-e/job/75072) |
+| **Platform Engineer II**<br>Greatamerica<br>Azure, AWS, GCP, GitHub Actions | Dallas, TX · Hybrid | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/platform-engineer-ii-greatamerica-6b0f676f254fdccafc52e7c0?utm_source=github-software-us)<br>[Apply Directly](https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Dallas-TX/Platform-Engineer-II_JR1268) |
 | **Principal - Software Eng**<br>Ally<br>GraphQL, REST, Node.js, JavaScript | Charlotte, NC · Hybrid | $110K–$180K | 3d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-eng-ally-6b0f17bd254fdccafc5082e6?utm_source=github-software-us)<br>[Apply Directly](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Principal---Software-Eng_R2601465) |
 | **Senior AI Software Engineer**<br>Wf<br>React, TypeScript, Python, FastAPI | Charlotte, NC · Hybrid | $119K–$224K | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-ai-software-engineer-wf-6b0f1345254fdccafc5066a2?utm_source=github-software-us)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Senior-AI-Software-Engineer_R-586444-1) |
 | **Senior Full Stack Engineer**<br>Humana<br>Java, C#, Python, React | Washington, DC · Hybrid | $118K–$162K | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-full-stack-engineer-humana-6b0f33d5254fdccafc517843?utm_source=github-software-us)<br>[Apply Directly](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Washington-DC/Senior-Full-Stack-Engineer_R-435321) |
@@ -106,12 +108,10 @@ Hybrid jobs in the US, newest first.
 | **Senior Embedded Software Engineer**<br>Moog<br>Python | Buffalo, NY · Hybrid | $110K–$150K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-embedded-software-engineer-moog-inc-6b0dd5df9116455cddc452e7?utm_source=github-software-us)<br>[Apply Directly](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Senior-Embedded-Software-Engineer_R-26-21629) |
 | **Senior Software Engineer – Virtual Cloud Platform**<br>General Motors<br>C, C++, Python, Java | Milford, MI · Hybrid | $129K–$198K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-virtual-cloud-platform-general-motors-6b0da6379116455cddc323bd?utm_source=github-software-us)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Senior-Software-Engineer---Virtual-Cloud-Platform_JR-202624734-1) |
 | **Mainframe Software Engineer Lead**<br>Fis<br>Mainframe, DB2, COBOL | US · Hybrid | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/mainframe-software-engineer-lead-fis-6b0dcb2b9116455cddc41377?utm_source=github-software-us)<br>[Apply Directly](https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-Lead_JR0310927) |
-| **AI Solutions Developer**<br>Board of Jewish Education<br>Python, HTML, CSS, JavaScript | New York, NY · Hybrid | $115K–$130K | 4d | [Details & Match](https://jobs.codemind.site/jobs/ai-solutions-developer-board-of-jewish-education-6b0eb7aa254fdccafc4d75ae?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=84fb366c-f951-41d6-ab4e-9ebdc9b34c3b&jobId=679625) |
-| **Senior Software Engineer**<br>Relativity<br>Java, Spring, CI/CD, Observability | IL · Hybrid | $126K–$190K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-relativity-6b0e08ef9116455cddc5c555?utm_source=github-software-us)<br>[Apply Directly](https://kcura.wd1.myworkdayjobs.com/External_Career_Site/job/Illinois/Senior-Software-Engineer_26-0548) |
 
 [← Previous](hybrid-4.md) · Page 5 of 6 · [Next →](hybrid-6.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

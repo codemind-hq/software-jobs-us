@@ -4,10 +4,12 @@
 
 Hybrid jobs in the US, newest first.
 
-543 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+545 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Infor Application Developer/Administrator**<br>Colorado Springs Utilities<br>Design Patterns | Colorado Springs, CO · Hybrid | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/infor-application-developer-administrator-colorado-springs-utilities-6b1088b869994ef38904eb35?utm_source=github-software-us)<br>[Apply Directly](https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=CSU&cws=53&rid=19657) |
+| **Sr. Security Engineer - Microsoft 365, Endpoint &amp; AI Security**<br>Advertising Specialty Institute<br>Intune, Entra ID, Active Directory, SharePoint | Trevose, PA · Hybrid | $160K–$180K | 2d | [Details & Match](https://jobs.codemind.site/jobs/sr-security-engineer-microsoft-365-endpoint-ai-security-advertising-specialty-in-6b0f7283254fdccafc5323f3?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/advertisingspecialtyinstitute/jobs/5491180008) |
 | **Security Engineer**<br>Resultant<br>Crowdstrike, SIEM, Splunk, MITRE ATT&amp;CK | Fort Wayne, IN · Hybrid | $90K–$130K | 2d | [Details & Match](https://jobs.codemind.site/jobs/security-engineer-resultant-6b0f47e9254fdccafc5212e1?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/Resultant/744000164650959-security-engineer?oga=true) |
 | **Data &amp; Software Engineer - Business Intelligence and Analytics**<br>Ovative Group<br>SQL, Python, Tableau, Looker | Minneapolis, MN · Hybrid | $75K–$93K | 2d | [Details & Match](https://jobs.codemind.site/jobs/data-software-engineer-business-intelligence-and-analytics-ovative-group-6b0f3477254fdccafc517cfb?utm_source=github-software-us)<br>[Apply Directly](https://ovative.wd12.myworkdayjobs.com/ovative/job/Minneapolis/Data---Software-Engineer---Business-Intelligence-and-Analytics_JR100348) |
 | **Software Engineer - E2**<br>Lockheed Martin<br>C++, GitLab, CI/CD, Linux | Orlando, FL · Hybrid | $81K–$151K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-e2-lockheed-martin-6b0f4148254fdccafc51ecb8?utm_source=github-software-us)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996477844432) |
@@ -106,12 +108,10 @@ Hybrid jobs in the US, newest first.
 | **.NET Application Developer**<br>Citi<br>.NET, Angular, MVC, JavaScript | Irving, TX +4 · Hybrid | $107K–$161K | 3d | [Details & Match](https://jobs.codemind.site/jobs/net-application-developer-citi-6b0f4be6254fdccafc5229d5?utm_source=github-software-us)<br>[Apply Directly](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/XMLNAME-NET-Application-Developer_261013762) |
 | **Senior Applied AI Full-Stack Engineer**<br>Citi<br>Java, Spring, Angular, TypeScript | Jersey City, NJ +1 · Hybrid | $142K–$213K | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-applied-ai-full-stack-engineer-citi-6b0f4be6254fdccafc5229cf?utm_source=github-software-us)<br>[Apply Directly](https://citi.wd5.myworkdayjobs.com/2/job/Jersey-City-New-Jersey-United-States/Senior-Applied-AI-Full-Stack-Engineer_261010944) |
 | **Staff Systems Engineer, IVI Software**<br>Ford Motor Company<br>Wireshark | Palo Alto, CA · Hybrid | $150K–$284K | 3d | [Details & Match](https://jobs.codemind.site/jobs/staff-systems-engineer-ivi-software-ford-motor-company-6b0e35949116455cddc6cc12?utm_source=github-software-us)<br>[Apply Directly](https://apply.ford.com/en/sites/CX_1/job/75072/apply/email?src=Eightfold) |
-| **Staff Systems Engineer, IVI Software**<br>Ford Model-e U.S.<br>Android, Linux, Wireshark | Palo Alto, CA · Hybrid | $150K–$284K | 3d | [Details & Match](https://jobs.codemind.site/jobs/staff-systems-engineer-ivi-software-ford-model-e-u-s-6b0e2fd79116455cddc6b07f?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Ford-Model-e/job/75072) |
-| **Platform Engineer II**<br>Greatamerica<br>Azure, AWS, GCP, GitHub Actions | Dallas, TX · Hybrid | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/platform-engineer-ii-greatamerica-6b0f676f254fdccafc52e7c0?utm_source=github-software-us)<br>[Apply Directly](https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Dallas-TX/Platform-Engineer-II_JR1268) |
 
 [← Previous](hybrid-3.md) · Page 4 of 6 · [Next →](hybrid-5.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

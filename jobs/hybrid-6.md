@@ -4,10 +4,12 @@
 
 Hybrid jobs in the US, newest first.
 
-543 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+545 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **AI Solutions Developer**<br>Board of Jewish Education<br>Python, HTML, CSS, JavaScript | New York, NY · Hybrid | $115K–$130K | 4d | [Details & Match](https://jobs.codemind.site/jobs/ai-solutions-developer-board-of-jewish-education-6b0eb7aa254fdccafc4d75ae?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=84fb366c-f951-41d6-ab4e-9ebdc9b34c3b&jobId=679625) |
+| **Senior Software Engineer**<br>Relativity<br>Java, Spring, CI/CD, Observability | IL · Hybrid | $126K–$190K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-relativity-6b0e08ef9116455cddc5c555?utm_source=github-software-us)<br>[Apply Directly](https://kcura.wd1.myworkdayjobs.com/External_Career_Site/job/Illinois/Senior-Software-Engineer_26-0548) |
 | **CUBE API Senior Developer**<br>Great American Insurance Group<br>Java, Groovy, REST, Oracle | Cincinnati, OH · Hybrid | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/cube-api-senior-developer-great-american-insurance-group-6b0dd5e19116455cddc453f0?utm_source=github-software-us)<br>[Apply Directly](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1) |
 | **Programmer**<br>Job Opportunities at Latham &amp; Watkins<br>C#, .NET, REST, React | Los Angeles, CA · Hybrid | $125K–$135K | 4d | [Details & Match](https://jobs.codemind.site/jobs/programmer-job-opportunities-at-latham-watkins-llp-6b0e2ec79116455cddc6aa1f?utm_source=github-software-us)<br>[Apply Directly](https://careers-lw.icims.com/jobs/13125/programmer/job) |
 | **Senior Application Security Engineer**<br>M&amp;T Bank<br>SAST, DAST, CI/CD, Cloud | Wilmington, DE +1 · Hybrid | $107K–$178K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-application-security-engineer-m-t-bank-6b0e40b69116455cddc71968?utm_source=github-software-us)<br>[Apply Directly](https://mtb.wd5.myworkdayjobs.com/MTB/job/Wilmington-DE/Senior-Application-Security-Engineer_R92557) |
@@ -54,7 +56,7 @@ Hybrid jobs in the US, newest first.
 
 [← Previous](hybrid-5.md) · Page 6 of 6
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 Security jobs open to people in the US: remote, hybrid and on-site.
 
-220 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+220 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -31,7 +31,7 @@ Security jobs open to people in the US: remote, hybrid and on-site.
 
 [← Previous](security-2.md) · Page 3 of 3
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,10 +4,12 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-852 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+854 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Associate AI/ML Engineer**<br>Mayo Clinic<br>Python, TensorFlow, PyTorch, scikit-learn | Rochester, MN · On-site | $93K–$130K | 3d | [Details & Match](https://jobs.codemind.site/jobs/associate-ai-ml-engineer-mayo-clinic-6b0dd9209116455cddc469aa?utm_source=github-software-us)<br>[Apply Directly](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396632) |
+| **AI/ML Engineer**<br>Mayo Clinic | Rochester, MN · On-site | $116K–$168K | 3d | [Details & Match](https://jobs.codemind.site/jobs/ai-ml-engineer-mayo-clinic-6b0dd9209116455cddc469b0?utm_source=github-software-us)<br>[Apply Directly](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396633) |
 | **Systems Engineer, Information Security**<br>AutoZone<br>Penetration Testing, SSO | Memphis, TN · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/systems-engineer-information-security-autozone-6b0dfcfb9116455cddc58784?utm_source=github-software-us)<br>[Apply Directly](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/182040) |
 | **Adobe Analytics Developer**<br>Perficient<br>CSS, jQuery, AJAX, Adobe Analytics | US · On-site | $105K–$135K | 3d | [Details & Match](https://jobs.codemind.site/jobs/adobe-analytics-developer-perficient-6b0e15169116455cddc61e0c?utm_source=github-software-us)<br>[Apply Directly](https://fa-etqd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/PF2026000077) |
 | **Systems Engineer - Distributed Systems (Golang)**<br>Inngest<br>Go, PostgreSQL, ScyllaDB, ClickHouse | Remote (US) | $170K–$245K | 3d | [Details & Match](https://jobs.codemind.site/jobs/systems-engineer-distributed-systems-golang-inngest-6b0e228a9116455cddc6645e?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/inngest/37d1d560-465b-40eb-8add-493894ab268d/application) |
@@ -106,12 +108,10 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 | **Cyber Systems Engineering, Advisor - TS/SCI w/Poly**<br>Peraton<br>TCP/IP, BGP, OSPF, DNS | Laurel, MD · On-site | $135K–$216K | 4d | [Details & Match](https://jobs.codemind.site/jobs/cyber-systems-engineering-advisor-ts-sci-w-poly-peraton-6b0e04679116455cddc5af69?utm_source=github-software-us)<br>[Apply Directly](https://careers-peraton.icims.com/jobs/173242/cyber-systems-engineering%2c-advisor---ts-sci-w-poly/job) |
 | **Programmer**<br>Job Opportunities at Latham &amp; Watkins<br>C#, .NET, REST, React | Los Angeles, CA · Hybrid | $125K–$135K | 4d | [Details & Match](https://jobs.codemind.site/jobs/programmer-job-opportunities-at-latham-watkins-llp-6b0e2ec79116455cddc6aa1f?utm_source=github-software-us)<br>[Apply Directly](https://careers-lw.icims.com/jobs/13125/programmer/job) |
 | **Cybersecurity Engineer**<br>Simple Staffing<br>Firewall, Intrusion Detection, Vulnerability Scanning, CISSP | Albuquerque, NM · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/cybersecurity-engineer-simple-staffing-6b0e47929116455cddc748a9?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/simple-staffing/j/3087697B32) |
-| **Application Security Engineer**<br>Doterra<br>Penetration Testing, Authentication, Version Control | Pleasant Grove, UT · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/application-security-engineer-doterra-6b0e46839116455cddc73f1b?utm_source=github-software-us)<br>[Apply Directly](https://doterra.wd1.myworkdayjobs.com/doTERRACareers/job/Pleasant-Grove-UT/Application-Security-Engineer_JR2707) |
-| **Infrastructure/Systems Administration**<br>CACI International<br>Ubuntu, macOS, AWS, Azure | Danbury, CT · On-site | $104K–$218K | 4d | [Details & Match](https://jobs.codemind.site/jobs/infrastructure-systems-administration-caci-international-inc-6b0e458c9116455cddc73512?utm_source=github-software-us)<br>[Apply Directly](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Infrastructure-Systems-Administration_332141-1) |
 
 [← Previous](level-unspecified-7.md) · Page 8 of 9 · [Next →](level-unspecified-9.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

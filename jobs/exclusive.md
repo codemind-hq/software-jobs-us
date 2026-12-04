@@ -4,7 +4,7 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply.
 
-90 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+90 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -99,7 +99,7 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **SAP NS2 Application Security Mid-Level**<br>Cybersecurity, AWS, Azure, GCP | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/sap-ns2-application-security-mid-level-6b0a05730684d913eb724cfe?utm_source=github-software-us) |
 | **Senior Platform Engineer**<br>Kubernetes, Terraform, PostgreSQL | Remote (US) | $81–$110/hr | 6d | [View Job](https://jobs.codemind.site/jobs/senior-platform-engineer-6b09e6f40684d913eb6f9ee8?utm_source=github-software-us) |
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

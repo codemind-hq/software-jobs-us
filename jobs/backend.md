@@ -4,12 +4,13 @@
 
 Backend jobs open to people in the US: remote, hybrid and on-site.
 
-437 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+438 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Staff Engineer**<br>Omnissa<br>C#, .NET, Java, SQL Server | Atlanta, GA · Hybrid | $165K–$260K | today | [Details & Match](https://jobs.codemind.site/jobs/staff-engineer-omnissa-6b1256922ecacd37dc65208d?utm_source=github-software-us)<br>[Apply Directly](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Atlanta-Georgia-Office/Staff-Engineer_R-102551) |
 | **Backend Software Engineer II**<br>AbbVie<br>Java, SQL, TypeScript, API | North Chicago, IL · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/backend-software-engineer-ii-abbvie-6b123ff42ecacd37dc6493df?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/AbbVie/3743990017239486-backend-software-engineer-ii?oga=true) |
+| **Quantitative Developer (Crypto / DeFi)**<br>Ant-Tech<br>Python, TypeScript | NY · Hybrid | $170K–$200K | today | [Details & Match](https://jobs.codemind.site/jobs/quantitative-developer-crypto-defi-ant-tech-6b128a2e22729226c1363e77?utm_source=github-software-us)<br>[Apply Directly](https://join.com/companies/ant-tech/17011804-quantitative-developer-crypto-defi) |
 | **Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)**<br>Amazon<br>Generative AI, Agentic AI, C#, C++ | Austin, TX · On-site | $144K–$194K | today | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-measurement-ad-tech-and-data-science-mads-amazon-6b12146b2ecacd37dc638700?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10620651/apply) |
 | **Software Development Engineer, Data Center Builder Tools**<br>Amazon<br>Python, Test Automation, CI/CD, Machine Learning | Denver, CO · On-site | $144K–$194K | today | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-data-center-builder-tools-amazon-6b11f9242ecacd37dc62df11?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10619577/apply) |
 | **Software Engineer Level 5**<br>Base-2 Solutions<br>Python, FastAPI, PostgreSQL, SQL | Reston, VA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-level-5-base-2-solutions-llc-6b11f65d2ecacd37dc62cab3?utm_source=github-software-us)<br>[Apply Directly](https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BASESOLU&cws=37&rid=5622) |
@@ -107,11 +108,10 @@ Backend jobs open to people in the US: remote, hybrid and on-site.
 | **Senior Software Engineer (Mainframe Application Architect - Core Credit Cards)**<br>U.S. Bank<br>COBOL, DB2, JCL, SQL | Brookfield, WI · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-mainframe-application-architect-core-credit-cards-u-s-b-6b10832169994ef38904be68?utm_source=github-software-us)<br>[Apply Directly](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Brookfield-WI/Senior-Software-Engineer--Mainframe-Application-Architect---Core-Credit-Cards-_2026-0035743-1) |
 | **Golang Engineer**<br>Birdi<br>Go, PostgreSQL, REST, SQL | Remote (US) | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/golang-engineer-birdi-6b10dfe669994ef38907501a?utm_source=github-software-us)<br>[Apply Directly](https://birdiinc.rec.pro.ukg.net/BIR1501BIIN/JobBoard/b8a98ec2-8b9c-4847-bc79-3f04b752a753/OpportunityDetail?opportunityId=2385b1e8-be1d-4b23-98e6-e21803348aa6) |
 | **Sr. Special Communications Systems Engineer**<br>Accenture Federal Services<br>Firewall, VoIP | Springfield, VA · On-site | $124K–$246K | 1d | [Details & Match](https://jobs.codemind.site/jobs/sr-special-communications-systems-engineer-accenture-federal-services-6b10843769994ef38904c4e5?utm_source=github-software-us)<br>[Apply Directly](https://boards.greenhouse.io/accenturefederalservices/jobs/4732073006?gh_jid=4732073006) |
-| **Staff Software Engineer, Compliance Intelligence**<br>Gusto<br>Rails, API, LLM, Data Pipelines | New York, NY +1 · Hybrid | $180K–$269K | 1d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-engineer-compliance-intelligence-gusto-inc-6b109a0f69994ef389056461?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/gusto/jobs/8311020) |
 
 Page 1 of 5 · [Next →](backend-2.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 Senior jobs open to people in the US: remote, hybrid and on-site.
 
-824 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+824 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -111,7 +111,7 @@ Senior jobs open to people in the US: remote, hybrid and on-site.
 
 [← Previous](senior-6.md) · Page 7 of 9 · [Next →](senior-8.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,10 +4,11 @@
 
 Backend jobs open to people in the US: remote, hybrid and on-site.
 
-437 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+438 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Software Engineer, Network Software &amp; Services**<br>SpaceX<br>Distributed Systems, Infrastructure as Code | Palo Alto, CA · On-site | $180K–$330K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-network-software-services-spacex-6b0e19d79116455cddc63a24?utm_source=github-software-us)<br>[Apply Directly](https://boards.greenhouse.io/spacex/jobs/8946101002?gh_jid=8946101002) |
 | **Principal - Software Eng**<br>Ally<br>GraphQL, REST, Node.js, JavaScript | Charlotte, NC · Hybrid | $110K–$180K | 3d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-eng-ally-6b0f17bd254fdccafc5082e6?utm_source=github-software-us)<br>[Apply Directly](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Principal---Software-Eng_R2601465) |
 | **Senior Software Developer**<br>Nasdaq<br>Java, Spring, AWS, PostgreSQL | Philadelphia, PA · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-developer-nasdaq-6b0f1cb2254fdccafc50a34d?utm_source=github-software-us)<br>[Apply Directly](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---Philadelphia---Pennsylvania/Senior-Software-Developer_R0027468) |
 | **Senior Software Engineer Remote Vehicle Assistance**<br>Motional<br>C++, Go, SQL, Git | Las Vegas, NV · Hybrid | $149K–$199K | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-remote-vehicle-assistance-motional-6b0f3bd0254fdccafc51c199?utm_source=github-software-us)<br>[Apply Directly](https://motional.com/open-positions/?gh_jid=8221413003#/8221413003) |
@@ -107,11 +108,10 @@ Backend jobs open to people in the US: remote, hybrid and on-site.
 | **CUBE API Senior Developer**<br>Great American Insurance Group<br>Java, Groovy, REST, Oracle | Cincinnati, OH · Hybrid | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/cube-api-senior-developer-great-american-insurance-group-6b0dd5e19116455cddc453f0?utm_source=github-software-us)<br>[Apply Directly](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1) |
 | **Senior Software Engineer, AI Authoring**<br>Unity Technologies<br>AI, API Design, CI/CD, Infrastructure as Code | Mountain View, CA · On-site | $166K–$273K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ai-authoring-unity-technologies-6b0dd5e29116455cddc4546a?utm_source=github-software-us)<br>[Apply Directly](https://unitytech.wd1.myworkdayjobs.com/Unity/job/Mountain-View-CA-USA/Staff-Software-Engineer--AI-Authoring_JOBREQ-2615997) |
 | **Senior .NET Developer**<br>Allied Consultants<br>HTML, CSS, JavaScript, C# | Austin, TX · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-net-developer-allied-consultants-inc-6b0e17dd9116455cddc63145?utm_source=github-software-us)<br>[Apply Directly](https://careers-alliedconsultants.icims.com/jobs/9151/senior-.net-developer/job) |
-| **Senior Software Engineer**<br>Mercury Insurance Services<br>Java, Python, Go, C++ | Remote (US) | $94K–$179K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-mercury-insurance-services-llc-6b0e17a69116455cddc63035?utm_source=github-software-us)<br>[Apply Directly](https://careers-mercuryinsurance.icims.com/jobs/8343/senior-software-engineer/job) |
 
 [← Previous](backend-3.md) · Page 4 of 5 · [Next →](backend-5.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,10 +4,12 @@
 
 Hybrid jobs in the US, newest first.
 
-543 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+545 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel**<br>Comcast Advertising<br>AWS, Kubernetes, Docker, Terraform | Reston, VA · Hybrid | $94K–$141K | 1d | [Details & Match](https://jobs.codemind.site/jobs/site-reliability-engineer-infrastructure-reston-va-hybrid-freewheel-comcast-adve-6b10611969994ef38903b786?utm_source=github-software-us)<br>[Apply Directly](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Site-Reliability-Engineer---Infrastructure----Reston--VA-Hybrid--FreeWheel_R449910) |
+| **Forward Deployed Engineer**<br>Ford Model-e U.S.<br>Python, API, Data Pipelines, GCP | Dearborn, MI · Hybrid | $68K–$193K | 1d | [Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-ford-model-e-u-s-6b10658f69994ef38903d8b5?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Ford-Model-e/job/74420) |
 | **Software Engineer, Workload Validation**<br>OpenAI<br>Distributed Systems | San Francisco, CA · Hybrid | $850K–$1100K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-workload-validation-openai-6b10610869994ef38903b2ee?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703/application) |
 | **Software Engineer**<br>Raydar<br>TypeScript, React, Workflow Orchestration | New York, NY · Hybrid | $160K–$200K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-raydar-6b10551569994ef389034506?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/raydar/j/D4F92B0CFD) |
 | **Sr Principal InP Laser Development Engineer**<br>Nokia | US · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/sr-principal-inp-laser-development-engineer-nokia-6b10599369994ef389036966?utm_source=github-software-us)<br>[Apply Directly](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42327) |
@@ -106,12 +108,10 @@ Hybrid jobs in the US, newest first.
 | **Digital Forensics &amp; Threat Intelligence Engineer**<br>Tusker<br>macOS, Cloud, SaaS, PowerShell | Cleveland, OH · Hybrid | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/digital-forensics-threat-intelligence-engineer-tusker-6b0f42fc254fdccafc51f6b8?utm_source=github-software-us)<br>[Apply Directly](https://jobs.lever.co/tusker/8fe5f248-5927-4bda-9fd1-f5028280c670/apply) |
 | **Staff AWS Platform Engineer**<br>Cerebras<br>AWS, IAM, VPC, DNS | Sunnyvale, CA · Hybrid | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/staff-aws-platform-engineer-cerebras-6b0f4791254fdccafc520dfd?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/cerebras/2b22599f-b1ee-46ef-8684-1475bc49bac0/application) |
 | **Warehouse Management Systems Engineer**<br>AbbVie | North Chicago, IL · Hybrid | $125K–$237K | 2d | [Details & Match](https://jobs.codemind.site/jobs/warehouse-management-systems-engineer-abbvie-6b0f3dbe254fdccafc51d005?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/AbbVie/3743990017169226-warehouse-management-systems-engineer?oga=true) |
-| **Infor Application Developer/Administrator**<br>Colorado Springs Utilities<br>Design Patterns | Colorado Springs, CO · Hybrid | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/infor-application-developer-administrator-colorado-springs-utilities-6b1088b869994ef38904eb35?utm_source=github-software-us)<br>[Apply Directly](https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=CSU&cws=53&rid=19657) |
-| **Sr. Security Engineer - Microsoft 365, Endpoint &amp; AI Security**<br>Advertising Specialty Institute<br>Intune, Entra ID, Active Directory, SharePoint | Trevose, PA · Hybrid | $160K–$180K | 2d | [Details & Match](https://jobs.codemind.site/jobs/sr-security-engineer-microsoft-365-endpoint-ai-security-advertising-specialty-in-6b0f7283254fdccafc5323f3?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/advertisingspecialtyinstitute/jobs/5491180008) |
 
 [← Previous](hybrid-2.md) · Page 3 of 6 · [Next →](hybrid-4.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

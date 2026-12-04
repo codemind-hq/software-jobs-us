@@ -4,10 +4,11 @@
 
 Backend jobs open to people in the US: remote, hybrid and on-site.
 
-437 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+438 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Software Engineer II - Python**<br>JPMorgan Chase<br>Python, CI/CD, Data Analytics | Plano, TX · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-python-jpmorgan-chase-6b0f6064254fdccafc52ab53?utm_source=github-software-us)<br>[Apply Directly](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813115) |
 | **Business Applications Developer (Power Platform)**<br>Hermanson Company<br>Power Platform, Power Apps, Power Automate, Dataverse | Remote (US) | $115K–$145K | 2d | [Details & Match](https://jobs.codemind.site/jobs/business-applications-developer-power-platform-hermanson-company-6b0f61f4254fdccafc52cb27?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/hermansoncompany/jobs/5498480008) |
 | **Principal C# .NET Engineer**<br>Caesars Entertainment<br>C#, .NET, OOP, Design Patterns | Remote (US) | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/principal-c-net-engineer-caesars-entertainment-6b0f543c254fdccafc525f72?utm_source=github-software-us)<br>[Apply Directly](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/92437) |
 | **Senior Software Engineer II**<br>American Express<br>C++, Java, Go, Kubernetes | Phoenix, AZ · Hybrid | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ii-american-express-6b0fa86c254fdccafc5469a1?utm_source=github-software-us)<br>[Apply Directly](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011685) |
@@ -107,11 +108,10 @@ Backend jobs open to people in the US: remote, hybrid and on-site.
 | **Software Engineer II**<br>Mastercard<br>Java, Spring, Unit Testing | O'Fallon, MO · On-site | $92K–$147K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-mastercard-6b0f6f12254fdccafc53152d?utm_source=github-software-us)<br>[Apply Directly](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-II_R-290657) |
 | **Workday Developer - Hybrid - Washington, DC**<br>Creative Information Technology India | Falls Church, VA · Hybrid | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/workday-developer-hybrid-washington-dc-creative-information-technology-india-6b0f19f8254fdccafc5090e3?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&jobId=578772) |
 | **IR Plume Mod/Sim Systems Engineer - Level 2 (AHT)**<br>Northrop Grumman<br>Python, MATLAB, C++, Linux | CO · On-site | $83K–$125K | 3d | [Details & Match](https://jobs.codemind.site/jobs/ir-plume-mod-sim-systems-engineer-level-2-aht-northrop-grumman-6b0f4e97254fdccafc5240b8?utm_source=github-software-us)<br>[Apply Directly](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Schriever-AFB/IR-Plume-Mod-Sim-Systems-Engineer---Level-2--AHT-_R10259662) |
-| **Software Engineer, Network Software &amp; Services**<br>SpaceX<br>Distributed Systems, Infrastructure as Code | Palo Alto, CA · On-site | $180K–$330K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-network-software-services-spacex-6b0e19d79116455cddc63a24?utm_source=github-software-us)<br>[Apply Directly](https://boards.greenhouse.io/spacex/jobs/8946101002?gh_jid=8946101002) |
 
 [← Previous](backend-2.md) · Page 3 of 5 · [Next →](backend-4.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

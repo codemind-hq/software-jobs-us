@@ -4,10 +4,11 @@
 
 ML / AI jobs open to people in the US: remote, hybrid and on-site.
 
-182 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+183 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Lead AI Engineer**<br>Fiserv<br>Java, Spring, Microservices, REST | Berkeley, NJ · On-site | $186K–$286K | 2d | [Details & Match](https://jobs.codemind.site/jobs/lead-ai-engineer-fiserv-6b0f26d3254fdccafc5102b1?utm_source=github-software-us)<br>[Apply Directly](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Lead-AI-Engineer_R-10407747) |
 | **Sr Machine Learning Engineer, Proactive - ML Systems Engineering**<br>Apple<br>Python, C, C++, Objective-C | Cupertino, CA · On-site | $150K–$278K | 2d | [Details & Match](https://jobs.codemind.site/jobs/sr-machine-learning-engineer-proactive-ml-systems-engineering-apple-6b0f272b254fdccafc5104eb?utm_source=github-software-us)<br>[Apply Directly](https://jobs.apple.com/en-us/details/200660665-0836/sr-machine-learning-engineer-proactive-ml-systems-engineering) |
 | **Distinguished Engineer of Physical Gen AI Engineering**<br>Recar<br>Generative AI, OpenAI, Anthropic, Gemini | Troy, MI · On-site | $222K–$371K | 2d | [Details & Match](https://jobs.codemind.site/jobs/distinguished-engineer-of-physical-gen-ai-engineering-recar-6b0f103b254fdccafc504f75?utm_source=github-software-us)<br>[Apply Directly](https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/VP-Distinguished-Engineer-of-Generative-AI-Engineering_JR101558) |
 | **Sr. AI/ML Engineer**<br>UnitedHealth Group<br>Python, PyTorch, TensorFlow, scikit-learn | Remote (US) | $120K–$215K | 2d | [Details & Match](https://jobs.codemind.site/jobs/sr-ai-ml-engineer-remote-unitedhealth-group-6b0f0eab254fdccafc50451a?utm_source=github-software-us)<br>[Apply Directly](https://careers.unitedhealthgroup.com/job/richardson/sr-ai-ml-engineer-remote/34088/101362461472) |
@@ -93,7 +94,7 @@ ML / AI jobs open to people in the US: remote, hybrid and on-site.
 
 [← Previous](ml-ai.md) · Page 2 of 2
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

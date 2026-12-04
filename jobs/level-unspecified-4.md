@@ -4,10 +4,12 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-852 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+854 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Cyber Engineer Architect - SIEM Security Architect**<br>General Dynamics Information Technology<br>Crowdstrike, ServiceNow | Remote (US) | $170K–$201K | 2d | [Details & Match](https://jobs.codemind.site/jobs/cyber-engineer-architect-siem-security-architect-general-dynamics-information-te-6b10ff3869994ef38907fcfa?utm_source=github-software-us)<br>[Apply Directly](https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/Any-Location--Remote/Cyber-Engineer-Architect---SIEM-Security-Architect_RQ229936) |
+| **Software Engineer (React/Python)**<br>Gartner<br>React, Python, AWS, REST | Stamford, CT · Hybrid | $74K–$116K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-react-python-gartner-6b10ba6369994ef389062e9e?utm_source=github-software-us)<br>[Apply Directly](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Software-Engineer--React-Python-_114447-1) |
 | **NOC Engineer**<br>MAIN | US · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/noc-engineer-main-6b10fcc569994ef38907efef?utm_source=github-software-us)<br>[Apply Directly](https://fhcsd.wd1.myworkdayjobs.com/MAIN/job/FHCSD-Information-Technology-Center---San-Diego-CA/NOC-Engineer_R0023657-1) |
 | **Software Verification Engineer - Networking**<br>NVIDIA<br>Python, Linux, Embedded Systems, Firmware | Westford, MA · On-site | $120K–$247K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-verification-engineer-networking-nvidia-6b10fa4a69994ef38907e4a2?utm_source=github-software-us)<br>[Apply Directly](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---Networking_JR2030671) |
 | **Information System Security Engineer (JSF)**<br>American Systems<br>Linux | Manassas, VA · On-site | $120K | 2d | [Details & Match](https://jobs.codemind.site/jobs/information-system-security-engineer-jsf-american-systems-6b10805b69994ef389049ee6?utm_source=github-software-us)<br>[Apply Directly](https://careers-americansystems.icims.com/jobs/6214/information-system-security-engineer-%28jsf%29/job) |
@@ -106,12 +108,10 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 | **Forward Deployed Engineer**<br>CodeRabbit<br>Python, TypeScript, Go, Java | San Francisco, CA · Hybrid | $215K–$270K | 2d | [Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-coderabbit-6b0f73dd254fdccafc532b14?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/coderabbit/b085e245-77be-46d5-a16d-8654d11aeaa8/application) |
 | **HPC Platform Engineer**<br>Ford<br>Linux, RHEL, Ubuntu, HPC | Remote (US) | $152K–$232K | 2d | [Details & Match](https://jobs.codemind.site/jobs/hpc-platform-engineer-ford-6b0f3b58254fdccafc51bf5e?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75134) |
 | **Software Engineer**<br>Lockheed Martin<br>C++, Unreal Engine | Orlando, FL · Hybrid | $81K–$151K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-lockheed-martin-6b0f4148254fdccafc51ecbf?utm_source=github-software-us)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996477956490) |
-| **Cloud-Native Test Automation Engineer**<br>Bright Vision Technologies<br>Networking, Infrastructure as Code, Automation, Version Control | Remote (US) | $115K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/cloud-native-test-automation-engineer-bright-vision-technologies-6b0f315a254fdccafc5168ae?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/k4LRjDDw0e/CloudNative-Test-Automation-Engineer) |
-| **Cucumber BDD Engineer**<br>Bright Vision Technologies<br>CI/CD, Version Control | Remote (US) | $115K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/cucumber-bdd-engineer-bright-vision-technologies-6b0f315a254fdccafc5168b4?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/EPQEigm3Dc/Cucumber-BDD-Engineer) |
 
 [← Previous](level-unspecified-3.md) · Page 4 of 9 · [Next →](level-unspecified-5.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

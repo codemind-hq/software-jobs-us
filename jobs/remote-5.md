@@ -4,7 +4,7 @@
 
 Remote jobs whose posting says they hire in the US, North America or the Americas.
 
-461 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+461 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -72,7 +72,7 @@ Remote jobs whose posting says they hire in the US, North America or the America
 
 [← Previous](remote-4.md) · Page 5 of 5
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

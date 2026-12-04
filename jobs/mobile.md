@@ -4,7 +4,7 @@
 
 Mobile jobs open to people in the US: remote, hybrid and on-site.
 
-38 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+38 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -47,7 +47,7 @@ Mobile jobs open to people in the US: remote, hybrid and on-site.
 | **Senior Staff Engineer - Mobile Hybrid Developer**<br>Nagarro<br>React Native, React, JavaScript, TypeScript | Jacksonville, FL · Hybrid | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-staff-engineer-mobile-hybrid-developer-nagarro-6b0ddd009116455cddc497c8?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/Nagarro1/744000164337939-senior-staff-engineer-mobile-hybrid-developer?oga=true) |
 | **Android Engineer – Mobile Application Platform**<br>Target<br>Android, Kotlin | US · Hybrid | $75K–$136K | 4d | [Details & Match](https://jobs.codemind.site/jobs/android-engineer-mobile-application-platform-target-6b0de0ea9116455cddc4b119?utm_source=github-software-us)<br>[Apply Directly](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Android-Engineer---Mobile-Application-Platform_R0000480296-1) |
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

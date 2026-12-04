@@ -4,10 +4,11 @@
 
 Backend jobs open to people in the US: remote, hybrid and on-site.
 
-437 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+438 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Staff Software Engineer, Compliance Intelligence**<br>Gusto<br>Rails, API, LLM, Data Pipelines | New York, NY +1 · Hybrid | $180K–$269K | 1d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-engineer-compliance-intelligence-gusto-inc-6b109a0f69994ef389056461?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/gusto/jobs/8311020) |
 | **Robotics Simulation Engineering Lead**<br>General Motors<br>Python, C++, CUDA | Mountain View, CA · On-site | $239K–$366K | 1d | [Details & Match](https://jobs.codemind.site/jobs/robotics-simulation-engineering-lead-general-motors-6b107d1669994ef389047a41?utm_source=github-software-us)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Mountain-View-California-United-States-of-America/Robotics-Simulation-Engineering-Lead_JR-202624883) |
 | **Senior Database Engineer**<br>Yes Energy<br>SQL Server, Statistics, PowerShell, Python | Boulder, CO · Hybrid | $139K–$180K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-database-engineer-yes-energy-6b108a2369994ef38905008c?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/yesenergy/jobs/5499506008) |
 | **Junior Backend Software Engineer (Python or PHP) - Chicago - ONSITE 2X Week**<br>Comcast Advertising<br>Python, PHP, API, Unit Testing | Chicago, IL · On-site | $95K–$142K | 1d | [Details & Match](https://jobs.codemind.site/jobs/junior-backend-software-engineer-python-or-php-chicago-onsite-2x-week-comcast-ad-6b107cc769994ef389047746?utm_source=github-software-us)<br>[Apply Directly](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/IL---Chicago-350-N-Orleans-St-1300N/Junior-Backend-Software-Engineer--Python-or-PHP-----Chicago---ONSITE-2X-Week_R444436) |
@@ -107,11 +108,10 @@ Backend jobs open to people in the US: remote, hybrid and on-site.
 | **Senior Software Development Engineer - Payments**<br>Expedia Group<br>Java, Kotlin, AWS, AWS Bedrock | Austin, TX · On-site | $185K–$295K | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-development-engineer-payments-expedia-group-6b104cca69994ef38903140f?utm_source=github-software-us)<br>[Apply Directly](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Senior-Software-Development-Engineer---Payments_R-111334) |
 | **Enterprise Data - Software Engineering - Senior Associate**<br>Fanniemae<br>Java, Python, SQL, REST | Reston, VA · Hybrid | $123K–$161K | 2d | [Details & Match](https://jobs.codemind.site/jobs/enterprise-data-software-engineering-senior-associate-fanniemae-6b0f5f39254fdccafc529f3c?utm_source=github-software-us)<br>[Apply Directly](https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Enterprise-Data---Software-Engineering---Senior-Associate_JR2931) |
 | **Principal Software Engineer**<br>Stryker<br>Node.js, TypeScript, Angular, GCP | Orlando, FL · Hybrid | $136K–$226K | 2d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-stryker-6b0f5d2f254fdccafc5293ed?utm_source=github-software-us)<br>[Apply Directly](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Orlando-Florida/Principal-Software-Engineer_R576352) |
-| **Software Engineer II - Python**<br>JPMorgan Chase<br>Python, CI/CD, Data Analytics | Plano, TX · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-python-jpmorgan-chase-6b0f6064254fdccafc52ab53?utm_source=github-software-us)<br>[Apply Directly](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813115) |
 
 [← Previous](backend.md) · Page 2 of 5 · [Next →](backend-3.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

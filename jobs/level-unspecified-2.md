@@ -4,10 +4,12 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-852 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+854 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Cloud Engineer SME**<br>Ashburn Consulting | Remote (US) | $167K–$191K | today | [Details & Match](https://jobs.codemind.site/jobs/cloud-engineer-sme-ashburn-consulting-6b1195af2ecacd37dc600537?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/AshburnConsulting/744000165061546-cloud-engineer-sme?oga=true) |
+| **Software Developer**<br>Applied Network Solutions<br>Java, JavaScript, Git, SQL | Ft. Meade, MD · On-site | $100K–$200K | today | [Details & Match](https://jobs.codemind.site/jobs/software-developer-applied-network-solutions-inc-6b11a98d2ecacd37dc60a9b7?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707190) |
 | **Data Platform Administrator**<br>Commonwealth of Virginia (DHRM)<br>Snowflake, SQL, Data Modeling, RBAC | North, VA · On-site | $109K–$157K | today | [Details & Match](https://jobs.codemind.site/jobs/data-platform-administrator-commonwealth-of-virginia-dhrm-6b11bb912ecacd37dc61457b?utm_source=github-software-us)<br>[Apply Directly](https://secure.dc4.pageuppeople.com/apply/1125/gateway/default.aspx?c=apply&lJobID=5115952&lJobSourceTypeID=796&sLanguage=en-us) |
 | **Information System Security Engineer**<br>Unisity<br>Nessus, Nmap, Wireshark, CISSP | Annapolis, MD · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/information-system-security-engineer-unisity-llc-6b1238f32ecacd37dc646439?utm_source=github-software-us)<br>[Apply Directly](https://unisityllc.catsone.com/careers/118468/jobs/16848330/apply) |
 | **Software Engineer - All Levels**<br>Unisity<br>Java, Spring, JPA, JavaScript | Annapolis, MD · On-site | $158K–$300K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-all-levels-unisity-llc-6b1238f32ecacd37dc646449?utm_source=github-software-us)<br>[Apply Directly](https://unisityllc.catsone.com/careers/118468/jobs/16765554/apply) |
@@ -106,12 +108,10 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 | **Windows Automation Engineer**<br>Vanguard | Dallas, TX +1 · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/windows-automation-engineer-vanguard-6b107e2a69994ef389048427?utm_source=github-software-us)<br>[Apply Directly](https://vanguard.wd5.myworkdayjobs.com/contractors_restricted/job/DallasFt-Worth-TX/Windows-Automation-Engineer_184466) |
 | **Software Engineer**<br>KLA<br>C#, C++, Multithreading, OOP | Milpitas, CA · On-site | $95K–$161K | 1d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-kla-corporation-6b107dae69994ef389047e31?utm_source=github-software-us)<br>[Apply Directly](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineer_2643837) |
 | **SAP NS2 Expert DevOps Engineer**<br>SAP IT Business Systeme<br>Kubernetes, Serverless, Terraform, Ansible | Herndon, VA · Hybrid | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/sap-ns2-expert-devops-engineer-sap-it-business-systeme-6b1085fd69994ef38904cec6?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164888349-sap-ns2-expert-devops-engineer?oga=true) |
-| **Cloud &amp; Infrastructure Security Engineer, AVP - Cybersecurity**<br>Blackstone<br>Python, PowerShell, Bash, SIEM | New York, NY · On-site | $140K–$200K | 1d | [Details & Match](https://jobs.codemind.site/jobs/cloud-infrastructure-security-engineer-avp-cybersecurity-blackstone-6b107d2b69994ef389047bab?utm_source=github-software-us)<br>[Apply Directly](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Technology/job/New-York/Cloud---Infrastructure-Security-Engineer--AVP----Cybersecurity_46598-3) |
-| **AI Engineer and Architect**<br>Booz Allen Hamilton<br>Cybersecurity, Networking | Chantilly, VA · On-site | $113K–$257K | 1d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-and-architect-booz-allen-hamilton-6b107d2469994ef389047b4a?utm_source=github-software-us)<br>[Apply Directly](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Chantilly-VA/AI-Engineer-and-Architect_R0254598) |
 
 [← Previous](level-unspecified.md) · Page 2 of 9 · [Next →](level-unspecified-3.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 Junior jobs open to people in the US: remote, hybrid and on-site.
 
-64 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+64 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -73,7 +73,7 @@ Junior jobs open to people in the US: remote, hybrid and on-site.
 | **Full Stack Software Engineer I**<br>RTX<br>Java, Python, C++, Bitbucket | San Diego, CA · On-site | $63K–$120K | 4d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-software-engineer-i-onsite-rtx-6b0d9f6c9116455cddc2fa49?utm_source=github-software-us)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-SAN-DIEGO-SD1--8650-Balboa-Ave--SAN-ANTONIO-BLDG/Full-Stack-Software-Engineer-I--Onsite-_01881492) |
 | **Security Engineer I**<br>JPMorgan Chase &amp;<br>Secure Coding, Cryptography, Authentication | Plano, TX · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/security-engineer-i-jpmorgan-chase-co-6b09cd9c0684d913eb6cac69?utm_source=github-software-us)<br>[Apply Directly](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812586) |
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

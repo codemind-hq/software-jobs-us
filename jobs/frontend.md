@@ -4,7 +4,7 @@
 
 Frontend jobs open to people in the US: remote, hybrid and on-site.
 
-52 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+52 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -61,7 +61,7 @@ Frontend jobs open to people in the US: remote, hybrid and on-site.
 | **IBM Sterling OMS Next Gen Call Center Developer**<br>Omnisolve<br>React, Angular, JavaScript, TypeScript | Remote (US) | $100K–$125K | 4d | [Details & Match](https://jobs.codemind.site/jobs/ibm-sterling-oms-next-gen-call-center-developer-omnisolve-inc-6b0c855d6d9b978491b2bb66?utm_source=github-software-us)<br>[Apply Directly](https://omnisolve-inc.careerplug.com/jobs/3712250) |
 | **Front End Developer Mid**<br>Diverse Systems Group<br>JavaScript, Angular, AWS, PostgreSQL | Falls Church, VA · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/front-end-developer-mid-diverse-systems-group-llc-6b09c70e0684d913eb6be87b?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695433) |
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

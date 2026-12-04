@@ -4,7 +4,7 @@
 
 On-site jobs in the US, newest first.
 
-1,305 jobs from the last 7 days, newest first. Updated 2026-12-04 09:30 UTC.
+1,305 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -48,7 +48,7 @@ On-site jobs in the US, newest first.
 | **Sr Lead Software Engineer**<br>JPMorgan Chase &amp;<br>Java, Spring, Python, Node.js | Plano, TX +1 · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/sr-lead-software-engineer-jpmorgan-chase-co-6b0ffe281d3937a233ed2ecc?utm_source=github-software-us)<br>[Apply Directly](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811022) |
 | **Lead Software Engineer**<br>JPMorgan Chase &amp;<br>Java, Spring, Python, Node.js | Plano, TX +1 · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/lead-software-engineer-jpmorgan-chase-co-6b0ffe281d3937a233ed2ec5?utm_source=github-software-us)<br>[Apply Directly](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210811015) |
 | **Java-Python Developer**<br>Viseo Iberia<br>Java, Python, API, SQL | Miami, FL · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/java-python-developer-viseo-iberia-6b0feb461d3937a233ec8bd3?utm_source=github-software-us)<br>[Apply Directly](https://viseospain.applytojob.com/apply/TZyQYKfvHx/JavaPython-Developer) |
-| **Applied AI Engineer**<br>Auquan<br>Python, React, Next.js, FastAPI | New York, NY · On-site | $200K–$250K | 1d | [Details & Match](https://jobs.codemind.site/jobs/applied-ai-engineer-auquan-ltd-6b10b84e69994ef389062152?utm_source=github-software-us)<br>[Apply Directly](https://auquan.careers.hibob.com/jobs/e18e0b06-9678-477d-ad3a-097fa1b14350) |
+| **Applied AI Engineer**<br>Auquan<br>Python, React, Next.js, FastAPI | New York, NY · On-site | $200K–$250K | 2d | [Details & Match](https://jobs.codemind.site/jobs/applied-ai-engineer-auquan-ltd-6b10b84e69994ef389062152?utm_source=github-software-us)<br>[Apply Directly](https://auquan.careers.hibob.com/jobs/e18e0b06-9678-477d-ad3a-097fa1b14350) |
 | **Embedded Software Engineer**<br>Pae<br>C, C++, Python, Embedded Software | TX · On-site | $84K | 2d | [Details & Match](https://jobs.codemind.site/jobs/embedded-software-engineer-pae-6b0fdfbe9e25e4c463886ea5?utm_source=github-software-us)<br>[Apply Directly](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/Embedded-Software-Engineer_R0174251-11) |
 | **Data Engineer - Software Prototyping**<br>Invictus International Consulting<br>API Design, CI/CD | Reston, VA · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-software-prototyping-invictus-international-consulting-llc-6b115ab02ecacd37dc5e3b36?utm_source=github-software-us)<br>[Apply Directly](https://invictusic.applicantpro.com/jobs/4294268) |
 | **Computer Software Developer (Full Stack) Jr - Mid**<br>P17 Solutions<br>TypeScript, JavaScript, React, Angular | Egg Harbor Township, NJ · On-site | $65K–$81K | 2d | [Details & Match](https://jobs.codemind.site/jobs/computer-software-developer-full-stack-jr-mid-p17-solutions-llc-6b10791769994ef389045684?utm_source=github-software-us)<br>[Apply Directly](https://p17solutions.isolvedhire.com/jobs/1915512) |
@@ -111,7 +111,7 @@ On-site jobs in the US, newest first.
 
 [← Previous](onsite-4.md) · Page 5 of 14 · [Next →](onsite-6.md)
 
-**[Browse All 60,433 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
