@@ -6,14 +6,14 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 | Jobs | |
 |:--|--:|
-| Open US software jobs on CodeMind | **60,417** |
-| Eligible jobs posted in the last 7 days | **3,912** |
-| Published in this repo | **2,311** |
-| More eligible jobs, on CodeMind only | **1,601** |
+| Open US software jobs on CodeMind | **60,442** |
+| Eligible jobs posted in the last 7 days | **3,932** |
+| Published in this repo | **2,329** |
+| More eligible jobs, on CodeMind only | **1,603** |
 
-461 remote · 545 hybrid · 1,305 on-site · 90 Exclusive · 72% state a salary · Updated 2026-12-04 09:49 UTC
+463 remote · 552 hybrid · 1,314 on-site · 91 Exclusive · 72% state a salary · Updated 2026-12-04 12:00 UTC
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ⭐ **Star this repo** to keep it one click away in your GitHub stars: new jobs land twice a day, each with its skills, its salary when stated, and a link to apply on the employer's own site.
 
@@ -21,18 +21,18 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 ## Browse
 
-**Work type:** [Remote](jobs/remote.md) 461 · [Hybrid](jobs/hybrid.md) 545 · [On-site](jobs/onsite.md) 1,305  
-**Level:** [Junior](jobs/junior.md) 64 · [Mid-level](jobs/mid-level.md) 126 · [Senior](jobs/senior.md) 824 · [Staff & Principal](jobs/staff.md) 440 · [Manager](jobs/manager.md) 3 · [Unspecified](jobs/level-unspecified.md) 854  
-**Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 90
+**Work type:** [Remote](jobs/remote.md) 463 · [Hybrid](jobs/hybrid.md) 552 · [On-site](jobs/onsite.md) 1,314  
+**Level:** [Junior](jobs/junior.md) 64 · [Mid-level](jobs/mid-level.md) 129 · [Senior](jobs/senior.md) 830 · [Staff & Principal](jobs/staff.md) 447 · [Manager](jobs/manager.md) 3 · [Unspecified](jobs/level-unspecified.md) 856  
+**Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 91
 
 | Field | Jobs | Field | Jobs |
 |:--|--:|:--|--:|
-| [Backend](jobs/backend.md) | 438 | [Full Stack](jobs/fullstack.md) | 288 |
+| [Backend](jobs/backend.md) | 437 | [Full Stack](jobs/fullstack.md) | 292 |
 | [Frontend](jobs/frontend.md) | 52 | [Mobile](jobs/mobile.md) | 38 |
-| [Data Engineering](jobs/data.md) | 200 | [ML / AI](jobs/ml-ai.md) | 183 |
-| [DevOps / SRE](jobs/devops.md) | 354 | [Security](jobs/security.md) | 220 |
-| [QA / Test](jobs/qa.md) | 141 | [Embedded](jobs/embedded.md) | 167 |
-| [Software Engineer](jobs/software.md) | 230 |  |  |
+| [Data Engineering](jobs/data.md) | 203 | [ML / AI](jobs/ml-ai.md) | 188 |
+| [DevOps / SRE](jobs/devops.md) | 357 | [Security](jobs/security.md) | 220 |
+| [QA / Test](jobs/qa.md) | 141 | [Embedded](jobs/embedded.md) | 169 |
+| [Software Engineer](jobs/software.md) | 232 |  |  |
 
 ## Related Job Boards
 
@@ -42,8 +42,13 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Senior Software Engineer**<br>Intuitive<br>JavaScript, TypeScript, React, API Design | Sunnyvale, CA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-intuitive-6b12a63ca4f326aad4f4ee34?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/Intuitive/744000165217159-senior-software-engineer?oga=true) |
+| **Java Full Stack Developer**<br>Red Cedar Consultancy<br>Agile, Java, Spring, JPA | Remote (US) | — | today | [Details & Match](https://jobs.codemind.site/jobs/java-full-stack-developer-red-cedar-consultancy-6b129f9a7f4c9eb9c89d3b09?utm_source=github-software-us)<br>[Apply Directly](https://redcedarconsultancy.isolvedhire.com/jobs/1916679) |
+| **Emulation Engineer (eInfochips)**<br>Ac<br>TCL, Python, C, C++ | CA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/emulation-engineer-einfochips-ac-6b129b70f63cbeaeded3b26d?utm_source=github-software-us)<br>[Apply Directly](https://arrow.wd1.myworkdayjobs.com/AC/job/US-CA-San-Jose-California/Emulation-Engineer--eInfochips-_R250665) |
+| **Lead Software Engineer**<br>JPMorgan Chase<br>Test Automation, Distributed Systems, Analytics, Secure Coding | Plano, TX · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/lead-software-engineer-jpmorgan-chase-6b129f4d7f4c9eb9c89d38f1?utm_source=github-software-us)<br>[Apply Directly](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809936) |
 | **Business Intelligence Engineer, AWF Exports Visibility Team**<br>Amazon<br>SQL, ETL, Tableau, Power BI | Bellevue, WA · On-site | $82K–$144K | today | [Details & Match](https://jobs.codemind.site/jobs/business-intelligence-engineer-awf-exports-visibility-team-amazon-6b12864c22729226c13628a6?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10620779/apply) |
 | **ML Ops Engineer – Real-Time Fraud &amp; Payments Infrastructure**<br>Ant-Tech<br>Python, TypeScript, Node.js, MLflow | Chicago, IL · Hybrid | $120K–$180K | today | [Details & Match](https://jobs.codemind.site/jobs/ml-ops-engineer-real-time-fraud-payments-infrastructure-ant-tech-6b128a2e22729226c1363e7d?utm_source=github-software-us)<br>[Apply Directly](https://join.com/companies/ant-tech/17012143-ml-ops-engineer-real-time-fraud-and-payments-infrastructure) |
+| **Sr. Staff Software Engineer**<br>Coupang Internal<br>AWS, Azure, GCP, Terraform | Seattle, WA +1 · On-site | $174K | today | [Details & Match](https://jobs.codemind.site/jobs/sr-staff-software-engineer-coupang-internal-6b128ebf5908f92d168eab04?utm_source=github-software-us)<br>[Apply Directly](https://boards.greenhouse.io/coupanginternal/jobs/8444590?gh_jid=8444590) |
 | **Sr Engineer, System Tools**<br>BIOTRONIK<br>Unit Testing, Design Patterns | US · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/sr-engineer-system-tools-biotronik-6b125d272ecacd37dc656024?utm_source=github-software-us)<br>[Apply Directly](https://career012.successfactors.eu/career?career_ns=job_listing&company=C0001096615P&career_job_req_id=62816) |
 | **Staff Engineer**<br>Omnissa<br>C#, .NET, Java, SQL Server | Atlanta, GA · Hybrid | $165K–$260K | today | [Details & Match](https://jobs.codemind.site/jobs/staff-engineer-omnissa-6b1256922ecacd37dc65208d?utm_source=github-software-us)<br>[Apply Directly](https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Atlanta-Georgia-Office/Staff-Engineer_R-102551) |
 | **Senior Algorithm Engineer, Reinforcement Learning**<br>IntelliPro Group<br>Reinforcement Learning, Python, PyTorch, Deep Learning | Houston, TX +1 · On-site | $180K–$250K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-algorithm-engineer-reinforcement-learning-intellipro-group-inc-6b12518b2ecacd37dc650c1f?utm_source=github-software-us)<br>[Apply Directly](https://intellipro.applytojob.com/apply/sEZfFY3XE5/Senior-Algorithm-Engineer-Reinforcement-Learning) |
@@ -67,7 +72,7 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **Product Engineer (Starlink Enterprise)**<br>SpaceX<br>Networking, DHCP, BGP | Redmond, WA · On-site | $125K–$165K | today | [Details & Match](https://jobs.codemind.site/jobs/product-engineer-starlink-enterprise-spacex-6b121efd2ecacd37dc63c148?utm_source=github-software-us)<br>[Apply Directly](https://boards.greenhouse.io/spacex/jobs/8971151002?gh_jid=8971151002) |
 | **Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)**<br>Amazon<br>Generative AI, Agentic AI, C#, C++ | Austin, TX · On-site | $144K–$194K | today | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-measurement-ad-tech-and-data-science-mads-amazon-6b12146b2ecacd37dc638700?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10620651/apply) |
 | **QA Engineer**<br>VAS<br>SQL, Testrail, Agile, Scrum | WI · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-vas-6b1226a92ecacd37dc63e632?utm_source=github-software-us)<br>[Apply Directly](https://hdjm.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6/job/2304) |
-| **February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI)**<br>Eeho<br>Java, Python, C, C++ | Nashville, TN · On-site | $74K–$148K | today | [Details & Match](https://jobs.codemind.site/jobs/february-2027-undergrad-software-engineer-oracle-cloud-infrastructure-oci-eeho-6b1217de2ecacd37dc639fa9?utm_source=github-software-us)<br>[Apply Directly](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) |
+| **February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI)**<br>Oracle<br>Java, Python, C, C++ | Nashville, TN · On-site | $74K–$148K | today | [Details & Match](https://jobs.codemind.site/jobs/february-2027-undergrad-software-engineer-oracle-cloud-infrastructure-oci-oracle-6b1217de2ecacd37dc639fa9?utm_source=github-software-us)<br>[Apply Directly](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) |
 | **Senior Staff Embedded Software Engineer**<br>Ford Motor Company<br>C, C++, Python, RTOS | Palo Alto, CA · Hybrid | $167K–$317K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-staff-embedded-software-engineer-ford-motor-company-6b12118c2ecacd37dc637b4d?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BlueOvalCity/job/75244) |
 | **Cloud Engineer III**<br>Trace3<br>AWS, EC2, VPC, IAM | Denver, CO · Hybrid | $135K–$160K | today | [Details & Match](https://jobs.codemind.site/jobs/cloud-engineer-iii-trace3-6b1220e02ecacd37dc63c8bc?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/trace3/jobs/8444548?gh_jid=8444548) |
 | **Cloud Engineer II**<br>Trace3<br>AWS, EC2, VPC, IAM | Denver, CO · Hybrid | $110K–$135K | today | [Details & Match](https://jobs.codemind.site/jobs/cloud-engineer-ii-trace3-6b1220e02ecacd37dc63c8b6?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/trace3/jobs/8444465?gh_jid=8444465) |
@@ -75,7 +80,7 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **Application DevOps Engineer**<br>VAS<br>CI/CD, Terraform, CloudFormation, Bicep | WI · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/application-devops-engineer-vas-6b1226a92ecacd37dc63e62d?utm_source=github-software-us)<br>[Apply Directly](https://hdjm.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6/job/2303) |
 | **Software Security Engineer**<br>Arista Networks<br>C++, Python, Go, Cryptography | Austin, TX · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-security-engineer-arista-networks-6b1206162ecacd37dc633bb8?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/AristaNetworks/744000165142709-software-security-engineer?oga=true) |
 | **Senior Software Engineer II**<br>American Express<br>Python, Java, SDLC, Test Automation | Sunrise, FL +3 · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ii-american-express-6b1234022ecacd37dc644b58?utm_source=github-software-us)<br>[Apply Directly](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016573) |
-| **Principal Platform Software Engineer**<br>Eeho<br>Distributed Systems, Java, Linux, Automation | Seattle, WA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/principal-platform-software-engineer-eeho-6b1208d42ecacd37dc634c16?utm_source=github-software-us)<br>[Apply Directly](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352060) |
+| **Principal Platform Software Engineer**<br>Oracle<br>Distributed Systems, Java, Linux, Automation | Seattle, WA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/principal-platform-software-engineer-oracle-6b1208d42ecacd37dc634c16?utm_source=github-software-us)<br>[Apply Directly](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352060) |
 | **Senior AWS DevSecOps Engineer**<br>OmegaHires<br>AWS, DevSecOps, Infrastructure as Code, CI/CD | Palo Alto, CA · On-site | $80–$90/hr | today | [Details & Match](https://jobs.codemind.site/jobs/senior-aws-devsecops-engineer-omegahires-6b12593a2ecacd37dc6550ea?utm_source=github-software-us)<br>[Apply Directly](https://omegahires.applytojob.com/apply/EYgEeS8kcj/Senior-AWS-DevSecOps-Engineer) |
 | **ICAM Automation Engineer**<br>Koniag Government Services<br>Python, PowerShell, JavaScript, Java | Remote (US) | $140K–$155K | today | [Details & Match](https://jobs.codemind.site/jobs/icam-automation-engineer-remote-koniag-government-services-6b1200db2ecacd37dc630691?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/16936/apply) |
 | **AI Infrastructure Platform Engineer**<br>AMD<br>Kubernetes, CI/CD, Ansible, Terraform | San Jose, CA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/ai-infrastructure-platform-engineer-amd-6b1281e722729226c135ff40?utm_source=github-software-us)<br>[Apply Directly](https://careers.amd.com/jobs/102663?lang=en-us) |
@@ -87,17 +92,12 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **Senior Software Engineer**<br>Trident<br>Python, OOP, Distributed Systems, Test Automation | Sterling, VA · Hybrid | $108K–$163K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-trident-6b1200d62ecacd37dc630678?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3825f7a8-dec1-43e7-a9d0-eaac67e830d1&jobId=596905) |
 | **Associate AI/ML Engineer - Hybrid in Eden prairie, MN**<br>UnitedHealth Group<br>Machine Learning, AI, Data Engineering, Python | Eden Prairie, MN · Hybrid | $77K–$138K | today | [Details & Match](https://jobs.codemind.site/jobs/associate-ai-ml-engineer-hybrid-in-eden-prairie-mn-unitedhealth-group-6b11fb6d2ecacd37dc62e989?utm_source=github-software-us)<br>[Apply Directly](https://careers.unitedhealthgroup.com/job/eden-prairie/associate-ai-ml-engineer-hybrid-in-eden-prairie-mn/34088/99861949088) |
 | **IT Systems Engineer**<br>JCS Solutions<br>Networking, Linux, Cybersecurity | Arlington, VA · On-site | $87K–$127K | today | [Details & Match](https://jobs.codemind.site/jobs/it-systems-engineer-jcs-solutions-llc-6b11fb022ecacd37dc62e7d1?utm_source=github-software-us)<br>[Apply Directly](https://jcssolutions.applytojob.com/apply/N6wSmUvwd8/IT-Systems-Engineer) |
-| **Developer Relations**<br>Beacon Holdings<br>API, Claude Code, Python, TypeScript | San Francisco, CA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/developer-relations-beacon-holdings-6b121d572ecacd37dc63b997?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/beaconholdings/e7cf8760-25af-4188-9a1a-12bd000bba5c/application) |
-| **Software Development Engineer, Data Center Builder Tools**<br>Amazon<br>Python, Test Automation, CI/CD, Machine Learning | Denver, CO · On-site | $144K–$194K | today | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-data-center-builder-tools-amazon-6b11f9242ecacd37dc62df11?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10619577/apply) |
-| **Junior Cloud DevOps Engineer**<br>Grant Leading Technology<br>Kubernetes, AWS, Docker, Helm | Riverdale, MD · On-site | $90K–$110K | today | [Details & Match](https://jobs.codemind.site/jobs/junior-cloud-devops-engineer-grant-leading-technology-llc-6b11f8742ecacd37dc62db91?utm_source=github-software-us)<br>[Apply Directly](https://secure10.saashr.com/ta/6191408.careers?ShowJob=772169034) |
-| **Senior Engineer – Site Reliability Engineering**<br>Lseg<br>AWS, EKS, ECS, EC2 | US · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-engineer-site-reliability-engineering-lseg-6b11f7d32ecacd37dc62d49d?utm_source=github-software-us)<br>[Apply Directly](https://lseg.wd3.myworkdayjobs.com/Careers/job/USA-Allen-700-Central-Expressway/Senior-Engineer---Site-Reliability-Engineering_R0125752) |
-| **Senior QA and Automation Engineer**<br>Hpe<br>TCP/IP, UDP, DHCP, DNS | San Jose, CA · Hybrid | $160K–$325K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-qa-and-automation-engineer-hpe-6b11f7bf2ecacd37dc62d355?utm_source=github-software-us)<br>[Apply Directly](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/San-Jose-California-United-States-of-America/Senior-QA-and-Automation-Engineer_1218442-1) |
 
-The 50 newest of 2,311. Browse above for the rest.
+The 50 newest of 2,329. Browse above for the rest.
 
 ## Exclusive Jobs
 
-Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply. [All 90 Exclusive Jobs →](jobs/exclusive.md)
+Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply. [All 91 Exclusive Jobs →](jobs/exclusive.md)
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -109,18 +109,18 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 
 ## Hiring statistics
 
-From all 3,912 software jobs open to people in the US that CodeMind read from 1,647 employers' own career sites in the last 7 days (this list shows a selection of them). Recounted with every update.
+From all 3,932 software jobs open to people in the US that CodeMind read from 1,646 employers' own career sites in the last 7 days (this list shows a selection of them). Recounted with every update.
 
 | Field | Jobs | States a salary | Median salary |
 |:--|--:|--:|--:|
-| Backend | 765 | 76% | $169K |
-| DevOps / SRE | 604 | 69% | $150K |
-| Full Stack | 476 | 65% | $156K |
-| Software Engineer | 382 | 78% | $155K |
+| Backend | 764 | 76% | $169K |
+| DevOps / SRE | 607 | 69% | $150K |
+| Full Stack | 481 | 65% | $157K |
+| Software Engineer | 384 | 78% | $155K |
 | Security | 374 | 70% | $161K |
-| Data Engineering | 353 | 69% | $140K |
-| ML / AI | 299 | 80% | $193K |
-| Embedded | 284 | 70% | $160K |
+| Data Engineering | 357 | 69% | $140K |
+| ML / AI | 305 | 80% | $193K |
+| Embedded | 285 | 70% | $159K |
 | QA / Test | 233 | 70% | $136K |
 | Frontend | 87 | 71% | $146K |
 | Mobile | 55 | 80% | $183K |

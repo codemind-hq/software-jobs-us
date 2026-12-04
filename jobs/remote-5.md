@@ -4,10 +4,12 @@
 
 Remote jobs whose posting says they hire in the US, North America or the Americas.
 
-461 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+463 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Software Engineer - Intermediate - MARFORRES**<br>Nemean Solutions<br>.NET, C#, SQL, Python | Remote (US) | $95K–$120K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-intermediate-marforres-nemean-solutions-llc-6b0dd10d9116455cddc4331e?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697061) |
+| **Senior Software Engineer (Go/Rust, Distributed Systems &amp; AI-Native Engineering)**<br>Kaseya<br>Go, Rust, Distributed Systems, AWS | Remote (US) | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-go-rust-distributed-systems-ai-native-engineering-kasey-6b0dd5dd9116455cddc45237?utm_source=github-software-us)<br>[Apply Directly](https://www.kaseya.com/careers/jobs/id/6238092004/?gh_jid=6238092004) |
 | **Software Engineer 0-BY-TW-11**<br>Onyx Point<br>C++, Java, Python | Remote (US) | $78K–$250K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-0-by-tw-11-onyx-point-inc-6b0df8809116455cddc56877?utm_source=github-software-us)<br>[Apply Directly](https://onyxpointinc.catsone.com/careers/46015/jobs/16877285/apply) |
 | **Software Engineer 0-BY-SIG-01**<br>Onyx Point<br>Python, Kubernetes, Docker, Helm | Remote (US) | $78K–$250K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-0-by-sig-01-onyx-point-inc-6b0df8809116455cddc56897?utm_source=github-software-us)<br>[Apply Directly](https://onyxpointinc.catsone.com/careers/46015/jobs/16877276/apply) |
 | **COBOL/IDMS Developer**<br>CSCI Consulting<br>Senior Developer with at least 5 years of Mainframe IDMS and COBOL experience to support a federal project. | Remote (US) | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/cobol-idms-developer-csci-consulting-6b0d84759116455cddc2219d?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/csciconsulting/jobs/5496266008) |
@@ -58,8 +60,8 @@ Remote jobs whose posting says they hire in the US, North America or the America
 | **Sterling OMS Developer**<br>Omnisolve<br>Java, J2EE, SQL, DB2 | Remote (US) | $110K–$135K | 4d | [Details & Match](https://jobs.codemind.site/jobs/sterling-oms-developer-omnisolve-inc-6b0c855d6d9b978491b2bb6b?utm_source=github-software-us)<br>[Apply Directly](https://omnisolve-inc.careerplug.com/jobs/3712259) |
 | **IBM Sterling OMS Next Gen Call Center Developer**<br>Omnisolve<br>React, Angular, JavaScript, TypeScript | Remote (US) | $100K–$125K | 4d | [Details & Match](https://jobs.codemind.site/jobs/ibm-sterling-oms-next-gen-call-center-developer-omnisolve-inc-6b0c855d6d9b978491b2bb66?utm_source=github-software-us)<br>[Apply Directly](https://omnisolve-inc.careerplug.com/jobs/3712250) |
 | **Senior AI/ML Engineer**<br>OneZero Solutions<br>Python, R, PyTorch, TensorFlow | Remote (US) | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-ai-ml-engineer-onezero-solutions-6b0d6dbe9116455cddc17325?utm_source=github-software-us)<br>[Apply Directly](https://onezerollc.applicantpro.com/jobs/4289516) |
-| **Real-Time Data Engineer**<br>Bright Vision Technologies<br>RBAC, Python, Bash, Go | Remote (US) | $135K–$160K | 4d | [Details & Match](https://jobs.codemind.site/jobs/real-time-data-engineer-bright-vision-technologies-6b0bfc00952de4803d1813d8?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/HLOj9Pcslj/RealTime-Data-Engineer) |
-| **QA Engineer – Automation**<br>Bright Vision Technologies<br>Selenium, Cypress, Playwright, REST | Remote (US) | $115K–$130K | 4d | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-automation-bright-vision-technologies-6b0bfc00952de4803d1813df?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/7AMHxeEwjw/QA-Engineer-Automation) |
+| **Real-Time Data Engineer**<br>Bright Vision Technologies<br>RBAC, Python, Bash, Go | Remote (US) | $135K–$160K | 5d | [Details & Match](https://jobs.codemind.site/jobs/real-time-data-engineer-bright-vision-technologies-6b0bfc00952de4803d1813d8?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/HLOj9Pcslj/RealTime-Data-Engineer) |
+| **QA Engineer – Automation**<br>Bright Vision Technologies<br>Selenium, Cypress, Playwright, REST | Remote (US) | $115K–$130K | 5d | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-automation-bright-vision-technologies-6b0bfc00952de4803d1813df?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/7AMHxeEwjw/QA-Engineer-Automation) |
 | **Business Intelligence Developer**<br>C.H. Robinson<br>SQL, Power BI, Python, API | Remote (US) | $77K–$122K | 5d | [Details & Match](https://jobs.codemind.site/jobs/business-intelligence-developer-c-h-robinson-6b0ce608a824a49caf404172?utm_source=github-software-us)<br>[Apply Directly](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Business-Intelligence-Developer_R50268) |
 | **Principal Software Engineer (Cloud and AI Platforms)**<br>BlueFlag<br>Java, Python, Go, Kubernetes | Remote (US) | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-cloud-and-ai-platforms-blueflag-llp-6b0b0116fec10f6a43361ba9?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/blueflag/j/C72DF637A7) |
 | **Senior Software Engineer (Full Stack)**<br>Walrus<br>Django, PostgreSQL, Vue, GCP | Remote (US) | $190K–$280K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-full-stack-walrus-6b0ac395fec10f6a43318efc?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/walrusfi/aa6fd41d-bdbd-4e88-bf32-73af8aa3a662/application) |
@@ -72,7 +74,7 @@ Remote jobs whose posting says they hire in the US, North America or the America
 
 [← Previous](remote-4.md) · Page 5 of 5
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

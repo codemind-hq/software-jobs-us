@@ -4,10 +4,12 @@
 
 Remote jobs whose posting says they hire in the US, North America or the Americas.
 
-461 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+463 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Principal Firmware Engineer - Data Center Server Management**<br>NVIDIA<br>C++, Python, Git, Jira | Remote (US) | $285K–$546K | 1d | [Details & Match](https://jobs.codemind.site/jobs/principal-firmware-engineer-data-center-server-management-nvidia-6b10737169994ef38904310a?utm_source=github-software-us)<br>[Apply Directly](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Platform-Software-Engineer---Data-Center-Server-Management_JR1978573) |
+| **Senior Data Engineer**<br>Humana<br>SQL, Databricks, Python, Git | Remote (US) | $118K–$162K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-data-engineer-humana-6b1072d569994ef389042bbe?utm_source=github-software-us)<br>[Apply Directly](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Senior-Data-Engineer_R-432073) |
 | **Data Engineer**<br>Pipe Technologies<br>SQL, Data Modeling, dbt, Python | Remote (North America) | $150K–$180K | 1d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-pipe-technologies-6b109fe669994ef38905838e?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/pipetechnologies/jobs/4531128009) |
 | **SailPoint Engineering lead, IAM**<br>Hdep<br>Active Directory, ServiceNow, GitHub, CI/CD | Remote (US) | $140K–$180K | 1d | [Details & Match](https://jobs.codemind.site/jobs/sailpoint-engineering-lead-iam-hdep-6b1061e869994ef38903bde1?utm_source=github-software-us)<br>[Apply Directly](https://hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/8976) |
 | **Staff Software Development Engineer**<br>CVS Health<br>Python, PySpark, SQL, REST | Remote (US) | $107K–$284K | 1d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-development-engineer-cvs-health-6b105e4769994ef389039c1a?utm_source=github-software-us)<br>[Apply Directly](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/Staff-Software-Development-Engineer_R1108233) |
@@ -106,12 +108,10 @@ Remote jobs whose posting says they hire in the US, North America or the America
 | **Performance Engineering Architect**<br>Bright Vision Technologies<br>CI/CD, Version Control | Remote (US) | $115K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/performance-engineering-architect-bright-vision-technologies-6b0f315a254fdccafc5168de?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/sAehuPlJOJ/Performance-Engineering-Architect) |
 | **React Native Mobile Architect**<br>Bright Vision Technologies<br>TypeScript, JavaScript, React Native, REST | Remote (US) | $115K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/react-native-mobile-architect-bright-vision-technologies-6b0f315a254fdccafc5168d2?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/Yn9e79oUhT/React-Native-Mobile-Architect) |
 | **Lead Site Reliability Engineer**<br>Raymond James<br>Dynatrace, Datadog, Splunk, OpenTelemetry | Remote (US) | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/lead-site-reliability-engineer-raymond-james-6b0f4be7254fdccafc5229f1?utm_source=github-software-us)<br>[Apply Directly](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Remote-Florida---United-States/Lead-Site-Reliability-Engineer_R-0014040) |
-| **IT Security Engineer**<br>Viant Medical<br>Intune, Azure, PowerShell, REST | Remote (US) | $100K–$115K | 2d | [Details & Match](https://jobs.codemind.site/jobs/it-security-engineer-viant-medical-6b0f2ee4254fdccafc5154a8?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/medplast/CANDIDATEPORTAL/jobs/32055/apply) |
-| **Staff Software Development Engineer – Android**<br>CVS Health<br>Kotlin, Jetpack, CircleCI, Teamcity | Remote (US) | $107K–$284K | 2d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-development-engineer-android-cvs-health-6b0f2e49254fdccafc514b73?utm_source=github-software-us)<br>[Apply Directly](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/Staff-Software-Development-Engineer---Android_R1109548) |
 
 [← Previous](remote.md) · Page 2 of 5 · [Next →](remote-3.md)
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

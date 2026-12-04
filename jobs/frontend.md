@@ -4,7 +4,7 @@
 
 Frontend jobs open to people in the US: remote, hybrid and on-site.
 
-52 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+52 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -35,8 +35,8 @@ Frontend jobs open to people in the US: remote, hybrid and on-site.
 | **Senior UI Engineer**<br>ENFOS<br>React, Figma, GitLab, Docker | Durham, NC · On-site | $160K–$200K | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-ui-engineer-enfos-inc-6b0f3332254fdccafc517523?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/enfos-inc/j/25873065C9) |
 | **Front-End Development Engineer - TS/SCI**<br>Sunayu<br>React, HTML, CSS, JavaScript | Bethesda, MD · Hybrid | $87K–$157K | 2d | [Details & Match](https://jobs.codemind.site/jobs/front-end-development-engineer-ts-sci-sunayu-6b0f29f6254fdccafc5124bf?utm_source=github-software-us)<br>[Apply Directly](https://sunayu.bamboohr.com/careers/464) |
 | **Principal Front-End Software Engineer - TS/SCI**<br>Sunayu<br>HTML, CSS, React, JSON | Bethesda, MD · Hybrid | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/principal-front-end-software-engineer-ts-sci-sunayu-6b0f29f6254fdccafc5124ba?utm_source=github-software-us)<br>[Apply Directly](https://sunayu.bamboohr.com/careers/463) |
-| **UI/UX Engineer**<br>Nttlimited<br>Information Architecture, Interaction Design, Accessibility, User Research | Remote (US) | $92K–$147K | 2d | [Details & Match](https://jobs.codemind.site/jobs/ui-ux-engineer-nttlimited-6b0f248f254fdccafc50f05d?utm_source=github-software-us)<br>[Apply Directly](https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/New-York-United-States-of-America/UI-UX-Engineer_R-153057-1) |
-| **UI/UX Engineer**<br>Nttlimited<br>Information Architecture, Interaction Design, Accessibility, User Research | Remote (US) | $92K–$147K | 2d | [Details & Match](https://jobs.codemind.site/jobs/ui-ux-engineer-nttlimited-6b0f22b5254fdccafc50d9bc?utm_source=github-software-us)<br>[Apply Directly](https://nttlimited.wd3.myworkdayjobs.com/Internal_employees_not_on_Workday/job/New-York-United-States-of-America/UI-UX-Engineer_R-153057) |
+| **UI/UX Engineer**<br>NTT Data<br>Information Architecture, Interaction Design, Accessibility, User Research | Remote (US) | $92K–$147K | 2d | [Details & Match](https://jobs.codemind.site/jobs/ui-ux-engineer-ntt-data-6b0f248f254fdccafc50f05d?utm_source=github-software-us)<br>[Apply Directly](https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/New-York-United-States-of-America/UI-UX-Engineer_R-153057-1) |
+| **UI/UX Engineer**<br>NTT Data<br>Information Architecture, Interaction Design, Accessibility, User Research | Remote (US) | $92K–$147K | 2d | [Details & Match](https://jobs.codemind.site/jobs/ui-ux-engineer-ntt-data-6b0f22b5254fdccafc50d9bc?utm_source=github-software-us)<br>[Apply Directly](https://nttlimited.wd3.myworkdayjobs.com/Internal_employees_not_on_Workday/job/New-York-United-States-of-America/UI-UX-Engineer_R-153057) |
 | **Software Engineer II – Java/Spring, React**<br>JPMorgan Chase<br>Spring, OpenAPI, Java, J2EE | Chicago, IL · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-java-spring-react-jpmorgan-chase-6b0f20c3254fdccafc50c7a3?utm_source=github-software-us)<br>[Apply Directly](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809157) |
 | **Remote Software Engineer - Python/Typescript**<br>Turing Enterprise<br>Python, TypeScript, JavaScript, Go | Remote (US, North America) | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/remote-software-engineer-python-typescript-turing-enterprise-inc-6b0f0da5254fdccafc503ac1?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/turing-enterprise-inc/j/4E3208A4C0) |
 | **Principal Engineer, UX**<br>Baxter<br>Figma | Raleigh, NC · Hybrid | $120K–$165K | 2d | [Details & Match](https://jobs.codemind.site/jobs/principal-engineer-ux-baxter-6b0f02e3254fdccafc4fd239?utm_source=github-software-us)<br>[Apply Directly](https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Principal-Engineer--UX_JR-211526-1) |
@@ -61,7 +61,7 @@ Frontend jobs open to people in the US: remote, hybrid and on-site.
 | **IBM Sterling OMS Next Gen Call Center Developer**<br>Omnisolve<br>React, Angular, JavaScript, TypeScript | Remote (US) | $100K–$125K | 4d | [Details & Match](https://jobs.codemind.site/jobs/ibm-sterling-oms-next-gen-call-center-developer-omnisolve-inc-6b0c855d6d9b978491b2bb66?utm_source=github-software-us)<br>[Apply Directly](https://omnisolve-inc.careerplug.com/jobs/3712250) |
 | **Front End Developer Mid**<br>Diverse Systems Group<br>JavaScript, Angular, AWS, PostgreSQL | Falls Church, VA · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/front-end-developer-mid-diverse-systems-group-llc-6b09c70e0684d913eb6be87b?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695433) |
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

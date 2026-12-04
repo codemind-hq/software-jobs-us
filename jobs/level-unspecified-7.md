@@ -4,10 +4,13 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-854 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+856 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **SAP GTS ABAP Developer**<br>RTX<br>ABAP | Remote (US) | $87K–$165K | 3d | [Details & Match](https://jobs.codemind.site/jobs/sap-gts-abap-developer-rtx-6b0f2147254fdccafc50cb6b?utm_source=github-software-us)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-REMOTE/SAP-GTS-ABAP-Developer_01889418) |
+| **Deployment Engineer**<br>ManTech<br>Active Directory, DNS, PKI, VMware | VA · On-site | $92K–$154K | 3d | [Details & Match](https://jobs.codemind.site/jobs/deployment-engineer-mantech-6b0f46b6254fdccafc52097a?utm_source=github-software-us)<br>[Apply Directly](https://careers.mantech.com/en_US/careers/JobDetail/Deployment-Engineer/67342) |
+| **Software Engineer, Full-Stack – Platform**<br>SmithRx<br>Go, Java, JavaScript, React | Remote (US) | $106K–$158K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-full-stack-platform-smithrx-6b0f2ed8254fdccafc5150b2?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/smithrx/jobs/8966090002) |
 | **Software Development Engineer, EC2 UltraServer Availability**<br>Amazon<br>AWS | Seattle, WA · On-site | $144K–$194K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-ec2-ultraserver-availability-amazon-6b0f3c3e254fdccafc51c4fd?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10617916/apply) |
 | **Software Development Engineer, Eva Trust Team**<br>Amazon<br>Java, C++, C#, Perl | Bellevue, WA · On-site | $144K–$194K | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-eva-trust-team-amazon-6b0f3c3c254fdccafc51c413?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10617882/apply) |
 | **Full Stack Software Engineer (Angular, Java/Spring Boot, Node.js)**<br>Fmr<br>Angular, Java, Spring, Node.js | Merrimack, NH · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/full-stack-software-engineer-angular-java-spring-boot-node-js-fmr-6b0edce8254fdccafc4ead30?utm_source=github-software-us)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Merrimack-NH/Full-Stack-Software-Engineer--Angular--Java-Spring-Boot--Nodejs-_2137227) |
@@ -105,13 +108,10 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 | **IT Systems Engineer**<br>Entech Computer Services<br>Hyper-V, Citrix, SQL, Active Directory | Fort Lauderdale · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/it-systems-engineer-entech-computer-services-llc-6b0e006d9116455cddc59998?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697884) |
 | **Machine Learning Engineer, Sensor Simulation**<br>Nuro<br>Python, PyTorch | Mountain View, CA · On-site | $160K–$241K | 3d | [Details & Match](https://jobs.codemind.site/jobs/machine-learning-engineer-sensor-simulation-nuro-6b0e228b9116455cddc664e8?utm_source=github-software-us)<br>[Apply Directly](https://nuro.ai/careersitem?gh_jid=8430558) |
 | **Forensic Software Developer/Reverse Engineer: All Levels \[OCONUS Deployable\] – FUTURE NEED**<br>Cipher Tech Solutions<br>C, C++, C#, Java | Fayetteville, NC · On-site | $43–$96/hr | 3d | [Details & Match](https://jobs.codemind.site/jobs/forensic-software-developer-reverse-engineer-all-levels-oconus-deployable-future-6b0dc96d9116455cddc40b7e?utm_source=github-software-us)<br>[Apply Directly](https://ciphertechsolutions.applicantpro.com/jobs/4290218) |
-| **R&amp;D Software Engineer**<br>Heartland Food Products Group<br>Data Warehousing | Indianapolis, IN · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/r-d-software-engineer-heartland-food-products-group-6b0dc6519116455cddc3f9ae?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a9d8429a-5356-4228-86f5-cd2dac5863b5&jobId=959236) |
-| **Systems Integration/Test Engineer Asc - E1**<br>Lockheed Martin<br>LabVIEW, C, C++, Python | Orlando, FL · On-site | $58K–$108K | 3d | [Details & Match](https://jobs.codemind.site/jobs/systems-integration-test-engineer-asc-e1-lockheed-martin-6b0dd84d9116455cddc46497?utm_source=github-software-us)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478129775) |
-| **Data Engineer**<br>Fmr<br>SQL, Snowflake, PostgreSQL, SQL Server | Westlake, TX · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-fmr-6b0dc8339116455cddc40490?utm_source=github-software-us)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Westlake-TX/Data-Engineer_2138541-1) |
 
 [← Previous](level-unspecified-6.md) · Page 7 of 9 · [Next →](level-unspecified-8.md)
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

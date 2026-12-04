@@ -4,12 +4,12 @@
 
 Mobile jobs open to people in the US: remote, hybrid and on-site.
 
-38 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+38 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Software Engineer III - Backend/Kotlin**<br>Fanatics Betting &amp; Gaming<br>Kotlin, Java, REST, Spring | Remote (US) | $121K–$181K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-iii-backend-kotlin-remote-fanatics-betting-gaming-6b12295d2ecacd37dc63f44e?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4533037009) |
-| **Tech Lead, Testing &amp; QA 4C**<br>Genpact<br>Design Thinking, Postman | GLLC · Hybrid | $60K–$75K | today | [Details & Match](https://jobs.codemind.site/jobs/tech-lead-testing-qa-4c-genpact-6b1142aa69994ef389099425?utm_source=github-software-us)<br>[Apply Directly](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/3409-GLLC-Town-Sq-Alpharetta-GA---Client-Office/Tech-Lead--Testing---QA-4C_JR10039107) |
+| **Tech Lead, Testing &amp; QA 4C**<br>Genpact<br>Design Thinking, Postman | GLLC · Hybrid | $60K–$75K | 1d | [Details & Match](https://jobs.codemind.site/jobs/tech-lead-testing-qa-4c-genpact-6b1142aa69994ef389099425?utm_source=github-software-us)<br>[Apply Directly](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/3409-GLLC-Town-Sq-Alpharetta-GA---Client-Office/Tech-Lead--Testing---QA-4C_JR10039107) |
 | **Tech Lead Software Engineer - Digital \| Mobile**<br>Southwest Airlines<br>Unit Testing, Test Automation, TDD, Jira | Remote (US) | $165K–$184K | 1d | [Details & Match](https://jobs.codemind.site/jobs/tech-lead-software-engineer-digital-mobile-southwest-airlines-6b119bc52ecacd37dc602c28?utm_source=github-software-us)<br>[Apply Directly](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Tech-Lead-Software-Engineer---Digital---Mobile_R-2026-75265-1) |
 | **Principal Software Engineer – Full Stack Native Mobile &amp; Digital Experience**<br>Highmark Health<br>Java, Python, JavaScript, React | PA, PA · On-site | $129K–$219K | 1d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-full-stack-native-mobile-digital-experience-highmark-6b120d902ecacd37dc6367bc?utm_source=github-software-us)<br>[Apply Directly](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Principal-Software-Engineer_J287752) |
 | **Senior iOS Engineer, Core Engagement**<br>Raya<br>Swift, UIKit, MVVM, Networking | Remote (US) | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-ios-engineer-core-engagement-raya-6b10beb969994ef38906518b?utm_source=github-software-us)<br>[Apply Directly](https://jobs.lever.co/raya/0288e077-25b5-480a-8579-d9e8cb1c757c/apply) |
@@ -47,7 +47,7 @@ Mobile jobs open to people in the US: remote, hybrid and on-site.
 | **Senior Staff Engineer - Mobile Hybrid Developer**<br>Nagarro<br>React Native, React, JavaScript, TypeScript | Jacksonville, FL · Hybrid | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-staff-engineer-mobile-hybrid-developer-nagarro-6b0ddd009116455cddc497c8?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/Nagarro1/744000164337939-senior-staff-engineer-mobile-hybrid-developer?oga=true) |
 | **Android Engineer – Mobile Application Platform**<br>Target<br>Android, Kotlin | US · Hybrid | $75K–$136K | 4d | [Details & Match](https://jobs.codemind.site/jobs/android-engineer-mobile-application-platform-target-6b0de0ea9116455cddc4b119?utm_source=github-software-us)<br>[Apply Directly](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Android-Engineer---Mobile-Application-Platform_R0000480296-1) |
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

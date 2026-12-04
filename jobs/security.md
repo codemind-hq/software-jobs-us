@@ -4,7 +4,7 @@
 
 Security jobs open to people in the US: remote, hybrid and on-site.
 
-220 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+220 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -12,7 +12,7 @@ Security jobs open to people in the US: remote, hybrid and on-site.
 | **Senior Penetration Test Engineer**<br>Battelle Memorial Institute<br>Cybersecurity, Embedded Systems, Statistics | Washington, DC · On-site | $127K–$181K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-penetration-test-engineer-battelle-memorial-institute-6b123b322ecacd37dc647cab?utm_source=github-software-us)<br>[Apply Directly](https://career8.successfactors.com/career?career_ns=job_listing&company=battelle&career_job_req_id=76303) |
 | **Software Security Engineer**<br>Arista Networks<br>C++, Python, Go, Cryptography | Austin, TX · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-security-engineer-arista-networks-6b1206162ecacd37dc633bb8?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/AristaNetworks/744000165142709-software-security-engineer?oga=true) |
 | **Lead Engineer, IT Security (SIEM/Splunk)**<br>Raymond James<br>Splunk, Linux, Networking, API | Saint Petersburg, FL · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/lead-engineer-it-security-siem-splunk-raymond-james-6b11ff082ecacd37dc62fc6c?utm_source=github-software-us)<br>[Apply Directly](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Saint-Petersburg-Florida---United-States/Lead-Engineer--IT-Security--SIEM-Splunk-_R-0014074) |
-| **Senior Security Application Software Engineer**<br>Eeho | US · On-site | $86K–$187K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-security-application-software-engineer-eeho-6b11f8822ecacd37dc62dc6a?utm_source=github-software-us)<br>[Apply Directly](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352742) |
+| **Senior Security Application Software Engineer**<br>Oracle | US · On-site | $86K–$187K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-security-application-software-engineer-oracle-6b11f8822ecacd37dc62dc6a?utm_source=github-software-us)<br>[Apply Directly](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352742) |
 | **Staff Product Security Engineer**<br>Illumio<br>SAST, DAST, Container Security, Secure Coding | Sunnyvale, CA · Hybrid | $196K–$235K | today | [Details & Match](https://jobs.codemind.site/jobs/staff-product-security-engineer-illumio-6b12708d2ecacd37dc65dd7e?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/illumio/cd2e61cb-0e20-409c-a1b3-049c8c306ca1/application) |
 | **DoW - ISSO/ISSE - Information Systems Security Officer/Engineer - Cloud**<br>Tetrad Digital Integrity<br>Kubernetes, GKE, Azure, LLM | Arlington, VA · On-site | $125K–$150K | today | [Details & Match](https://jobs.codemind.site/jobs/dow-isso-isse-information-systems-security-officer-engineer-cloud-tetrad-digital-6b11e5972ecacd37dc6279e5?utm_source=github-software-us)<br>[Apply Directly](https://tetraddigitalintegrityllc.applytojob.com/apply/ByuiXmYM0s/DoW-ISSOISSE-Information-Systems-Security-OfficerEngineer-Cloud) |
 | **Security Engineer, AI Fraud and Abuse**<br>Town.com<br>AI, SQL, Anomaly Detection | San Francisco, CA · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/security-engineer-ai-fraud-and-abuse-town-com-inc-6b123b5d2ecacd37dc647fba?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/town/00fb7080-3d11-404e-aff2-5794eef64d52/application) |
@@ -111,7 +111,7 @@ Security jobs open to people in the US: remote, hybrid and on-site.
 
 Page 1 of 3 · [Next →](security-2.md)
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

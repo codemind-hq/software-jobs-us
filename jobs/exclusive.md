@@ -4,7 +4,7 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply.
 
-90 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+91 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -34,6 +34,7 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **Senior Systems Engineer – Angular / Node.js Full-Stack Developer**<br>Angular, JavaScript, TypeScript, Node.js | Remote (US) | $110K–$120K | today | [View Job](https://jobs.codemind.site/jobs/senior-systems-engineer-angular-node-js-full-stack-developer-6b119cf62ecacd37dc603900?utm_source=github-software-us) |
 | **Lead EHRI Engineer** | Remote (US) | $110K–$182K | today | [View Job](https://jobs.codemind.site/jobs/lead-ehri-engineer-6b1199172ecacd37dc60171e?utm_source=github-software-us) |
 | **Senior Business Intelligence Engineer – Looker &amp; Google Cloud**<br>Looker, GCP, Data Warehousing, Data Visualization | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/senior-business-intelligence-engineer-looker-google-cloud-6b11e2732ecacd37dc6265bf?utm_source=github-software-us) |
+| **Web Platform Engineer III (Headless CMS Platform)**<br>Next.js, React, JavaScript, TypeScript | Remote (US) | $100K–$129K | 1d | [View Job](https://jobs.codemind.site/jobs/web-platform-engineer-iii-headless-cms-platform-6b129b33f63cbeaeded3ade6?utm_source=github-software-us) |
 | **Applied AI Engineer, Programs**<br>JavaScript, TypeScript, Authentication, Claude | Remote (US) | $88K–$102K | 1d | [View Job](https://jobs.codemind.site/jobs/applied-ai-engineer-programs-6b126ed42ecacd37dc65d1b3?utm_source=github-software-us) |
 | **DevOps Engineer III**<br>AWS, IAM, EC2, Lambda | Remote (US) | $104K–$153K | 1d | [View Job](https://jobs.codemind.site/jobs/devops-engineer-iii-6b1266fb2ecacd37dc65a80d?utm_source=github-software-us) |
 | **Senior Integration Engineer**<br>HL7, FHIR, SQL, JavaScript | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/senior-integration-engineer-6b1266fc2ecacd37dc65a81d?utm_source=github-software-us) |
@@ -51,7 +52,7 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **Senior Software Engineer**<br>TypeScript, React, SQL Server, PostgreSQL | Remote (US) | — | 1d | [View Job](https://jobs.codemind.site/jobs/senior-software-engineer-6b103fbc69994ef38902aff1?utm_source=github-software-us) |
 | **PEGA Software Developer**<br>SOAP, REST, JMS, SQL | Remote (US) | $124K–$129K | 1d | [View Job](https://jobs.codemind.site/jobs/pega-software-developer-6b103bed69994ef38902999d?utm_source=github-software-us) |
 | **Data Platform Lead – AI Center of Excellence**<br>Snowflake, SQL, Python, Fivetran | Remote (US) | $175K–$195K | 1d | [View Job](https://jobs.codemind.site/jobs/data-platform-lead-ai-center-of-excellence-6b11615a2ecacd37dc5e8969?utm_source=github-software-us) |
-| **CAM Programmer** | Remote (US) | $80–$120/hr | 1d | [View Job](https://jobs.codemind.site/jobs/cam-programmer-6b0feec51d3937a233ec9de0?utm_source=github-software-us) |
+| **CAM Programmer** | Remote (US) | $80–$120/hr | 2d | [View Job](https://jobs.codemind.site/jobs/cam-programmer-6b0feec51d3937a233ec9de0?utm_source=github-software-us) |
 | **Senior Data Engineer**<br>dbt, Dagster, Airflow, Python | Remote (US) | $120K–$160K | 2d | [View Job](https://jobs.codemind.site/jobs/senior-data-engineer-6b10c93569994ef389069f04?utm_source=github-software-us) |
 | **Senior Software Engineer, API**<br>Ruby, Rails, PostgreSQL, API | Remote (US) | $140K–$170K | 2d | [View Job](https://jobs.codemind.site/jobs/senior-software-engineer-api-6b0f61f4254fdccafc52cb46?utm_source=github-software-us) |
 | **DevOps / Infrastructure Engineer \| Mercor**<br>Kubernetes, Infrastructure as Code, Cloud, CI/CD | Remote (US) | $80–$120/hr | 2d | [View Job](https://jobs.codemind.site/jobs/devops-infrastructure-engineer-mercor-6b0f4661254fdccafc52079e?utm_source=github-software-us) |
@@ -62,7 +63,7 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **Sr Front End Engineer**<br>React, Unit Testing, Tailwind, GraphQL | Remote (US) | — | 2d | [View Job](https://jobs.codemind.site/jobs/sr-front-end-engineer-6b0f1cf2254fdccafc50a5b1?utm_source=github-software-us) |
 | **Software Engineer**<br>React, JavaScript, TypeScript, Python | Remote (US) | $120K–$155K | 2d | [View Job](https://jobs.codemind.site/jobs/software-engineer-6b0ef637254fdccafc4f8121?utm_source=github-software-us) |
 | **Application Security Lead**<br>Java, Python, Go, JavaScript | Remote (US) | $170K–$210K | 2d | [View Job](https://jobs.codemind.site/jobs/application-security-lead-6b107fde69994ef389049771?utm_source=github-software-us) |
-| **Founding Developer Advocate &amp; Product Marketer: Open Source, AI Coding Tools &amp; Technical Content**<br>GitHub | Remote (US) | $300K | 2d | [View Job](https://jobs.codemind.site/jobs/founding-developer-advocate-product-marketer-open-source-ai-coding-tools-technic-6b0ff6091d3937a233ecd1c7?utm_source=github-software-us) |
+| **Founding Developer Advocate &amp; Product Marketer: Open Source, AI Coding Tools &amp; Technical Content**<br>GitHub | Remote (US) | $300K | 3d | [View Job](https://jobs.codemind.site/jobs/founding-developer-advocate-product-marketer-open-source-ai-coding-tools-technic-6b0ff6091d3937a233ecd1c7?utm_source=github-software-us) |
 | **Engineer - Cyber Security**<br>GitHub Copilot, Claude Code | Remote (US) | — | 3d | [View Job](https://jobs.codemind.site/jobs/engineer-cyber-security-6b0fdc529e25e4c463884281?utm_source=github-software-us) |
 | **SailPoint IdentityIQ (IIQ) Workflow Developer**<br>LDAP, Java, SAML, OpenID | Remote (US) | — | 3d | [View Job](https://jobs.codemind.site/jobs/sailpoint-identityiq-iiq-workflow-developer-6b0f9395254fdccafc53ee96?utm_source=github-software-us) |
 | **Senior Bioinformatics Software Engineer**<br>Python, AWS, Docker, CI/CD | Remote (US) | — | 3d | [View Job](https://jobs.codemind.site/jobs/senior-bioinformatics-software-engineer-6b0f91cb254fdccafc53e0f8?utm_source=github-software-us) |
@@ -87,7 +88,7 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **Sr. NOC Engineer** | Remote (US) | — | 3d | [View Job](https://jobs.codemind.site/jobs/sr-noc-engineer-6b0de9f09116455cddc508a6?utm_source=github-software-us) |
 | **IT Systems Engineer**<br>Bash, PowerShell, Python, Zapier | Remote (US) | $135K–$150K | 3d | [View Job](https://jobs.codemind.site/jobs/it-systems-engineer-6b0dba3a9116455cddc3a171?utm_source=github-software-us) |
 | **Core Database Engineer**<br>Java, C++, Rust, Claude Code | Remote (US) | $100K–$180K | 3d | [View Job](https://jobs.codemind.site/jobs/core-database-engineer-6b0dd8db9116455cddc4680c?utm_source=github-software-us) |
-| **Scientific / ML Engineer \| Mercor**<br>Python, PyTorch, JAX, TensorFlow | Remote (US) | $90–$140/hr | 3d | [View Job](https://jobs.codemind.site/jobs/scientific-ml-engineer-mercor-6b0d6b089116455cddc15657?utm_source=github-software-us) |
+| **Scientific / ML Engineer \| Mercor**<br>Python, PyTorch, JAX, TensorFlow | Remote (US) | $90–$140/hr | 4d | [View Job](https://jobs.codemind.site/jobs/scientific-ml-engineer-mercor-6b0d6b089116455cddc15657?utm_source=github-software-us) |
 | **DevSecOps Engineer**<br>Kubernetes, Helm, Jenkins, GitHub | Remote (US) | $99K–$121K | 4d | [View Job](https://jobs.codemind.site/jobs/devsecops-engineer-6b0e51569116455cddc78c93?utm_source=github-software-us) |
 | **DevSecOps Engineer- Senior**<br>Kubernetes, Helm, Jenkins, GitHub | Remote (US) | $117K–$142K | 4d | [View Job](https://jobs.codemind.site/jobs/devsecops-engineer-senior-6b0e51569116455cddc78c98?utm_source=github-software-us) |
 | **Backend Engineer - US Stocks**<br>Java, Go, Microservices, REST | Remote (US) | — | 4d | [View Job](https://jobs.codemind.site/jobs/backend-engineer-us-stocks-6b0cec5ba824a49caf406ebc?utm_source=github-software-us) |
@@ -99,7 +100,7 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **SAP NS2 Application Security Mid-Level**<br>Cybersecurity, AWS, Azure, GCP | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/sap-ns2-application-security-mid-level-6b0a05730684d913eb724cfe?utm_source=github-software-us) |
 | **Senior Platform Engineer**<br>Kubernetes, Terraform, PostgreSQL | Remote (US) | $81–$110/hr | 6d | [View Job](https://jobs.codemind.site/jobs/senior-platform-engineer-6b09e6f40684d913eb6f9ee8?utm_source=github-software-us) |
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,10 +4,12 @@
 
 Software Engineer jobs open to people in the US: remote, hybrid and on-site.
 
-230 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+232 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Associate Software Engineer**<br>Akamai Technologies | Remote (US) | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/associate-software-engineer-akamai-technologies-6b0d9e449116455cddc2ea16?utm_source=github-software-us)<br>[Apply Directly](https://fa-extu-dev3-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3411) |
+| **Application Developer (Reverse Engineer)**<br>Visionist<br>Linux, Assembly, Python, C++ | Laurel, MD · On-site | $150K–$205K | 4d | [Details & Match](https://jobs.codemind.site/jobs/application-developer-reverse-engineer-visionist-inc-6b0dff889116455cddc594b6?utm_source=github-software-us)<br>[Apply Directly](https://jobs.jobvite.com/visionist/job/o3I9Bfwf) |
 | **Systems Software Engineer - Power Triage**<br>Apple<br>C, C++, Python | San Diego, CA · On-site | $123K–$214K | 4d | [Details & Match](https://jobs.codemind.site/jobs/systems-software-engineer-power-triage-apple-6b0efe4b254fdccafc4fb810?utm_source=github-software-us)<br>[Apply Directly](https://jobs.apple.com/en-us/details/200697094-3543/systems-software-engineer-power-triage) |
 | **Software Engineer 0-BY-SIG-01**<br>Onyx Point<br>Python, Kubernetes, Docker, Helm | Remote (US) | $78K–$250K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-0-by-sig-01-onyx-point-inc-6b0df8809116455cddc56897?utm_source=github-software-us)<br>[Apply Directly](https://onyxpointinc.catsone.com/careers/46015/jobs/16877276/apply) |
 | **Software Engineer**<br>VENESCO | Fort Detrick, MD · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-venesco-llc-6b0da14f9116455cddc304d3?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695435) |
@@ -41,7 +43,7 @@ Software Engineer jobs open to people in the US: remote, hybrid and on-site.
 
 [← Previous](software-2.md) · Page 3 of 3
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

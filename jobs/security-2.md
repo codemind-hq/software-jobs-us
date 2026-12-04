@@ -4,7 +4,7 @@
 
 Security jobs open to people in the US: remote, hybrid and on-site.
 
-220 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+220 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -103,7 +103,7 @@ Security jobs open to people in the US: remote, hybrid and on-site.
 | **Cyber Incident Response Engineer**<br>NBCUniversal<br>EDR, MITRE ATT&amp;CK, Nist | Remote (US) | $115K–$140K | 3d | [Details & Match](https://jobs.codemind.site/jobs/cyber-incident-response-engineer-nbcuniversal-6b0d94c79116455cddc2ac8f?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/NBCUniversal3/744000164324914-cyber-incident-response-engineer?oga=true) |
 | **Sr. Staff Cyber Security Engineer**<br>Rivian<br>Python, Go, Terraform, Kubernetes | Palo Alto, CA · Hybrid | $200K–$266K | 3d | [Details & Match](https://jobs.codemind.site/jobs/sr-staff-cyber-security-engineer-rivian-6b0e37cc9116455cddc6d6c0?utm_source=github-software-us)<br>[Apply Directly](https://careers.rivian.com/jobs/38164?lang=en-us) |
 | **Information Security Engineer**<br>Mayo Clinic<br>CISSP, CISM | Rochester, MN · Hybrid | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/information-security-engineer-mayo-clinic-6b0d97e39116455cddc2c240?utm_source=github-software-us)<br>[Apply Directly](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/391887/apply/email?src=Eightfold) |
-| **Senior Security GRC Engineer**<br>Zendesk<br>Python, SQL, REST, JSON | Austin, TX · Hybrid | $145K–$217K | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-security-grc-engineer-zendesk-6b0d58cb9116455cddc0d1bf?utm_source=github-software-us)<br>[Apply Directly](https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Krakow-Poland/Senior-Security-GRC-Engineer_R35974) |
+| **Senior Security GRC Engineer**<br>Zendesk<br>Python, SQL, REST, JSON | Austin, TX · Hybrid | $145K–$217K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-security-grc-engineer-zendesk-6b0d58cb9116455cddc0d1bf?utm_source=github-software-us)<br>[Apply Directly](https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Krakow-Poland/Senior-Security-GRC-Engineer_R35974) |
 | **Sr. AI Security Engineer**<br>CrowdStrike<br>Cloud Security, Infrastructure as Code, Embeddings, Vector Databases | Remote (US) | $160K–$260K | 4d | [Details & Match](https://jobs.codemind.site/jobs/sr-ai-security-engineer-remote-crowdstrike-6b0d4178b5e9b00c4e960333?utm_source=github-software-us)<br>[Apply Directly](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Sr-AI-Security-Engineer--Remote-_R30872) |
 | **Information Security Engineer I**<br>Simmonsbank<br>Firewall, VPN, SIEM | Little Rock, AR · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/information-security-engineer-i-simmonsbank-6b0d147fb5e9b00c4e95187d?utm_source=github-software-us)<br>[Apply Directly](https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Little-Rock-AR/Information-Security-Engineer--I_R115836) |
 | **Senior Software Developer**<br>Lentech<br>Python, Bash, Perl, Assembly | Linthicum, MD · On-site | $232K–$253K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-developer-lentech-inc-6b0eb7a2254fdccafc4d6f68?utm_source=github-software-us)<br>[Apply Directly](https://lentechinc.applytojob.com/apply/ZbD3pcCfzq/Senior-Software-Developer) |
@@ -111,7 +111,7 @@ Security jobs open to people in the US: remote, hybrid and on-site.
 
 [← Previous](security.md) · Page 2 of 3 · [Next →](security-3.md)
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

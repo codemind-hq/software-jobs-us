@@ -4,10 +4,13 @@
 
 Mid-level jobs open to people in the US: remote, hybrid and on-site.
 
-126 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+129 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Cloud Software Engineer 2**<br>Onyx Point<br>Java, Quarkus, Agile | Remote (US) | $78K–$250K | 4d | [Details & Match](https://jobs.codemind.site/jobs/cloud-software-engineer-2-onyx-point-inc-6b0df8809116455cddc568d6?utm_source=github-software-us)<br>[Apply Directly](https://onyxpointinc.catsone.com/careers/46015/jobs/16877136/apply) |
+| **Software Engineer 2-BY-SIG-01**<br>Onyx Point<br>Python, Kubernetes, Docker, Helm | Remote (US) | $78K–$250K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-2-by-sig-01-onyx-point-inc-6b0df8809116455cddc56886?utm_source=github-software-us)<br>[Apply Directly](https://onyxpointinc.catsone.com/careers/46015/jobs/16877281/apply) |
+| **Software Engineer 2-BY-TW-10**<br>Onyx Point<br>C++, Java, Python, Kubernetes | Remote (US) | $78K–$250K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-2-by-tw-10-onyx-point-inc-6b0df8809116455cddc56881?utm_source=github-software-us)<br>[Apply Directly](https://onyxpointinc.catsone.com/careers/46015/jobs/16877282/apply) |
 | **Software Development Engineer II, Amazon Security Data Engineering**<br>Amazon<br>Design Patterns, Generative AI | San Luis Obispo, CA · On-site | $144K–$194K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-development-engineer-ii-amazon-security-data-engineering-amazon-6b0f2fdd254fdccafc515b4c?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10618296/apply) |
 | **AI Solutions Developer**<br>Board of Jewish Education<br>Python, HTML, CSS, JavaScript | New York, NY · Hybrid | $115K–$130K | 4d | [Details & Match](https://jobs.codemind.site/jobs/ai-solutions-developer-board-of-jewish-education-6b0eb7aa254fdccafc4d75ae?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=84fb366c-f951-41d6-ab4e-9ebdc9b34c3b&jobId=679625) |
 | **Devops Engineer II**<br>Hard Rock International<br>GitHub, Bitbucket, Jenkins, Azure DevOps | US · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/devops-engineer-ii-hard-rock-international-6b0dd5dd9116455cddc45210?utm_source=github-software-us)<br>[Apply Directly](https://seminolehardrock.wd503.myworkdayjobs.com/seminolehardrockcareers/job/Support-Services-Headquarters-Building/Devops-Engineer-II_R18207) |
@@ -37,7 +40,7 @@ Mid-level jobs open to people in the US: remote, hybrid and on-site.
 
 [← Previous](mid-level.md) · Page 2 of 2
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

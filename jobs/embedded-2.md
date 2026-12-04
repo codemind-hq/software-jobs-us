@@ -4,18 +4,20 @@
 
 Embedded jobs open to people in the US: remote, hybrid and on-site.
 
-167 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+169 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **DFT Engineer, Amazon Leo**<br>Amazon<br>JTAG | Austin, TX · On-site | $115K–$160K | 2d | [Details & Match](https://jobs.codemind.site/jobs/dft-engineer-amazon-leo-amazon-6b0f0975254fdccafc500776?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10617912/apply) |
+| **Wireless System Engineer (Ranging and Sensing)**<br>Apple<br>Signal Processing | Sunnyvale, CA · On-site | $185K–$325K | 2d | [Details & Match](https://jobs.codemind.site/jobs/wireless-system-engineer-ranging-and-sensing-apple-6b0f0cb6254fdccafc502b00?utm_source=github-software-us)<br>[Apply Directly](https://jobs.apple.com/en-us/details/200697235-3956/wireless-system-engineer-ranging-and-sensing) |
 | **Software Engineer**<br>M9 Solutions<br>Java, C++, Python, CSS | McLeansville, NC · Hybrid | $70K–$90K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-m9-solutions-6b0f3fb3254fdccafc51db4d?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/m9solutions/jobs/5311569007) |
 | **FPGA Embedded Software Engineer**<br>Trenton Systems<br>Embedded Linux, Linux, Bash, PowerShell | Duluth · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/fpga-embedded-software-engineer-trenton-systems-inc-6b0f30c5254fdccafc5162ed?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4202406) |
 | **Sr. Firmware Engineer**<br>Egup<br>Embedded Linux, C, C++, Python | Delaware, OH · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/sr-firmware-engineer-egup-6b0ef8a3254fdccafc4f926d?utm_source=github-software-us)<br>[Apply Directly](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286699) |
 | **Forward Engineer (Superconducting)**<br>TreQ<br>Python, Oscilloscope | Arlington, VA +1 · On-site | $120K–$160K | 2d | [Details & Match](https://jobs.codemind.site/jobs/forward-engineer-superconducting-treq-6b0ecea7254fdccafc4e4bf7?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/treq/j/97FB8B1096) |
 | **Lead, IPTL Software Engineer (Space Systems) : Sign-on bonus ($30K max)**<br>L3Harris | Wilmington, MA · On-site | $135K–$251K | 2d | [Details & Match](https://jobs.codemind.site/jobs/lead-iptl-software-engineer-space-systems-sign-on-bonus-30k-max-l3harris-6b0eb91a254fdccafc4d94a8?utm_source=github-software-us)<br>[Apply Directly](https://jobs.l3harris.com/job/Wilmington-Lead%2C-IPTL-Software-Engineer-%28Space-Systems%29-Sign-on-bonus-%28%2430K-max%29-MA-01887/1446946900/) |
 | **Senior Robot Programmer**<br>GABLETEK<br>PLC, Hmi | Troy, MI · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-robot-programmer-gabletek-6b100a771d3937a233ed9c93?utm_source=github-software-us)<br>[Apply Directly](https://gabletek.applytojob.com/apply/ObSx4BznE9/Senior-Robot-Programmer) |
-| **Senior DSP Algorithms Engineer I**<br>Rocket Lab USA<br>Signal Processing, FPGA, PCIe, Ethernet | Long Beach, CA · On-site | $132K–$198K | 2d | [Details & Match](https://jobs.codemind.site/jobs/senior-dsp-algorithms-engineer-i-rocket-lab-usa-6b0ea5d7254fdccafc4cf1d1?utm_source=github-software-us)<br>[Apply Directly](https://rocketlabusa.com/careers/positions/senior-dsp-algorithms-engineer-i-long-beach-ca-8004029003/) |
-| **Embedded Software Engineer**<br>Aerospacelab<br>C, Python, Linux, CMake | Louvain, LA · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/embedded-software-engineer-aerospacelab-6b0ea5d6254fdccafc4cf127?utm_source=github-software-us)<br>[Apply Directly](https://www.ectro.space/careers/embedded-software-engineer-35) |
+| **Senior DSP Algorithms Engineer I**<br>Rocket Lab USA<br>Signal Processing, FPGA, PCIe, Ethernet | Long Beach, CA · On-site | $132K–$198K | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-dsp-algorithms-engineer-i-rocket-lab-usa-6b0ea5d7254fdccafc4cf1d1?utm_source=github-software-us)<br>[Apply Directly](https://rocketlabusa.com/careers/positions/senior-dsp-algorithms-engineer-i-long-beach-ca-8004029003/) |
+| **Embedded Software Engineer**<br>Aerospacelab<br>C, Python, Linux, CMake | Louvain, LA · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/embedded-software-engineer-aerospacelab-6b0ea5d6254fdccafc4cf127?utm_source=github-software-us)<br>[Apply Directly](https://www.ectro.space/careers/embedded-software-engineer-35) |
 | **Software Engineer**<br>General Motors<br>C, MATLAB, Simulink, Git | Milford, MI · Hybrid | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-general-motors-6b0f4bcf254fdccafc522874?utm_source=github-software-us)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Software-Engineer_JR-202624990) |
 | **Embedded Software Engineer III - Contract**<br>Autonomous Solutions<br>C, C++, RTOS, Unit Testing | Logan, UT · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/embedded-software-engineer-iii-contract-autonomous-solutions-inc-6b10a3cc69994ef3890596fb?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701633) |
 | **Senior Robotics Software Engineer**<br>Palladyne AI<br>C++, Python, Embedded Linux | Salt Lake City, UT · On-site | $130K–$175K | 3d | [Details & Match](https://jobs.codemind.site/jobs/senior-robotics-software-engineer-palladyne-ai-6b0f58f3254fdccafc527b6f?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701902) |
@@ -78,7 +80,7 @@ Embedded jobs open to people in the US: remote, hybrid and on-site.
 
 [← Previous](embedded.md) · Page 2 of 2
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 Backend jobs open to people in the US: remote, hybrid and on-site.
 
-438 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+437 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -45,11 +45,10 @@ Backend jobs open to people in the US: remote, hybrid and on-site.
 | **Cleared Systems Engineer – AI Requirements**<br>Bestgate Engineering<br>Java, JavaScript, AWS, Jira | Annapolis, MD · On-site | $170K–$225K | 6d | [Details & Match](https://jobs.codemind.site/jobs/cleared-systems-engineer-ai-requirements-bestgate-engineering-6b0b011efec10f6a43361e56?utm_source=github-software-us)<br>[Apply Directly](https://bestgateengineering.applytojob.com/apply/d4wYgyZEMh/Cleared-Systems-Engineer-AI-Requirements) |
 | **Software Architect**<br>Booz Allen Hamilton<br>JavaScript, TypeScript, Angular, React | Chantilly, VA · On-site | $87K–$198K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-architect-booz-allen-hamilton-6b09a1750684d913eb684118?utm_source=github-software-us)<br>[Apply Directly](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Chantilly-VA/Software-Architect_R0234006) |
 | **Senior Software Engineer, Distributed Systems and Global Networking**<br>Sovera<br>C++, Python, Rust, Distributed Systems | Venice, CA · On-site | $190K–$260K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-distributed-systems-and-global-networking-sovera-6b09e1560684d913eb6edd40?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/sovera/fe441d37-0c7a-418b-ad30-62f9121c4234/application) |
-| **EDI Developer**<br>nexus IT group<br>SAP MM | Cincinnati, OH · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/edi-developer-nexus-it-group-6b0c100e952de4803d19b099?utm_source=github-software-us)<br>[Apply Directly](https://nexusitgroup.com/open-roles/edi-developer-cincinnati-oh-2090/) |
 
 [← Previous](backend-4.md) · Page 5 of 5
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

@@ -4,10 +4,17 @@
 
 Hybrid jobs in the US, newest first.
 
-545 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+552 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Principal Engineer - CI/CD**<br>Target<br>GitHub Actions, Go, Kubernetes | US · Hybrid | $168K–$303K | 4d | [Details & Match](https://jobs.codemind.site/jobs/principal-engineer-ci-cd-target-6b0de0ea9116455cddc4b121?utm_source=github-software-us)<br>[Apply Directly](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Principal-Engineer---CI-CD_R0000445160) |
+| **Software Engineer Stf - E4**<br>Lockheed Martin<br>C++, Rust, Git, Python | Virtual Four, NH · Hybrid | $109K–$202K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-stf-e4-lockheed-martin-6b0df4bf9116455cddc55493?utm_source=github-software-us)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478246659) |
+| **Sr Lead Software Engineer (Hybrid - Newark, NJ)**<br>Broadridge<br>Snowflake, AWS, AWS Glue, Airflow | Newark, NJ · Hybrid | $165K–$175K | 4d | [Details & Match](https://jobs.codemind.site/jobs/sr-lead-software-engineer-hybrid-newark-nj-broadridge-6b0def619116455cddc538ef?utm_source=github-software-us)<br>[Apply Directly](https://broadridge.wd5.myworkdayjobs.com/Careers/job/Newark-NJ/Sr-Lead-Software-Engineer--Hybrid---Newark--NJ-_JR1087819) |
+| **Software Engineer**<br>Visa<br>Java, Python, Node.js, C++ | Foster City, CA · Hybrid | $87K–$158K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-visa-6b0dd5e39116455cddc4552d?utm_source=github-software-us)<br>[Apply Directly](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Software-Engineer_REF088549W) |
+| **Senior Embedded Software Engineer**<br>Moog<br>Python | Buffalo, NY · Hybrid | $110K–$150K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-embedded-software-engineer-moog-inc-6b0dd5df9116455cddc452e7?utm_source=github-software-us)<br>[Apply Directly](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Senior-Embedded-Software-Engineer_R-26-21629) |
+| **Senior Software Engineer – Virtual Cloud Platform**<br>General Motors<br>C, C++, Python, Java | Milford, MI · Hybrid | $129K–$198K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-virtual-cloud-platform-general-motors-6b0da6379116455cddc323bd?utm_source=github-software-us)<br>[Apply Directly](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Senior-Software-Engineer---Virtual-Cloud-Platform_JR-202624734-1) |
+| **Mainframe Software Engineer Lead**<br>Fis<br>Mainframe, DB2, COBOL | US · Hybrid | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/mainframe-software-engineer-lead-fis-6b0dcb2b9116455cddc41377?utm_source=github-software-us)<br>[Apply Directly](https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-Lead_JR0310927) |
 | **AI Solutions Developer**<br>Board of Jewish Education<br>Python, HTML, CSS, JavaScript | New York, NY · Hybrid | $115K–$130K | 4d | [Details & Match](https://jobs.codemind.site/jobs/ai-solutions-developer-board-of-jewish-education-6b0eb7aa254fdccafc4d75ae?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=84fb366c-f951-41d6-ab4e-9ebdc9b34c3b&jobId=679625) |
 | **Senior Software Engineer**<br>Relativity<br>Java, Spring, CI/CD, Observability | IL · Hybrid | $126K–$190K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-relativity-6b0e08ef9116455cddc5c555?utm_source=github-software-us)<br>[Apply Directly](https://kcura.wd1.myworkdayjobs.com/External_Career_Site/job/Illinois/Senior-Software-Engineer_26-0548) |
 | **CUBE API Senior Developer**<br>Great American Insurance Group<br>Java, Groovy, REST, Oracle | Cincinnati, OH · Hybrid | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/cube-api-senior-developer-great-american-insurance-group-6b0dd5e19116455cddc453f0?utm_source=github-software-us)<br>[Apply Directly](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1) |
@@ -56,7 +63,7 @@ Hybrid jobs in the US, newest first.
 
 [← Previous](hybrid-5.md) · Page 6 of 6
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

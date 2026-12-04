@@ -4,7 +4,7 @@
 
 Software Engineer jobs open to people in the US: remote, hybrid and on-site.
 
-230 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+232 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -46,6 +46,8 @@ Software Engineer jobs open to people in the US: remote, hybrid and on-site.
 | **Software Engineer Staff - Clearance Required**<br>Lockheed Martin<br>Java, Cybersecurity, Virtualization, Containerization | Huntsville, AL · On-site | $121K–$224K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-staff-clearance-required-lockheed-martin-6b1187a02ecacd37dc5f8bb6?utm_source=github-software-us)<br>[Apply Directly](https://lockheedmartin.eightfold.ai/careers/job/996478289353) |
 | **RF Software Engineer L2 (DSP, C++, Linux)**<br>Unisity<br>C++, Linux, Python, Firmware | Annapolis, MD · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/rf-software-engineer-l2-dsp-c-linux-unisity-llc-6b1238f32ecacd37dc64643f?utm_source=github-software-us)<br>[Apply Directly](https://unisityllc.catsone.com/careers/118468/jobs/16846206/apply) |
 | **Senior Software Engineer**<br>Waypoint Human Capital<br>Firmware, Cybersecurity, DevSecOps | Huntsville, AL · On-site | $140K–$180K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-waypoint-human-capital-6b11e8482ecacd37dc62854f?utm_source=github-software-us)<br>[Apply Directly](https://waypointhumancapital.catsone.com/careers/95573/jobs/16878733/apply) |
+| **Yardi Systems Engineer**<br>Amh<br>Yardi, SQL Server, SQL | Las Vegas, NV · On-site | $105K–$132K | 1d | [Details & Match](https://jobs.codemind.site/jobs/yardi-systems-engineer-amh-6b129b5f7f4c9eb9c89d2534?utm_source=github-software-us)<br>[Apply Directly](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Applications-Manager-II_JR102384-1) |
+| **Senior Software Engineer I**<br>LexisNexis<br>Agile, Data Modeling, Java, J2EE | Raleigh, NC · On-site | $87K–$144K | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-i-lexisnexis-6b120be32ecacd37dc63590c?utm_source=github-software-us)<br>[Apply Directly](https://relx.wd3.myworkdayjobs.com/LexisNexisLegal/job/Raleigh-NC/Senior-Software-Engineer-I_R121447) |
 | **Principal R&amp;D Engineer**<br>Medtronic<br>CAD, SolidWorks, Minitab, MATLAB | Santa Ana, CA · On-site | $146K–$197K | 1d | [Details & Match](https://jobs.codemind.site/jobs/principal-r-d-engineer-medtronic-6b112dc269994ef3890902a4?utm_source=github-software-us)<br>[Apply Directly](https://medtronic.wd1.myworkdayjobs.com/RedeploymentMedtronicCareers/job/Santa-Ana-California-United-States-of-America/Principal-R-D-Engineer_R82828) |
 | **Senior Engineer, Software**<br>Nordsonhcm<br>CI/CD, Cybersecurity, DevOps, Embedded Systems | OH · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/senior-engineer-software-nordsonhcm-6b12667c2ecacd37dc65a34c?utm_source=github-software-us)<br>[Apply Directly](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Ohio---Dayton/Senior-Engineer--Software_REQ54244) |
 | **Journeyman Software Developer**<br>Gormat<br>Python, Microservices, Containerization, C | Annapolis, MD · On-site | $126K–$141K | 1d | [Details & Match](https://jobs.codemind.site/jobs/journeyman-software-developer-gormat-6b11ca942ecacd37dc61a31d?utm_source=github-software-us)<br>[Apply Directly](https://gormat.applicantpro.com/jobs/4295339) |
@@ -106,12 +108,10 @@ Software Engineer jobs open to people in the US: remote, hybrid and on-site.
 | **Software Verification Engineer - Networking**<br>NVIDIA<br>Python, Linux, Embedded Systems, Firmware | Westford, MA · On-site | $120K–$247K | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-verification-engineer-networking-nvidia-6b10fa4a69994ef38907e4a2?utm_source=github-software-us)<br>[Apply Directly](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---Networking_JR2030671) |
 | **Software Engineer III**<br>Scientific Research<br>PowerShell, Python, Java, PKI | North Charleston, SC · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-iii-scientific-research-corporation-6b105f9869994ef38903a958?utm_source=github-software-us)<br>[Apply Directly](https://careers-scires.icims.com/jobs/12297/software-engineer-iii/job) |
 | **Power App Developer**<br>All Native Group<br>Power Apps, Power Automate, Azure, SharePoint | Washington, DC · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/power-app-developer-all-native-group-6b106ab469994ef38903fcf4?utm_source=github-software-us)<br>[Apply Directly](https://careers-allnativegroup.icims.com/jobs/11045/2026-11045/job) |
-| **Engineer II - Controls**<br>Veregy | Phoenix, AZ · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/engineer-ii-controls-veregy-6b0f8b3f254fdccafc53ac32?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=615128) |
-| **JBC-P/MMC-S Software Support Representative, Camp Arifjan, Kuwait, Secret Clearance Required**<br>General Dynamics Information Technology | US · On-site | $39–$45/hr | 2d | [Details & Match](https://jobs.codemind.site/jobs/jbc-p-mmc-s-software-support-representative-camp-arifjan-kuwait-secret-clearance-6b10da5e69994ef38907158e?utm_source=github-software-us)<br>[Apply Directly](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/International/JBC-P-MMC-S-Software-Support-Representative--Camp-Arifjan--Kuwait--Secret-Clearance-Required_RQ232558-1) |
 
 Page 1 of 3 · [Next →](software-2.md)
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

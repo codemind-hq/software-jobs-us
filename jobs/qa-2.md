@@ -4,7 +4,7 @@
 
 QA / Test jobs open to people in the US: remote, hybrid and on-site.
 
-141 jobs from the last 7 days, newest first. Updated 2026-12-04 09:49 UTC.
+141 jobs from the last 7 days, newest first. Updated 2026-12-04 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -45,14 +45,14 @@ QA / Test jobs open to people in the US: remote, hybrid and on-site.
 | **Senior QA Automation Engineer**<br>Fiserv<br>Playwright, Cypress, Postman, JMeter | Alpharetta, GA · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-qa-automation-engineer-fiserv-6b0e00499116455cddc598da?utm_source=github-software-us)<br>[Apply Directly](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Senior-QA-Automation-Engineer_R-10407573) |
 | **SDET - Dallas, TX &amp; Tampa, FL - 6 to 12 years of experience (W2 Employment only)**<br>StradIT<br>Java, Selenium, TestNG, JUnit | Dallas, TX +1 · Hybrid | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/sdet-dallas-tx-tampa-fl-6-to-12-years-of-experience-w2-employment-only-stradit-6b0e2f0d9116455cddc6accd?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/stradit/j/8E7C0C0110) |
 | **Sr Software Test Engineer I**<br>Tandem Diabetes Care<br>JavaScript, C, C# | Barnes, CA · Hybrid | $119K–$145K | 4d | [Details & Match](https://jobs.codemind.site/jobs/sr-software-test-engineer-i-tandem-diabetes-care-6b0e12d69116455cddc61388?utm_source=github-software-us)<br>[Apply Directly](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---Barnes/Sr-Software-Test-Engineer-I_JR101432) |
-| **QA Engineer – Automation**<br>Bright Vision Technologies<br>Selenium, Cypress, Playwright, REST | Remote (US) | $115K–$130K | 4d | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-automation-bright-vision-technologies-6b0bfc00952de4803d1813df?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/7AMHxeEwjw/QA-Engineer-Automation) |
+| **QA Engineer – Automation**<br>Bright Vision Technologies<br>Selenium, Cypress, Playwright, REST | Remote (US) | $115K–$130K | 5d | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-automation-bright-vision-technologies-6b0bfc00952de4803d1813df?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/7AMHxeEwjw/QA-Engineer-Automation) |
 | **System Test Engineer**<br>NVIDIA<br>Python, Bash | CA · On-site | $131K–$254K | 5d | [Details & Match](https://jobs.codemind.site/jobs/system-test-engineer-nvidia-6b0d04a40d70137d132a600b?utm_source=github-software-us)<br>[Apply Directly](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Test-Engineer_JR2029021) |
 | **Test Automation Architect**<br>Fhlbc<br>C#, TypeScript, JavaScript, Playwright | Chicago, IL · Hybrid | $126K–$221K | 6d | [Details & Match](https://jobs.codemind.site/jobs/test-automation-architect-fhlbc-6b09e15c0684d913eb6edf37?utm_source=github-software-us)<br>[Apply Directly](https://fhlbc.wd1.myworkdayjobs.com/Search/job/Chicago/Test-Automation-Architect_R2600556) |
 | **Sr. Software Test Engineer (Contingent)**<br>RTX<br>Sr. | CO · On-site | $87K–$165K | 6d | [Details & Match](https://jobs.codemind.site/jobs/sr-software-test-engineer-contingent-rtx-6b09afe70684d913eb69aa44?utm_source=github-software-us)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CO-AURORA-S76--16430-E-Hughes-Dr--BLDG-S76/Sr-Software-Test-Engineer--Contingent-_01857373-1) |
 
 [← Previous](qa.md) · Page 2 of 2
 
-**[Browse All 60,417 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 60,442 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
