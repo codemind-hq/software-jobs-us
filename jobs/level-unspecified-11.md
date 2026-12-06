@@ -4,19 +4,17 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-1,005 jobs from the last 7 days, newest first. Updated 2026-12-06 00:00 UTC.
+1,003 jobs from the last 7 days, newest first. Updated 2026-12-06 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Forward Deployed Engineer**<br>Clera<br>TypeScript, React, PostgreSQL, Kubernetes | San Francisco, CA · On-site | $150K–$300K | 6d | [Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-clera-6b0cc2fa6d9b978491b3c96e?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/Clera/9cd9a5bd-32f3-47f3-8b17-fa3ca43040a7/application) |
-| **Software Engineer**<br>2HB<br>Java, Spring, Angular, REST | Annapolis, MD · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-2hb-incorporated-6b0ce1c8a824a49caf40310b?utm_source=github-software-us)<br>[Apply Directly](https://2hb.catsone.com/careers/64727/jobs/16876994/apply) |
-| **Web Developer**<br>2HB<br>Node.js, Angular, Elasticsearch, MongoDB | Chantilly, VA · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/web-developer-2hb-incorporated-6b0cedfda824a49caf4074a8?utm_source=github-software-us)<br>[Apply Directly](https://2hb.catsone.com/careers/64727/jobs/16877026/apply) |
-| **System Test Engineer**<br>NVIDIA<br>Python, Bash | CA · On-site | $131K–$254K | 6d | [Details & Match](https://jobs.codemind.site/jobs/system-test-engineer-nvidia-6b0d04a40d70137d132a600b?utm_source=github-software-us)<br>[Apply Directly](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Test-Engineer_JR2029021) |
-| **Business Intelligence Developer**<br>C.H. Robinson<br>SQL, Power BI, Python, API | Remote (US) | $77K–$122K | 6d | [Details & Match](https://jobs.codemind.site/jobs/business-intelligence-developer-c-h-robinson-6b0ce608a824a49caf404172?utm_source=github-software-us)<br>[Apply Directly](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Business-Intelligence-Developer_R50268) |
+| **Sterling OMS Developer**<br>Omnisolve<br>Java, J2EE, SQL, DB2 | Remote (US) | $110K–$135K | 6d | [Details & Match](https://jobs.codemind.site/jobs/sterling-oms-developer-omnisolve-inc-6b0c855d6d9b978491b2bb6b?utm_source=github-software-us)<br>[Apply Directly](https://omnisolve-inc.careerplug.com/jobs/3712259) |
+| **IBM Sterling OMS Next Gen Call Center Developer**<br>Omnisolve<br>React, Angular, JavaScript, TypeScript | Remote (US) | $100K–$125K | 6d | [Details & Match](https://jobs.codemind.site/jobs/ibm-sterling-oms-next-gen-call-center-developer-omnisolve-inc-6b0c855d6d9b978491b2bb66?utm_source=github-software-us)<br>[Apply Directly](https://omnisolve-inc.careerplug.com/jobs/3712250) |
+| **Systems Integration Engineer**<br>2HB<br>Systems Integration Engineer to support a government customer in Annapolis Junction, MD. | Annapolis, MD · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/systems-integration-engineer-2hb-incorporated-6b0ce1c8a824a49caf403117?utm_source=github-software-us)<br>[Apply Directly](https://2hb.catsone.com/careers/64727/jobs/16876989/apply) |
 
 [← Previous](level-unspecified-10.md) · Page 11 of 11
 
-**[Browse All 61,181 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 53,750 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
