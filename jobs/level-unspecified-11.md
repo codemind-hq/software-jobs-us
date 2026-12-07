@@ -4,17 +4,18 @@
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-1,003 jobs from the last 7 days, newest first. Updated 2026-12-06 12:00 UTC.
+1,004 jobs from the last 7 days, newest first. Updated 2026-12-07 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Sterling OMS Developer**<br>Omnisolve<br>Java, J2EE, SQL, DB2 | Remote (US) | $110K–$135K | 6d | [Details & Match](https://jobs.codemind.site/jobs/sterling-oms-developer-omnisolve-inc-6b0c855d6d9b978491b2bb6b?utm_source=github-software-us)<br>[Apply Directly](https://omnisolve-inc.careerplug.com/jobs/3712259) |
-| **IBM Sterling OMS Next Gen Call Center Developer**<br>Omnisolve<br>React, Angular, JavaScript, TypeScript | Remote (US) | $100K–$125K | 6d | [Details & Match](https://jobs.codemind.site/jobs/ibm-sterling-oms-next-gen-call-center-developer-omnisolve-inc-6b0c855d6d9b978491b2bb66?utm_source=github-software-us)<br>[Apply Directly](https://omnisolve-inc.careerplug.com/jobs/3712250) |
-| **Systems Integration Engineer**<br>2HB<br>Systems Integration Engineer to support a government customer in Annapolis Junction, MD. | Annapolis, MD · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/systems-integration-engineer-2hb-incorporated-6b0ce1c8a824a49caf403117?utm_source=github-software-us)<br>[Apply Directly](https://2hb.catsone.com/careers/64727/jobs/16876989/apply) |
+| **Experienced Hardware Emulation Software Engineer**<br>Boeing<br>C++, Java, JavaScript, Perl | CA · On-site | $135K–$183K | 6d | [Details & Match](https://jobs.codemind.site/jobs/experienced-hardware-emulation-software-engineer-boeing-6b0e310e9116455cddc6b68a?utm_source=github-software-us)<br>[Apply Directly](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---El-Segundo-CA/Experienced-Hardware-Emulation-Software-Engineer_JR2026519486) |
+| **Software Engineer**<br>UnitedHealth Group<br>AWS, GCP, Azure, REST | Remote (US) | $73K–$130K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-unitedhealth-group-6b0e2bea9116455cddc69bd6?utm_source=github-software-us)<br>[Apply Directly](https://careers.unitedhealthgroup.com/job/eden-prairie/software-engineer/34088/104015073792) |
+| **Data Engineer**<br>Mclaurin Aerospace<br>Data Modeling | Houston, TX · Hybrid | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-mclaurin-aerospace-6b0e283c9116455cddc68964?utm_source=github-software-us)<br>[Apply Directly](https://mclaurin.isolvedhire.com/jobs/1913892) |
+| **Software Engineer, Device Experience - HP IQ**<br>Hp<br>Java, C++ | San Francisco, CA · On-site | $85K–$143K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-device-experience-hp-iq-hp-6b0e26e69116455cddc68117?utm_source=github-software-us)<br>[Apply Directly](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineer--Device-Experience---HP-IQ_UNI4820) |
 
 [← Previous](level-unspecified-10.md) · Page 11 of 11
 
-**[Browse All 53,750 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 54,537 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
