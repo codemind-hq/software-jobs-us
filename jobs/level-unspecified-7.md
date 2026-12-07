@@ -1,10 +1,10 @@
 # Software jobs in the US with no stated level
 
-[← All jobs](../README.md) · [← Previous](level-unspecified-6.md) · Page 7 of 11 · [Next →](level-unspecified-8.md)
+[← All jobs](../README.md) · [← Previous](level-unspecified-6.md) · Page 7 of 10 · [Next →](level-unspecified-8.md)
 
 Jobs open to people in the US whose posting states no level: remote, hybrid and on-site.
 
-1,004 jobs from the last 7 days, newest first. Updated 2026-12-07 00:00 UTC.
+947 jobs from the last 7 days, newest first. Updated 2026-12-07 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -16,6 +16,7 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 | **LLM Evaluation Engineer**<br>Bright Vision Technologies<br>LLM Evaluation Engineer to contribute to AI-enabled software and intelligent applications. | Remote (US) | $115K–$165K | 5d | [Details & Match](https://jobs.codemind.site/jobs/llm-evaluation-engineer-bright-vision-technologies-6b0f315a254fdccafc5168d8?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/TFVrvUU8Sv/LLM-Evaluation-Engineer) |
 | **Mobile Test Architect**<br>Bright Vision Technologies<br>CI/CD, Version Control, Agile | Remote (US) | $115K–$165K | 5d | [Details & Match](https://jobs.codemind.site/jobs/mobile-test-architect-bright-vision-technologies-6b0f315a254fdccafc5168ea?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/XM99NygsbQ/Mobile-Test-Architect) |
 | **Robot Framework Engineer**<br>Bright Vision Technologies<br>Robot Framework, CI/CD, Version Control | Remote (US) | $115K–$165K | 5d | [Details & Match](https://jobs.codemind.site/jobs/robot-framework-engineer-bright-vision-technologies-6b0f315a254fdccafc5168fc?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/gHvlkYPiwo/Robot-Framework-Engineer) |
+| **React Native Mobile Architect**<br>Bright Vision Technologies<br>TypeScript, JavaScript, React Native, REST | Remote (US) | $115K–$165K | 5d | [Details & Match](https://jobs.codemind.site/jobs/react-native-mobile-architect-bright-vision-technologies-6b0f315a254fdccafc5168d2?utm_source=github-software-us)<br>[Apply Directly](https://brightvisiontechnologies.applytojob.com/apply/Yn9e79oUhT/React-Native-Mobile-Architect) |
 | **Software Engineer**<br>Northrop Grumman<br>.NET, Selenium, SQL Server, AI | CA · On-site | $92K–$138K | 5d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-northrop-grumman-6b0f2fe6254fdccafc515bf0?utm_source=github-software-us)<br>[Apply Directly](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/Software-Engineer_R10241797) |
 | **IT Security Engineer**<br>Viant Medical<br>Intune, Azure, PowerShell, REST | Remote (US) | $100K–$115K | 5d | [Details & Match](https://jobs.codemind.site/jobs/it-security-engineer-viant-medical-6b0f2ee4254fdccafc5154a8?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/medplast/CANDIDATEPORTAL/jobs/32055/apply) |
 | **Software Engineer**<br>Ford<br>Java, Spring, React, JavaScript | Dearborn, MI · Hybrid | $147K–$193K | 5d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ford-6b0f3b58254fdccafc51bf51?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75130) |
@@ -107,11 +108,10 @@ Jobs open to people in the US whose posting states no level: remote, hybrid and 
 | **Automation Programmer**<br>Health Care Service<br>SQL, C++, C#, Microsoft Access | Remote (US) | $70K–$126K | 5d | [Details & Match](https://jobs.codemind.site/jobs/automation-programmer-remote-health-care-service-corporation-6b0ee9c6254fdccafc4f270f?utm_source=github-software-us)<br>[Apply Directly](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/National-Remote/Automation-Programmer--REMOTE-_R0049300) |
 | **Angular Developer**<br>Endava<br>TypeScript, RXJS, HTML, CSS | Remote (US) | $100K–$170K | 5d | [Details & Match](https://jobs.codemind.site/jobs/angular-developer-endava-6b0ef623254fdccafc4f7ea3?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/Endava/744000164580608-angular-developer?oga=true) |
 | **AI Developer**<br>CareSource<br>Python, TensorFlow, PyTorch, scikit-learn | Remote (US) | $94K–$165K | 5d | [Details & Match](https://jobs.codemind.site/jobs/ai-developer-caresource-6b0f1b08254fdccafc50980e?utm_source=github-software-us)<br>[Apply Directly](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Developer_R12673-1) |
-| **AI Infrastructure Architect**<br>Healthfirst<br>AI Infrastructure Architect role at Healthfirst in a hybrid Florida position. | FL · Hybrid | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/ai-infrastructure-architect-healthfirst-6b0ede36254fdccafc4eb56f?utm_source=github-software-us)<br>[Apply Directly](https://healthfirst.wd1.myworkdayjobs.com/healthfirst/job/Hybrid---FL/AI-Infrastructure-Architect_R022152) |
 
-[← Previous](level-unspecified-6.md) · Page 7 of 11 · [Next →](level-unspecified-8.md)
+[← Previous](level-unspecified-6.md) · Page 7 of 10 · [Next →](level-unspecified-8.md)
 
-**[Browse All 54,537 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 54,534 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

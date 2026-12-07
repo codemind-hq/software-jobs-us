@@ -4,10 +4,13 @@
 
 ML / AI jobs open to people in the US: remote, hybrid and on-site.
 
-237 jobs from the last 7 days, newest first. Updated 2026-12-07 00:00 UTC.
+236 jobs from the last 7 days, newest first. Updated 2026-12-07 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Principal AI Engineer (cross-stream lead)**<br>Fis<br>Python, API, Data Pipelines, Generative AI | US · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-ai-engineer-cross-stream-lead-fis-6b0efc81254fdccafc4faded?utm_source=github-software-us)<br>[Apply Directly](https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-FL-JAX-347/Principal-AI-Engineer--cross-stream-lead-_JR0310701) |
+| **AI Engineer**<br>Granite Telecommunications<br>Python, LangChain, PyTorch, TensorFlow | Quincy, MA · On-site | $90K–$110K | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-granite-telecommunications-6b0f3c3e254fdccafc51c538?utm_source=github-software-us)<br>[Apply Directly](https://myjobs.adp.com/granitecareers/cx/job-details?reqId=5001241009406) |
+| **Sr. Software Engineer- AI/ML, AWS Neuron Distributed Training**<br>Amazon<br>PyTorch, JAX, TensorFlow | Seattle, WA · On-site | $168K–$227K | 6d | [Details & Match](https://jobs.codemind.site/jobs/sr-software-engineer-ai-ml-aws-neuron-distributed-training-amazon-6b0f3c3f254fdccafc51c585?utm_source=github-software-us)<br>[Apply Directly](https://account.amazon.jobs/jobs/10609943/apply) |
 | **GEN AI Software Engineer**<br>Woongjin<br>Python, Java, API, LLM | Plano, TX · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/gen-ai-software-engineer-woongjin-inc-6b0e11c59116455cddc60ddb?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/WJCompany/744000164416449-gen-ai-software-engineer?oga=true) |
 | **Gen AI Developer (Korean Bilingual)**<br>SBT Global<br>Python, Java, API, Microservices | Plano, TX · On-site | $9K/mo | 6d | [Details & Match](https://jobs.codemind.site/jobs/gen-ai-developer-korean-bilingual-sbt-global-inc-6b0e5fdd9116455cddc7df44?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017144116-gen-ai-developer-korean-bilingual-?oga=true) |
 | **Model Engineer, RL Training Framework**<br>SpaceX<br>Python, PyTorch, JAX, Rust | Palo Alto, CA · On-site | $160K–$250K | 6d | [Details & Match](https://jobs.codemind.site/jobs/model-engineer-rl-training-framework-spacex-6b0e0d3f9116455cddc5dc84?utm_source=github-software-us)<br>[Apply Directly](https://boards.greenhouse.io/spacex/jobs/8946298002?gh_jid=8946298002) |
@@ -41,14 +44,10 @@ ML / AI jobs open to people in the US: remote, hybrid and on-site.
 | **Technical Lead (AWS &amp; AI Engineering)**<br>Derex Technologies<br>Python, Generative AI, AWS Bedrock, Claude | Remote (US) | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/technical-lead-aws-ai-engineering-derex-technologies-inc-6b0dba349116455cddc3a057?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000164344416-technical-lead-aws-ai-engineering-?oga=true) |
 | **AI Engineer - AI Lab (m/w/d)**<br>Simon-Kucher<br>Python, LangChain, LangGraph, Vector Databases | Main, DE · Hybrid | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-ai-lab-m-w-d-simon-kucher-6b0ee142254fdccafc4ecbd0?utm_source=github-software-us)<br>[Apply Directly](https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4304) |
 | **AI/ML Engineer**<br>CSAA Insurance Group<br>Python, SQL, REST, Microservices | Remote (US) | $130K–$173K | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-ml-engineer-remote-csaa-insurance-group-6b0d9adf9116455cddc2d4e9?utm_source=github-software-us)<br>[Apply Directly](https://aaaie.wd1.myworkdayjobs.com/CSAACareers/job/Arizona---Home-Teleworkers/AI-ML-Engineer---Remote_R8078) |
-| **Senior MLOps Engineer**<br>Ignite IT<br>AWS, Linux, Python, Git | Suitland, MD · Hybrid | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-mlops-engineer-ignite-it-6b0e6bad9116455cddc830ce?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/ignite-33/j/E02B9E99C3) |
-| **Machine Learning Engineer – Recommendation Systems**<br>Premier Global Links<br>Machine Learning, Recommendation Systems, Neural Networks, Transformers | New York, NY · On-site | $200K–$260K | 6d | [Details & Match](https://jobs.codemind.site/jobs/machine-learning-engineer-recommendation-systems-premier-global-links-6b0db0729116455cddc35e4c?utm_source=github-software-us)<br>[Apply Directly](https://www.careers-page.com/premier-global-links/job/7X77R745) |
-| **AI Engineer II**<br>Oneok<br>Python, R, SQL, Spark | Tulsa, OK · On-site | $90K–$134K | 6d | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-ii-oneok-6b0e34549116455cddc6c687?utm_source=github-software-us)<br>[Apply Directly](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Tulsa-OK/AI-Engineer-II_R9208-1) |
-| **Principal Software Engineer (AI Platform) - Parametric**<br>Morgan Stanley<br>Python, OpenAI, Anthropic, LangChain | Minneapolis, MN +2 · Hybrid | $115K–$225K | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-ai-platform-parametric-morgan-stanley-6b0e2b3b9116455cddc69881?utm_source=github-software-us)<br>[Apply Directly](https://ms.wd5.myworkdayjobs.com/External/job/Minneapolis-Minnesota-United-States-of-America/Principal-Software-Engineer--AI-Platform----Parametric_PT-JR047283) |
 
 [← Previous](ml-ai-2.md) · Page 3 of 3
 
-**[Browse All 54,537 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 54,534 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
