@@ -4,20 +4,16 @@
 
 Staff & Principal jobs open to people in the US: remote, hybrid and on-site.
 
-506 jobs from the last 7 days, newest first. Updated 2026-12-08 00:00 UTC.
+502 jobs from the last 7 days, newest first. Updated 2026-12-08 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Staff Software Engineer, Cloud Systems**<br>Planet<br>Infrastructure as Code, GCP, Kubernetes, Linux | Remote (US) | $181K–$257K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-engineer-cloud-systems-planet-6b0e37729116455cddc6d457?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/planetlabs/jobs/8337787) |
-| **Engineer / Principal Systems Engineer - Prognostics / PHM**<br>Northrop Grumman<br>Python, Statistics, Signal Processing, Predictive Modeling | FL · On-site | $79K–$119K | 6d | [Details & Match](https://jobs.codemind.site/jobs/engineer-principal-systems-engineer-prognostics-phm-northrop-grumman-6b0f5d84254fdccafc52957a?utm_source=github-software-us)<br>[Apply Directly](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/Engineer---Principal-Systems-Engineer---Prognostics---PHM_R10236089) |
-| **Sr. Principal Software Systems Engineer**<br>Northrop Grumman | MD +1 · On-site | $141K–$221K | 6d | [Details & Match](https://jobs.codemind.site/jobs/sr-principal-software-systems-engineer-northrop-grumman-6b0f6990254fdccafc52f8dd?utm_source=github-software-us)<br>[Apply Directly](https://jobs.northropgrumman.com/careers/job/1340075652765) |
-| **Staff Systems Engineer, IVI Software**<br>Ford Motor Company<br>Wireshark | Palo Alto, CA · Hybrid | $150K–$284K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-systems-engineer-ivi-software-ford-motor-company-6b0e35949116455cddc6cc12?utm_source=github-software-us)<br>[Apply Directly](https://apply.ford.com/en/sites/CX_1/job/75072/apply/email?src=Eightfold) |
-| **Staff Systems Engineer, IVI Software**<br>Ford Model-e U.S.<br>Android, Linux, Wireshark | Palo Alto, CA · Hybrid | $150K–$284K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-systems-engineer-ivi-software-ford-model-e-u-s-6b0e2fd79116455cddc6b07f?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Ford-Model-e/job/75072) |
-| **Principal - Software Eng**<br>Ally<br>GraphQL, REST, Node.js, JavaScript | Charlotte, NC · Hybrid | $110K–$180K | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-eng-ally-6b0f17bd254fdccafc5082e6?utm_source=github-software-us)<br>[Apply Directly](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Principal---Software-Eng_R2601465) |
+| **Lead Data Engineer**<br>Children's National Hospital<br>Data Mining, C#, Java, Python | Inventa · On-site | $131K–$218K | 6d | [Details & Match](https://jobs.codemind.site/jobs/lead-data-engineer-children-s-national-hospital-6b0eb914254fdccafc4d9451?utm_source=github-software-us)<br>[Apply Directly](https://childrensnational.wd108.myworkdayjobs.com/CN_Careers/job/Inventa/Lead-Data-Engineer_R-002988) |
+| **NavRel Software Developer**<br>General Dynamics Information Technology<br>Java, JavaScript, Python, C++ | US · On-site | $130K–$173K | 6d | [Details & Match](https://jobs.codemind.site/jobs/navrel-software-developer-general-dynamics-information-technology-6b1009d21d3937a233ed814f?utm_source=github-software-us)<br>[Apply Directly](https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/USA-NE-Offutt-AFB/NavRel-Software-Developer_RQ233241) |
 
 [← Previous](staff-5.md) · Page 6 of 6
 
-**[Browse All 55,128 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 55,277 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
