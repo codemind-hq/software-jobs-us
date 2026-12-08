@@ -4,16 +4,17 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-4 jobs from the last 7 days, newest first. Updated 2026-12-07 12:00 UTC.
+5 jobs from the last 7 days, newest first. Updated 2026-12-08 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Dir, Engineering**<br>Vizient<br>Agentic AI, Agile | Chicago, IL · On-site | $135K–$237K | today | [Details & Match](https://jobs.codemind.site/jobs/dir-engineering-vizient-6b17311f298faf01d3c3f3fb?utm_source=github-software-us)<br>[Apply Directly](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Dir--Engineering_35481R-1) |
 | **Cybersecurity Engineer Supervisor**<br>US Venture<br>Network Security, Penetration Testing, CISSP, CISM | Columbus, OH · On-site | $140K–$155K | 3d | [Details & Match](https://jobs.codemind.site/jobs/cybersecurity-engineer-supervisor-us-venture-inc-6b165c3ef537ba575e9d5244?utm_source=github-software-us)<br>[Apply Directly](https://columbusairports.wd1.myworkdayjobs.com/Columbus_Airports1/job/Columbus-Ohio/Cybersecurity-Engineer-Supervisor_JR100542-1) |
-| **Supervisor, Software Support**<br>ASM<br>Networking, C++, C#, Python | US · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/supervisor-software-support-asm-6b11f8762ecacd37dc62dbaf?utm_source=github-software-us)<br>[Apply Directly](https://www.asm.com/open-vacancies/?gh_jid=5019912101) |
+| **Supervisor, Software Support**<br>ASM<br>Networking, C++, C#, Python | US · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/supervisor-software-support-asm-6b11f8762ecacd37dc62dbaf?utm_source=github-software-us)<br>[Apply Directly](https://www.asm.com/open-vacancies/?gh_jid=5019912101) |
 | **AVP, Penetration Tester (LLM)**<br>LPL Financial<br>Burp Suite, Claude, Nessus, Metasploit | Austin, TX · On-site | $129K–$214K | 4d | [Details & Match](https://jobs.codemind.site/jobs/avp-penetration-tester-llm-lpl-financial-6b12393f2ecacd37dc6465be?utm_source=github-software-us)<br>[Apply Directly](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Austin-TX/AVP--Penetration-Tester--LLM-_R-053105) |
-| **SVP, SAP SuccessFactors Engineering**<br>SAP IT Business Systeme<br>AI, Machine Learning, LLM, DevOps | Palo Alto, CA · Hybrid | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/svp-sap-successfactors-engineering-sap-it-business-systeme-6b1044e569994ef38902d81e?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164819354-svp-sap-successfactors-engineering?oga=true) |
+| **SVP, SAP SuccessFactors Engineering**<br>SAP IT Business Systeme<br>AI, Machine Learning, LLM, DevOps | Palo Alto, CA · Hybrid | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/svp-sap-successfactors-engineering-sap-it-business-systeme-6b1044e569994ef38902d81e?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164819354-svp-sap-successfactors-engineering?oga=true) |
 
-**[Browse All 54,534 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 55,128 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
