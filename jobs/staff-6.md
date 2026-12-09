@@ -4,16 +4,17 @@
 
 Staff & Principal jobs open to people in the US: remote, hybrid and on-site.
 
-502 jobs from the last 7 days, newest first. Updated 2026-12-08 12:00 UTC.
+503 jobs from the last 7 days, newest first. Updated 2026-12-09 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Lead Data Engineer**<br>Children's National Hospital<br>Data Mining, C#, Java, Python | Inventa · On-site | $131K–$218K | 6d | [Details & Match](https://jobs.codemind.site/jobs/lead-data-engineer-children-s-national-hospital-6b0eb914254fdccafc4d9451?utm_source=github-software-us)<br>[Apply Directly](https://childrensnational.wd108.myworkdayjobs.com/CN_Careers/job/Inventa/Lead-Data-Engineer_R-002988) |
-| **NavRel Software Developer**<br>General Dynamics Information Technology<br>Java, JavaScript, Python, C++ | US · On-site | $130K–$173K | 6d | [Details & Match](https://jobs.codemind.site/jobs/navrel-software-developer-general-dynamics-information-technology-6b1009d21d3937a233ed814f?utm_source=github-software-us)<br>[Apply Directly](https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/USA-NE-Offutt-AFB/NavRel-Software-Developer_RQ233241) |
+| **Staff Performance Automation Engineer**<br>Aerospike<br>Java, C++, Go, Python | Remote (US) | $180K–$230K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-performance-automation-engineer-aerospike-6b0f6975254fdccafc52f868?utm_source=github-software-us)<br>[Apply Directly](https://ats.rippling.com/aerospike-inc/jobs/f716a7f0-ba28-4736-9633-024fb1947f35) |
+| **Staff Engineer, FE Global Planning Layout**<br>Micron Technology<br>Navisworks, Revit | Boise, ID +1 · On-site | $96K–$193K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-engineer-fe-global-planning-layout-micron-technology-6b109de369994ef389057932?utm_source=github-software-us)<br>[Apply Directly](https://careers.micron.com/careers/job/45837268) |
+| **Principal Software Engineer**<br>Mksinst<br>C++, Java, C#, WPF | Beaverton, OR · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-mksinst-6b10b2f669994ef389060086?utm_source=github-software-us)<br>[Apply Directly](https://mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas/job/Beaverton-OR/Principal-Software-Engineer_R24314-1) |
 
 [← Previous](staff-5.md) · Page 6 of 6
 
-**[Browse All 55,277 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 55,856 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
