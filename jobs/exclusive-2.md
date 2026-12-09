@@ -1,20 +1,18 @@
-# Staff & Principal software jobs in the US
+# Exclusive Jobs
 
-[← All jobs](../README.md) · [← Previous](staff-5.md) · Page 6 of 6
+[← All jobs](../README.md) · [← Previous](exclusive.md) · Page 2 of 2
 
-Staff & Principal jobs open to people in the US: remote, hybrid and on-site.
+Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply.
 
-503 jobs from the last 7 days, newest first. Updated 2026-12-09 00:00 UTC.
+101 jobs from the last 7 days, newest first. Updated 2026-12-09 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Staff Performance Automation Engineer**<br>Aerospike<br>Java, C++, Go, Python | Remote (US) | $180K–$230K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-performance-automation-engineer-aerospike-6b0f6975254fdccafc52f868?utm_source=github-software-us)<br>[Apply Directly](https://ats.rippling.com/aerospike-inc/jobs/f716a7f0-ba28-4736-9633-024fb1947f35) |
-| **Staff Engineer, FE Global Planning Layout**<br>Micron Technology<br>Navisworks, Revit | Boise, ID +1 · On-site | $96K–$193K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-engineer-fe-global-planning-layout-micron-technology-6b109de369994ef389057932?utm_source=github-software-us)<br>[Apply Directly](https://careers.micron.com/careers/job/45837268) |
-| **Principal Software Engineer**<br>Mksinst<br>C++, Java, C#, WPF | Beaverton, OR · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-mksinst-6b10b2f669994ef389060086?utm_source=github-software-us)<br>[Apply Directly](https://mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas/job/Beaverton-OR/Principal-Software-Engineer_R24314-1) |
+| **PEGA Software Developer**<br>SOAP, REST, JMS, SQL | Remote (US) | $124K–$129K | 6d | [View Job](https://jobs.codemind.site/jobs/pega-software-developer-6b103bed69994ef38902999d?utm_source=github-software-us) |
 
-[← Previous](staff-5.md) · Page 6 of 6
+[← Previous](exclusive.md) · Page 2 of 2
 
-**[Browse All 55,856 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 55,507 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
