@@ -4,15 +4,20 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply.
 
-101 jobs from the last 7 days, newest first. Updated 2026-12-09 12:00 UTC.
+106 jobs from the last 7 days, newest first. Updated 2026-12-10 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **PEGA Software Developer**<br>SOAP, REST, JMS, SQL | Remote (US) | $124K–$129K | 6d | [View Job](https://jobs.codemind.site/jobs/pega-software-developer-6b103bed69994ef38902999d?utm_source=github-software-us) |
+| **Senior Business Intelligence Engineer – Looker &amp; Google Cloud**<br>Looker, GCP, Data Warehousing, Data Visualization | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-business-intelligence-engineer-looker-google-cloud-6b11e2732ecacd37dc6265bf?utm_source=github-software-us) |
+| **Document Management Developer**<br>SharePoint, REST, SOAP, SQL | Remote (US) | $145K–$165K | 6d | [View Job](https://jobs.codemind.site/jobs/document-management-developer-6b12b8f3a4f326aad4f58ea3?utm_source=github-software-us) |
+| **Lead Engineer - AI Payments App**<br>Distributed Systems, API, Observability, Automation | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/lead-engineer-ai-payments-app-6b16ebbd298faf01d3c1a358?utm_source=github-software-us) |
+| **Lead Engineer - Stock Trading App**<br>Distributed Systems, API, Observability, Automation | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/lead-engineer-stock-trading-app-6b16ebbc298faf01d3c1a2d4?utm_source=github-software-us) |
+| **Lead Engineer - Wealth Management App**<br>Distributed Systems, API, Observability, Automation | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/lead-engineer-wealth-management-app-6b16ebbd298faf01d3c1a313?utm_source=github-software-us) |
+| **Sr. VMware Engineer**<br>Ansible, Terraform, SCCM, Active Directory | Remote (US) | $137K–$182K | 6d | [View Job](https://jobs.codemind.site/jobs/sr-vmware-engineer-6b12395e2ecacd37dc6466a8?utm_source=github-software-us) |
 
 [← Previous](exclusive.md) · Page 2 of 2
 
-**[Browse All 55,507 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 55,857 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
