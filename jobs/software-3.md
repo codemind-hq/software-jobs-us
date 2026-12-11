@@ -4,16 +4,15 @@
 
 Software Engineer jobs open to people in the US: remote, hybrid and on-site.
 
-202 jobs from the last 7 days, newest first. Updated 2026-12-11 00:00 UTC.
+201 jobs from the last 7 days, newest first. Updated 2026-12-11 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Software/Computer Engineer**<br>ASRC Federal<br>C, C++, Python, Automation | Oklahoma City, OK · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-computer-engineer-asrc-federal-6b135db38fca2b4b18b923b0?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32436/apply) |
-| **Software/Computer Engineer**<br>ASRC Federal<br>C, C++, Python, VLAN | Oklahoma City, OK · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-computer-engineer-asrc-federal-6b135db38fca2b4b18b923be?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32459/apply) |
+| **Scientific Software Developer**<br>Cgg<br>C, C++, Unix, CUDA | Houston, TX · Hybrid | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/scientific-software-developer-cgg-6b12b34ba4f326aad4f562b2?utm_source=github-software-us)<br>[Apply Directly](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2) |
 
 [← Previous](software-2.md) · Page 3 of 3
 
-**[Browse All 55,703 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 55,446 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
