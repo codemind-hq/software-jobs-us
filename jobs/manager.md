@@ -4,19 +4,18 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-7 jobs from the last 7 days, newest first. Updated 2026-12-10 12:00 UTC.
+6 jobs from the last 7 days, newest first. Updated 2026-12-11 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Leader - Engineering**<br>DPR Construction<br>AI, Machine Learning, Data Science | Baltimore, MD · On-site | $185K–$311K | 1d | [Details & Match](https://jobs.codemind.site/jobs/leader-engineering-dpr-construction-6b1830cf01da7354e1779713?utm_source=github-software-us)<br>[Apply Directly](https://mydpr.wd5.myworkdayjobs.com/11212017/job/Baltimore-MD/Leader---Engineering_JR-18630-1) |
+| **Leader - Engineering**<br>DPR Construction<br>AI, Machine Learning, Data Science | Baltimore, MD · On-site | $185K–$311K | 2d | [Details & Match](https://jobs.codemind.site/jobs/leader-engineering-dpr-construction-6b1830cf01da7354e1779713?utm_source=github-software-us)<br>[Apply Directly](https://mydpr.wd5.myworkdayjobs.com/11212017/job/Baltimore-MD/Leader---Engineering_JR-18630-1) |
 | **AVP, AI Engineering &amp; Delivery**<br>Vizient<br>AI, LLM, API, Observability | Edina · On-site | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/avp-ai-engineering-delivery-vizient-6b18fc090135b1e9b88bc8f5?utm_source=github-software-us)<br>[Apply Directly](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Edina-MN-55435/AVP--AI-Engineering---Delivery_36177R) |
 | **Information Technology Supervisor, Infrastructure and Systems Engineering**<br>Hackensack Meridian Health<br>Linux, DNS, ITIL, VPN | Iselin, NJ · On-site | $172K | 2d | [Details & Match](https://jobs.codemind.site/jobs/information-technology-supervisor-infrastructure-and-systems-engineering-hackens-6b18981701da7354e17aea5a?utm_source=github-software-us)<br>[Apply Directly](https://careers-hackensackmeridianhealth.icims.com/jobs/190664/information-technology-supervisor%2c-infrastructure-and-systems-engineering/job) |
-| **Dir, Engineering**<br>Vizient<br>Agentic AI, Agile | Chicago, IL · On-site | $135K–$237K | 2d | [Details & Match](https://jobs.codemind.site/jobs/dir-engineering-vizient-6b17311f298faf01d3c3f3fb?utm_source=github-software-us)<br>[Apply Directly](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Dir--Engineering_35481R-1) |
+| **Dir, Engineering**<br>Vizient<br>Agentic AI, Agile | Chicago, IL · On-site | $135K–$237K | 3d | [Details & Match](https://jobs.codemind.site/jobs/dir-engineering-vizient-6b17311f298faf01d3c3f3fb?utm_source=github-software-us)<br>[Apply Directly](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Dir--Engineering_35481R-1) |
 | **AVP, Software Development**<br>LPL Financial<br>C#, .NET, AWS, REST | Fort Mill, SC +1 · On-site | $141K–$234K | 3d | [Details & Match](https://jobs.codemind.site/jobs/avp-software-development-lpl-financial-6b1751e3298faf01d3c4f603?utm_source=github-software-us)<br>[Apply Directly](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/AVP--Software-Development_R-054449-1) |
 | **Cybersecurity Engineer Supervisor**<br>US Venture<br>Network Security, Penetration Testing, CISSP, CISM | Columbus, OH · On-site | $140K–$155K | 6d | [Details & Match](https://jobs.codemind.site/jobs/cybersecurity-engineer-supervisor-us-venture-inc-6b165c3ef537ba575e9d5244?utm_source=github-software-us)<br>[Apply Directly](https://columbusairports.wd1.myworkdayjobs.com/Columbus_Airports1/job/Columbus-Ohio/Cybersecurity-Engineer-Supervisor_JR100542-1) |
-| **Supervisor, Software Support**<br>ASM<br>Networking, C++, C#, Python | US · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/supervisor-software-support-asm-6b11f8762ecacd37dc62dbaf?utm_source=github-software-us)<br>[Apply Directly](https://www.asm.com/open-vacancies/?gh_jid=5019912101) |
 
-**[Browse All 55,583 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 55,703 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
