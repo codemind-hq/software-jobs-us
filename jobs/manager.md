@@ -4,17 +4,17 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-5 jobs from the last 7 days, newest first. Updated 2026-12-12 00:00 UTC.
+5 jobs from the last 7 days, newest first. Updated 2026-12-12 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Leader - Engineering**<br>DPR Construction<br>AI, Machine Learning, Data Science | Baltimore, MD · On-site | $185K–$311K | 3d | [Details & Match](https://jobs.codemind.site/jobs/leader-engineering-dpr-construction-6b1830cf01da7354e1779713?utm_source=github-software-us)<br>[Apply Directly](https://mydpr.wd5.myworkdayjobs.com/11212017/job/Baltimore-MD/Leader---Engineering_JR-18630-1) |
-| **AVP, AI Engineering &amp; Delivery**<br>Vizient<br>AI, LLM, API, Observability | Edina · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/avp-ai-engineering-delivery-vizient-6b18fc090135b1e9b88bc8f5?utm_source=github-software-us)<br>[Apply Directly](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Edina-MN-55435/AVP--AI-Engineering---Delivery_36177R) |
-| **Information Technology Supervisor, Infrastructure and Systems Engineering**<br>Hackensack Meridian Health<br>Linux, DNS, ITIL, VPN | Iselin, NJ · On-site | $172K | 3d | [Details & Match](https://jobs.codemind.site/jobs/information-technology-supervisor-infrastructure-and-systems-engineering-hackens-6b18981701da7354e17aea5a?utm_source=github-software-us)<br>[Apply Directly](https://careers-hackensackmeridianhealth.icims.com/jobs/190664/information-technology-supervisor%2c-infrastructure-and-systems-engineering/job) |
+| **AVP, AI Engineering &amp; Delivery**<br>Vizient<br>AI, LLM, API, Observability | Edina · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/avp-ai-engineering-delivery-vizient-6b18fc090135b1e9b88bc8f5?utm_source=github-software-us)<br>[Apply Directly](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Edina-MN-55435/AVP--AI-Engineering---Delivery_36177R) |
+| **Information Technology Supervisor, Infrastructure and Systems Engineering**<br>Hackensack Meridian Health<br>Linux, DNS, ITIL, VPN | Iselin, NJ · On-site | $172K | 4d | [Details & Match](https://jobs.codemind.site/jobs/information-technology-supervisor-infrastructure-and-systems-engineering-hackens-6b18981701da7354e17aea5a?utm_source=github-software-us)<br>[Apply Directly](https://careers-hackensackmeridianhealth.icims.com/jobs/190664/information-technology-supervisor%2c-infrastructure-and-systems-engineering/job) |
 | **Dir, Engineering**<br>Vizient<br>Agentic AI, Agile | Chicago, IL · On-site | $135K–$237K | 4d | [Details & Match](https://jobs.codemind.site/jobs/dir-engineering-vizient-6b17311f298faf01d3c3f3fb?utm_source=github-software-us)<br>[Apply Directly](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Dir--Engineering_35481R-1) |
-| **AVP, Software Development**<br>LPL Financial<br>C#, .NET, AWS, REST | Fort Mill, SC +1 · On-site | $141K–$234K | 4d | [Details & Match](https://jobs.codemind.site/jobs/avp-software-development-lpl-financial-6b1751e3298faf01d3c4f603?utm_source=github-software-us)<br>[Apply Directly](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/AVP--Software-Development_R-054449-1) |
+| **AVP, Software Development**<br>LPL Financial<br>C#, .NET, AWS, REST | Fort Mill, SC +1 · On-site | $141K–$234K | 5d | [Details & Match](https://jobs.codemind.site/jobs/avp-software-development-lpl-financial-6b1751e3298faf01d3c4f603?utm_source=github-software-us)<br>[Apply Directly](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/AVP--Software-Development_R-054449-1) |
 
-**[Browse All 56,138 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 56,163 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
