@@ -4,10 +4,11 @@
 
 Senior jobs open to people in the US: remote, hybrid and on-site.
 
-900 jobs from the last 7 days, newest first. Updated 2026-12-13 00:00 UTC.
+899 jobs from the last 7 days, newest first. Updated 2026-12-13 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Senior Software Engineer**<br>Unity<br>C++, Rust, Node.js, HTML | Bellevue, WA · On-site | $130K–$220K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-unity-6b18404b01da7354e1780825?utm_source=github-software-us)<br>[Apply Directly](https://unitytech.wd1.myworkdayjobs.com/Unity/job/Bellevue-WA-USA/Senior-Software-Engineer_JOBREQ-2616430-1) |
 | **Sr Software Engineer, Core Services**<br>BlackSky<br>Java, REST, SQL, NoSQL | Remote (US) | $140K–$160K | 5d | [Details & Match](https://jobs.codemind.site/jobs/sr-software-engineer-core-services-blacksky-6b17b64f298faf01d3c813b6?utm_source=github-software-us)<br>[Apply Directly](https://boards.greenhouse.io/blacksky/jobs/8930128002?gh_jid=8930128002) |
 | **Senior Software Engineer Full Stack**<br>Thread Bank<br>React, TypeScript, API, Websockets | Nashville, TN · On-site | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-full-stack-thread-bank-6b17f3f401da7354e175500f?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715670) |
 | **AI Security Platform Engineer Sr**<br>Aep<br>Automation | Columbus, OH · On-site | $88K–$129K | 5d | [Details & Match](https://jobs.codemind.site/jobs/ai-security-platform-engineer-sr-aep-6b17487d298faf01d3c48836?utm_source=github-software-us)<br>[Apply Directly](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/AI-Security-Platform-Engineer-Sr_R21127) |
@@ -103,15 +104,14 @@ Senior jobs open to people in the US: remote, hybrid and on-site.
 | **Sr. Software Engineer - BlackLine**<br>Nike<br>API, SFTP, SQL, SAP | Beaverton, OR · Hybrid | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/sr-software-engineer-blackline-nike-6b181ecf01da7354e176efe3?utm_source=github-software-us)<br>[Apply Directly](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Sr-Software-Engineer---BlackLine_R-98569) |
 | **Remote**<br>24-MAG | Remote (US) | $115K–$230K | 5d | [Details & Match](https://jobs.codemind.site/jobs/remote-lean-4-developer-60-120-hour-equivalent-24-mag-6b16cabb298faf01d3c06566?utm_source=github-software-us)<br>[Apply Directly](https://www.careers-page.com/24-mag/job/3W79Y9YV) |
 | **Senior DevOps Engineer**<br>Exostar<br>Azure, Terraform, GitHub Actions, PowerShell | Herndon, VA · Hybrid | $130K–$160K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-devops-engineer-exostar-6b16e310298faf01d3c167c7?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.ultipro.com/EXO1000EXO/JobBoard/a74089e3-a720-eb42-08c6-31c7d206b3ea/OpportunityDetail?opportunityId=56c1f6ae-ea10-401c-a9fb-eb784ab5106c) |
-| **Senior Security Engineer**<br>Roche<br>Python, JavaScript, SAST, DAST | Remote (US) | $126K–$233K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-security-engineer-roche-6b16b9c4298faf01d3bfd81f?utm_source=github-software-us)<br>[Apply Directly](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Senior-Security-Engineer_202612-131439-1) |
+| **Senior Software Engineer**<br>PointOne<br>AI | New York, NY · On-site | $150K–$220K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-pointone-6b1e7ca0a76ec529db13b697?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/PointOne/d9fce9c8-016f-4b9f-b930-08f52a9c9104/application) |
+| **Security &amp; Infrastructure Engineer**<br>PointOne<br>AWS, IAM, VPC, CDK | New York, NY · On-site | $160K–$220K | 5d | [Details & Match](https://jobs.codemind.site/jobs/security-infrastructure-engineer-pointone-6b12cdfca4f326aad4f61f09?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/PointOne/e57df388-58d1-41b5-b388-6b4ad41a6c57/application) |
 | **Senior Data Engineer**<br>Robots and Pencils<br>SQL, Python, Scala, Java | US · Hybrid | $120K–$160K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-data-engineer-robots-and-pencils-6b16e565298faf01d3c17930?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/robotsandpencils/jobs/5500823008) |
 | **SAS Data Modeler &amp; Programmer - AML (Anti-Money Laundering) &amp; Credit Risk**<br>Tiger Analytics<br>SAS, SQL | Columbus, OH · Hybrid | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/sas-data-modeler-programmer-aml-anti-money-laundering-credit-risk-tiger-analytic-6b16b459298faf01d3bf9b9c?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/tiger-analytics/j/77B77D5F9E) |
-| **Sr. iOS Developer**<br>Streamline<br>Objective-C, Swift, SwiftUI, REST | WA +1 · Hybrid | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/sr-ios-developer-streamline-6b18015301da7354e175d6db?utm_source=github-software-us)<br>[Apply Directly](https://streamlinedigital.applytojob.com/apply/NXCsSVLDYa/Sr-IOS-Developer) |
-| **SENIOR DATABASE DEVELOPER**<br>TCM Bank NA<br>SQL Server, ETL, Data Warehousing, Agile | Remote (US) | $111K–$125K | 5d | [Details & Match](https://jobs.codemind.site/jobs/senior-database-developer-tcm-bank-na-6b17f44c01da7354e1755a21?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/icba/CANDIDATEPORTAL/jobs/1777/apply) |
 
 [← Previous](senior-7.md) · Page 8 of 9 · [Next →](senior-9.md)
 
-**[Browse All 56,227 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 49,055 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

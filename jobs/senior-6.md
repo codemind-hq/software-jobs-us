@@ -4,10 +4,11 @@
 
 Senior jobs open to people in the US: remote, hybrid and on-site.
 
-900 jobs from the last 7 days, newest first. Updated 2026-12-13 00:00 UTC.
+899 jobs from the last 7 days, newest first. Updated 2026-12-13 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Software Engineer, ML Infrastructure, Level 4, ML Platform Experience**<br>Snap<br>Python, Java, Go, LLM | Los Angeles, CA · Hybrid | $133K–$235K | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ml-infrastructure-level-4-ml-platform-experience-snap-inc-6b19b76b94838e526daa65c7?utm_source=github-software-us)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-2) |
 | **Senior System Engineer**<br>ManTech<br>Linux, Windows Server, Ansible, Puppet | MD · On-site | $128K–$214K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-system-engineer-mantech-6b19c34e94838e526daaec11?utm_source=github-software-us)<br>[Apply Directly](https://mantech.avature.net/en_US/careers/JobDetail/Senior-System-Engineer/67467) |
 | **Senior Cyber Security Engineer**<br>ManTech<br>ServiceNow, Linux, TCP/IP, Network Security | VA · On-site | $115K–$190K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-cyber-security-engineer-mantech-6b19c13794838e526daacd2a?utm_source=github-software-us)<br>[Apply Directly](https://careers.mantech.com/en_US/careers/JobDetail/Senior-Cyber-Security-Engineer/67461) |
 | **Senior Business Intelligence Report Developer**<br>DCI Donor Services<br>SQL, Power BI, Data Visualization | West Sacramento, CA +1 · On-site | $80K–$100K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-business-intelligence-report-developer-dci-donor-services-inc-6b1944d92fe809933c5a049e?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=604abd93-4691-4f0c-bb2a-00acba6ca943&jobId=575180) |
@@ -107,11 +108,10 @@ Senior jobs open to people in the US: remote, hybrid and on-site.
 | **Sr. Data Engineer**<br>Strive Health<br>Agile, Scrum, Kanban, Data Pipelines | Denver, CO · Hybrid | $109K–$136K | 4d | [Details & Match](https://jobs.codemind.site/jobs/sr-data-engineer-strive-health-6b185ed401da7354e1791264?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/strivehealth/jobs/4733650006) |
 | **Senior Systems Engineer - Ultrasound (Cambridge, MA or Bothell, WA)**<br>Philips<br>C++, CUDA, Signal Processing, Image Processing | Cambridge, MA · Hybrid | $142K–$227K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-systems-engineer-ultrasound-cambridge-ma-or-bothell-wa-philips-6b181e4e01da7354e176e287?utm_source=github-software-us)<br>[Apply Directly](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Systems-Design-Engineer_591124) |
 | **Senior Identity Engineer**<br>Acuity<br>Azure, AWS, JWT, Node.js | Conyers, GA · On-site | $121K–$261K | 4d | [Details & Match](https://jobs.codemind.site/jobs/senior-identity-engineer-acuity-inc-6b181de501da7354e176dbc9?utm_source=github-software-us)<br>[Apply Directly](https://careers.acuityinc.com/job/Conyers-Senior-Identity-Engineer-GA-30012/1456758100/) |
-| **Software Engineer 3 (FST - 156)**<br>SageCor Solutions | Annapolis Junction, MD · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-3-fst-156-sagecor-solutions-6b196e4194838e526da7fabf?utm_source=github-software-us)<br>[Apply Directly](https://jobs.jobvite.com/sagecor/job/oQacBfwx) |
 
 [← Previous](senior-5.md) · Page 6 of 9 · [Next →](senior-7.md)
 
-**[Browse All 56,227 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 49,055 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
