@@ -4,19 +4,22 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply.
 
-105 jobs from the last 7 days, newest first. Updated 2026-12-14 00:00 UTC.
+108 jobs from the last 7 days, newest first. Updated 2026-12-14 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Platform Engineer, Content Delivery and Engineering Tools**<br>DNS, Azure, Infrastructure as Code, Terraform | Remote (US) | $90K–$110K | 6d | [View Job](https://jobs.codemind.site/jobs/platform-engineer-content-delivery-and-engineering-tools-6b16e36a298faf01d3c16b27?utm_source=github-software-us) |
+| **Vendor Integration Engineer**<br>API, ETL, SQL, JSON | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/vendor-integration-engineer-6b173614298faf01d3c41380?utm_source=github-software-us) |
+| **Lead Data Engineer**<br>Azure Data Factory, Databricks, Microsoft Fabric, GitHub Actions | Remote (US) | $95K–$158K | 6d | [View Job](https://jobs.codemind.site/jobs/lead-data-engineer-6b173d99298faf01d3c442eb?utm_source=github-software-us) |
+| **DevSecOps Engineer**<br>AWS, CI/CD, DevSecOps, Vulnerability Scanning | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/devsecops-engineer-6b17317d298faf01d3c3f6af?utm_source=github-software-us) |
+| **Test Automation Engineer**<br>Test Automation, Java, Agile | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/test-automation-engineer-6b17317d298faf01d3c3f6b7?utm_source=github-software-us) |
+| **Cloud Engineer**<br>DevSecOps, Generative AI, Microservices, AWS | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/cloud-engineer-6b17317d298faf01d3c3f6c2?utm_source=github-software-us) |
+| **COBOL Developer**<br>COBOL, SQL Server, SDLC | Remote (US) | $100K–$120K | 6d | [View Job](https://jobs.codemind.site/jobs/cobol-developer-6b1bf1971cdec84d007dc7bc?utm_source=github-software-us) |
 | **Junior ServiceNow Developer**<br>ServiceNow, JavaScript, REST, API | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/junior-servicenow-developer-6b16a1dcd0a35c3911e08070?utm_source=github-software-us) |
-| **Remote**<br>CI/CD | Remote (US) | $60–$120/hr | 6d | [View Job](https://jobs.codemind.site/jobs/remote-6b16984bd0a35c3911e01ee7?utm_source=github-software-us) |
-| **Remote**<br>Python, NumPy, pandas, SciPy | Remote (US) | $60–$120/hr | 6d | [View Job](https://jobs.codemind.site/jobs/remote-6b16984bd0a35c3911e01eed?utm_source=github-software-us) |
-| **FIRMWARE UPDATE SOFTWARE ENGINEER - CONTRACT**<br>macOS, Linux, AWS, CI/CD | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/firmware-update-software-engineer-contract-6b17aac0298faf01d3c7c5df?utm_source=github-software-us) |
-| **Remote**<br>Python, TypeScript, JavaScript, Go | Remote (US, North America) | $100–$150/hr | 6d | [View Job](https://jobs.codemind.site/jobs/remote-6b165371f537ba575e9d1847?utm_source=github-software-us) |
 
 [← Previous](exclusive.md) · Page 2 of 2
 
-**[Browse All 49,838 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 50,237 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
