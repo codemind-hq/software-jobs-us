@@ -4,13 +4,15 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-1 jobs from the last 7 days, newest first. Updated 2026-12-15 12:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-16 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Leader - Engineering**<br>DPR Construction<br>AI, Machine Learning, Data Science | Baltimore, MD · On-site | $185K–$311K | 6d | [Details & Match](https://jobs.codemind.site/jobs/leader-engineering-dpr-construction-6b1830cf01da7354e1779713?utm_source=github-software-us)<br>[Apply Directly](https://mydpr.wd5.myworkdayjobs.com/11212017/job/Baltimore-MD/Leader---Engineering_JR-18630-1) |
+| **AVP, Cloud Database Engineer**<br>LPL Financial<br>AWS, MariaDB, Fivetran, DynamoDB | Charlotte, NC · On-site | $114K–$190K | today | [Details & Match](https://jobs.codemind.site/jobs/avp-cloud-database-engineer-lpl-financial-6b21973b23132084604c0035?utm_source=github-software-us)<br>[Apply Directly](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/AVP--Cloud-Database-Engineer_R-054954-2) |
+| **Managing Engineer- Enterprise Cyber Security**<br>Allstate<br>Networking, CISSP, CISM, Java | Remote (US) | — | today | [Details & Match](https://jobs.codemind.site/jobs/managing-engineer-enterprise-cyber-security-remote-us-allstate-6b21973623132084604bff9e?utm_source=github-software-us)<br>[Apply Directly](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Managing-Engineer--Enterprise-Cyber-Security--Remote--US-_R36780-1) |
+| **Supervisor - Cloud Engineering**<br>Westinghouse Electric Company<br>Automation, Authentication, PowerShell, Azure Functions | Cranberry Township, PA · Hybrid | $117K–$146K | today | [Details & Match](https://jobs.codemind.site/jobs/supervisor-cloud-engineering-westinghouse-electric-company-llc-6b214733231320846048d8bb?utm_source=github-software-us)<br>[Apply Directly](http://careers.westinghousenuclear.com/job/Cranberry-Township-Supervisor-Cloud-Engineering-PA-16066/1360658600/) |
 
-**[Browse All 52,463 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 52,843 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
