@@ -4,14 +4,16 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply.
 
-135 jobs from the last 7 days, newest first. Updated 2026-12-17 00:00 UTC.
+130 jobs from the last 7 days, newest first. Updated 2026-12-17 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Senior Agentic Engineer - Reporting**<br>LLM, Agentic AI, SQL, Data Warehousing | Remote (US) | $125K–$150K | 4d | [View Job](https://jobs.codemind.site/jobs/senior-agentic-engineer-reporting-6b1c74af50dbf78b782d70cc?utm_source=github-software-us) |
-| **Senior Agentic Engineer, Customer Web Apps**<br>LLM, Python, API, JavaScript | Remote (US) | $125K–$150K | 4d | [View Job](https://jobs.codemind.site/jobs/senior-agentic-engineer-customer-web-apps-6b1c74af50dbf78b782d70d2?utm_source=github-software-us) |
-| **Senior Data Engineer**<br>Spark, Databricks, SQL, Python | Remote (US) | $155K–$185K | 4d | [View Job](https://jobs.codemind.site/jobs/senior-data-engineer-6b1c98dc50dbf78b782e7e03?utm_source=github-software-us) |
-| **Mid-Level GUI Web Frontend Engineer**<br>JavaScript, TypeScript, HTML, CSS | Remote (US) | $145K–$155K | 4d | [View Job](https://jobs.codemind.site/jobs/mid-level-gui-web-frontend-engineer-6b1c85ec50dbf78b782dd492?utm_source=github-software-us) |
+| **Staff Hybrid Cloud Engineer**<br>AWS, Virtualization, Networking, Automation | Remote (US) | — | 3d | [View Job](https://jobs.codemind.site/jobs/staff-hybrid-cloud-engineer-6b21db771d9402a03040b650?utm_source=github-software-us) |
+| **Remote Software Engineer (Digital) – Chat Platform**<br>TypeScript, Node.js, Python, Conversational AI | Remote (US) | — | 4d | [View Job](https://jobs.codemind.site/jobs/remote-software-engineer-digital-chat-platform-6b1dab9188c63389f7c0f576?utm_source=github-software-us) |
+| **Senior Agentic Engineer - Reporting**<br>LLM, Agentic AI, SQL, Data Warehousing | Remote (US) | $125K–$150K | 5d | [View Job](https://jobs.codemind.site/jobs/senior-agentic-engineer-reporting-6b1c74af50dbf78b782d70cc?utm_source=github-software-us) |
+| **Senior Agentic Engineer, Customer Web Apps**<br>LLM, Python, API, JavaScript | Remote (US) | $125K–$150K | 5d | [View Job](https://jobs.codemind.site/jobs/senior-agentic-engineer-customer-web-apps-6b1c74af50dbf78b782d70d2?utm_source=github-software-us) |
+| **Senior Data Engineer**<br>Spark, Databricks, SQL, Python | Remote (US) | $155K–$185K | 5d | [View Job](https://jobs.codemind.site/jobs/senior-data-engineer-6b1c98dc50dbf78b782e7e03?utm_source=github-software-us) |
+| **Mid-Level GUI Web Frontend Engineer**<br>JavaScript, TypeScript, HTML, CSS | Remote (US) | $145K–$155K | 5d | [View Job](https://jobs.codemind.site/jobs/mid-level-gui-web-frontend-engineer-6b1c85ec50dbf78b782dd492?utm_source=github-software-us) |
 | **Integrations Engineer**<br>Databricks, Snowflake, Airflow, AWS | Remote (US) | — | 5d | [View Job](https://jobs.codemind.site/jobs/integrations-engineer-6b21d9321d9402a030409d39?utm_source=github-software-us) |
 | **Data Engineer - Platform**<br>Delta Lake, Scala, Python, Airflow | Remote (US) | $150K–$200K | 5d | [View Job](https://jobs.codemind.site/jobs/data-engineer-platform-6b1ca28150dbf78b782ebf35?utm_source=github-software-us) |
 | **Staff Software Engineer, Blockchain**<br>Distributed Systems, Cryptography, Blockchain, Ethereum | Remote (US) | $240K–$275K | 5d | [View Job](https://jobs.codemind.site/jobs/staff-software-engineer-blockchain-6b1d34f450dbf78b78329654?utm_source=github-software-us) |
@@ -22,31 +24,24 @@ Exclusive Jobs are fresh postings from smaller employers' own career sites that 
 | **Customer-Facing Software Engineer**<br>CI/CD | Remote (US) | $150K–$220K | 5d | [View Job](https://jobs.codemind.site/jobs/customer-facing-software-engineer-6b1c4cb050dbf78b782c2714?utm_source=github-software-us) |
 | **Senior/Staff Software Engineer, Data Engineering**<br>Python, Go, Java, C++ | Remote (US) | $225K–$310K | 5d | [View Job](https://jobs.codemind.site/jobs/senior-staff-software-engineer-data-engineering-6b1fa306a872df560e00ceb5?utm_source=github-software-us) |
 | **Media Programmer**<br>GitHub, Blender, Maya, Houdini | Remote (US) | $60–$120/hr | 5d | [View Job](https://jobs.codemind.site/jobs/media-programmer-6b1c067752e188a7ed73cc09?utm_source=github-software-us) |
-| **C2C Forward Fellow, Data Infrastructure - Security Architect**<br>SIEM, Zero Trust, IAM, Okta | Remote (US) | $114K–$130K | 5d | [View Job](https://jobs.codemind.site/jobs/c2c-forward-fellow-data-infrastructure-security-architect-6b211d5774ff19b642671466?utm_source=github-software-us) |
-| **Senior Smart Contract Engineer**<br>Solidity, Smart Contracts, Ethereum, EVM | Remote (US) | $120K–$300K | 5d | [View Job](https://jobs.codemind.site/jobs/senior-smart-contract-engineer-6b1bd3c81cdec84d007c8bb6?utm_source=github-software-us) |
-| **Staff Engineer, Core Engineering Services**<br>CI/CD, Observability, OpenTelemetry, Distributed Systems | Remote (US) | — | 5d | [View Job](https://jobs.codemind.site/jobs/staff-engineer-core-engineering-services-6b1c87c950dbf78b782ddf7a?utm_source=github-software-us) |
-| **MuleSoft Developer \| CLEARED**<br>Mulesoft, XML, JSON, Unit Testing | Remote (US) | $70/hr | 5d | [View Job](https://jobs.codemind.site/jobs/mulesoft-developer-cleared-6b1c817050dbf78b782dbc09?utm_source=github-software-us) |
-| **ServiceNow Software Engineer**<br>ServiceNow, JavaScript, HTML, CSS | Remote (US) | $90K–$125K | 5d | [View Job](https://jobs.codemind.site/jobs/servicenow-software-engineer-6b1bf1961cdec84d007dc745?utm_source=github-software-us) |
-| **Senior AI Agent Engineer**<br>Python, ServiceNow, Test Automation, REST | Remote (US) | $140K–$150K | 5d | [View Job](https://jobs.codemind.site/jobs/senior-ai-agent-engineer-6b1ca65350dbf78b782ed913?utm_source=github-software-us) |
+| **C2C Forward Fellow, Data Infrastructure - Security Architect**<br>SIEM, Zero Trust, IAM, Okta | Remote (US) | $114K–$130K | 6d | [View Job](https://jobs.codemind.site/jobs/c2c-forward-fellow-data-infrastructure-security-architect-6b211d5774ff19b642671466?utm_source=github-software-us) |
+| **Senior Smart Contract Engineer**<br>Solidity, Smart Contracts, Ethereum, EVM | Remote (US) | $120K–$300K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-smart-contract-engineer-6b1bd3c81cdec84d007c8bb6?utm_source=github-software-us) |
+| **Staff Engineer, Core Engineering Services**<br>CI/CD, Observability, OpenTelemetry, Distributed Systems | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/staff-engineer-core-engineering-services-6b1c87c950dbf78b782ddf7a?utm_source=github-software-us) |
+| **MuleSoft Developer \| CLEARED**<br>Mulesoft, XML, JSON, Unit Testing | Remote (US) | $70/hr | 6d | [View Job](https://jobs.codemind.site/jobs/mulesoft-developer-cleared-6b1c817050dbf78b782dbc09?utm_source=github-software-us) |
+| **ServiceNow Software Engineer**<br>ServiceNow, JavaScript, HTML, CSS | Remote (US) | $90K–$125K | 6d | [View Job](https://jobs.codemind.site/jobs/servicenow-software-engineer-6b1bf1961cdec84d007dc745?utm_source=github-software-us) |
+| **Senior AI Agent Engineer**<br>Python, ServiceNow, Test Automation, REST | Remote (US) | $140K–$150K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-ai-agent-engineer-6b1ca65350dbf78b782ed913?utm_source=github-software-us) |
 | **Technical Integration Engineer**<br>REST, Postman, Networking, Authentication | Remote (US) | $135K–$155K | 6d | [View Job](https://jobs.codemind.site/jobs/technical-integration-engineer-6b1bd3c51cdec84d007c8a17?utm_source=github-software-us) |
 | **Systems Security Engineer L2 – Remote – Western States Resident ONLY**<br>Windows Server, Active Directory, Firewall, VPN | Remote (US) | $105K–$140K | 6d | [View Job](https://jobs.codemind.site/jobs/systems-security-engineer-l2-remote-western-states-resident-only-6b1b24b11cdec84d00775f34?utm_source=github-software-us) |
-| **Data Engineer**<br>SQL, Python, Azure, Microsoft Fabric | Remote (US) | $125K | 6d | [View Job](https://jobs.codemind.site/jobs/data-engineer-6b1bf1961cdec84d007dc76a?utm_source=github-software-us) |
 | **Software Engineer, AFSIM – Forward Deployed**<br>SYSML, Python, Version Control, C++ | Remote (US) | $145K–$185K | 6d | [View Job](https://jobs.codemind.site/jobs/software-engineer-afsim-forward-deployed-6b1bf19d1cdec84d007dc896?utm_source=github-software-us) |
 | **Senior GRC Engineer**<br>SOC 2, ISO 27001, GDPR, CMMC | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-grc-engineer-6b1ae09994838e526db3f302?utm_source=github-software-us) |
 | **Senior Full Stack Developer**<br>Python, JavaScript, TypeScript, React | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-full-stack-developer-6b1d7dab88c63389f7bfe0d0?utm_source=github-software-us) |
 | **Quant Developer (Early Career)**<br>Python, SQL | Remote (US) | $120K–$150K | 6d | [View Job](https://jobs.codemind.site/jobs/quant-developer-early-career-6b1bd3c81cdec84d007c8bb0?utm_source=github-software-us) |
 | **.NET UI Developer**<br>.NET, C#, JavaScript, Oracle | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/net-ui-developer-6b1ad39c94838e526db37fc3?utm_source=github-software-us) |
 | **Portal Developer**<br>C#, .NET, JavaScript, Oracle | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/portal-developer-6b1ad39c94838e526db37fc9?utm_source=github-software-us) |
-| **Oracle EBS Developer**<br>Java, SOA, REST, SOAP | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/oracle-ebs-developer-6b1a83eb94838e526db0b6ff?utm_source=github-software-us) |
-| **Senior Frontend Engineer**<br>React, TypeScript, GraphQL, Node.js | Remote (US) | $150K–$200K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-frontend-engineer-6b1a83ea94838e526db0b67a?utm_source=github-software-us) |
-| **Senior Data Engineer - Infrastructure**<br>AWS, Docker, Kubernetes, Python | Remote (US) | $120K–$180K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-data-engineer-infrastructure-6b1a83ea94838e526db0b674?utm_source=github-software-us) |
-| **Computational Bioscience Expert (Python)**<br>Python, NumPy, pandas, SciPy | Remote (US) | $60–$120/hr | 6d | [View Job](https://jobs.codemind.site/jobs/computational-bioscience-expert-python-6b1a3eca94838e526dae758a?utm_source=github-software-us) |
-| **Senior Software Engineer (.NET C# and SQL)**<br>C#, .NET, SQL Server, SQL | Remote (US) | $110K–$120K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-software-engineer-net-c-and-sql-6b1b7af51cdec84d0079ec75?utm_source=github-software-us) |
-| **Forward Deployed Engineer (Copy)**<br>Distributed Systems, REST, Webhooks, AWS | Remote (US) | $150K–$170K | 6d | [View Job](https://jobs.codemind.site/jobs/forward-deployed-engineer-copy-6b1a3e3894838e526dae72d4?utm_source=github-software-us) |
 
 [← Previous](exclusive.md) · Page 2 of 2
 
-**[Browse All 52,510 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 51,488 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
