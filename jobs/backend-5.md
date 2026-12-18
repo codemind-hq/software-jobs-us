@@ -1,0 +1,43 @@
+# Backend jobs in the US
+
+[← All jobs](../README.md) · [← Previous](backend-4.md) · Page 5 of 5
+
+Backend jobs open to people in the US: remote, hybrid and on-site.
+
+415 jobs from the last 7 days, newest first. Updated 2026-12-18 00:00 UTC.
+
+| Job | Location | Salary | Posted | Links |
+|:--|:--|:--|:--:|:--|
+| **Senior Software Development Engineer - Integrations**<br>Delinea<br>C#, .NET, Scrum, Python | Remote (US) | $145K–$160K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-development-engineer-integrations-delinea-6b1b98a51cdec84d007adc0e?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/delinea/7f06219a-cbcd-4529-a855-0763b75a85f8/application) |
+| **Senior Backend Engineer I**<br>Fitch Group<br>Kotlin, Spring, Scala, REST | US · Hybrid | $140K–$175K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-backend-engineer-i-fitch-group-6b1cae9b50dbf78b782f1099?utm_source=github-software-us)<br>[Apply Directly](https://careers.fitch.group/job/Senior-Backend-Engineer-I/1465664133/) |
+| **Senior Backend Java Engineer, Data Vantage**<br>Cboe<br>Java, Financial Modeling, C++, CUDA | Chicago, IL · Hybrid | $119K–$154K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-backend-java-engineer-data-vantage-cboe-6b1cae0650dbf78b782f0b02?utm_source=github-software-us)<br>[Apply Directly](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Sr-Software-Engineer--Quant_R-4175) |
+| **Software Engineer II - Engineer**<br>Uber Carshare<br>Go, Java, C++, Python | Sunnyvale, CA +1 · On-site | $171K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-engineer-uber-carshare-6b1b85391cdec84d007a348a?utm_source=github-software-us)<br>[Apply Directly](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303177) |
+| **Software Engineer, Network (Platform)**<br>Northwoodspace<br>Go, Rust, BGP, OSPF | Washington, DC · On-site | $129K–$197K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-network-platform-northwoodspace-6b1b73a61cdec84d0079b434?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/northwoodspace/4e95e2ce-ec1f-4de5-8a53-56e70bca487c/application) |
+| **Principal Software Engineer (CM &amp; Infra)**<br>Palo Alto Networks<br>Go, C, C++, GCP | CA +1 · Hybrid | $156K–$253K | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-cm-infra-palo-alto-networks-6b1c61b050dbf78b782cc04d?utm_source=github-software-us)<br>[Apply Directly](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-Software-Engineer--CM---Infra-_JR-025589) |
+| **Principal Engineer Fixed Income, Currencies &amp; Commodities (FICC)**<br>Wf<br>Java, Python, Data Engineering, Azure | Boston, MA · On-site | $159K–$305K | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-engineer-fixed-income-currencies-commodities-ficc-wf-6b1ca6ae50dbf78b782edf14?utm_source=github-software-us)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/BOSTON-MA/Principal-Engineer-Fixed-Income--Currencies---Commodities--FICC-_R-591634) |
+| **Software Engineer I**<br>Unum<br>C#, .NET, SQL, OOP | Columbia, SC · On-site | $61K–$123K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-unum-6b1c97e450dbf78b782e756c?utm_source=github-software-us)<br>[Apply Directly](https://unum.wd1.myworkdayjobs.com/External/job/Columbia-South-Carolina-USA/Software-Engineer-I_836662) |
+| **Software Engineer II - Salesforce development experience is required**<br>Unum<br>Salesforce, Apex, SOQL, REST | Portland, ME · Hybrid | $73K–$151K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-salesforce-development-experience-is-required-unum-6b1c97e450dbf78b782e75bd?utm_source=github-software-us)<br>[Apply Directly](https://unum.wd1.myworkdayjobs.com/External/job/Portland-Maine-USA/Software-Engineer-II---Salesforce-development-experience-is-required_836883) |
+| **Software Engineer I - AWS and hands-on .NET development is required**<br>Unum<br>.NET, AWS, Unit Testing, CI/CD | Chattanooga, TN · Hybrid | $61K–$123K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-i-aws-and-hands-on-net-development-is-required-unum-6b1ca69650dbf78b782edd71?utm_source=github-software-us)<br>[Apply Directly](https://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/Software-Engineer-I----AWS-and-hands-on-NET-development-is-required_836885) |
+| **Senior Software Engineer, Shared Capabilities**<br>McKesson<br>Ruby, Elixir, Node.js, Python | Columbus, OH · Hybrid | $131K–$218K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-shared-capabilities-mckesson-6b1c61c050dbf78b782cc1b8?utm_source=github-software-us)<br>[Apply Directly](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Senior-Software-Engineer--Shared-Capabilities_JR0158673-1) |
+| **Integration Engineer Sr**<br>Dayforce<br>API, REST, JSON, OpenAPI | Remote (US) | $95K–$148K | 6d | [Details & Match](https://jobs.codemind.site/jobs/integration-engineer-sr-dayforce-6b1c9eee50dbf78b782ea5a2?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/mydayforce/INDEEDJOBS/jobs/105720/apply) |
+| **Senior Distributed Software Engineer, Golang - DGX Cloud**<br>NVIDIA<br>Go, Kubernetes, Distributed Systems | Remote (US) | $188K–$442K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-distributed-software-engineer-golang-dgx-cloud-nvidia-6b1c976850dbf78b782e71b9?utm_source=github-software-us)<br>[Apply Directly](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Distributed-Software-Engineer--Golang---DGX-Cloud_JR2024570-1/apply?source=Eightfold) |
+| **Software Engineer III**<br>Interactive Brokers<br>Java, OOP, C++, Microservices | Greenwich, CT · Hybrid | $180K–$220K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-iii-interactive-brokers-6b1c910c50dbf78b782e3b4a?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3076/apply) |
+| **Software Engineer, Applications (Oracle)**<br>FUJITSU | Richardson, TX · On-site | $160K–$185K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-applications-oracle-fujitsu-limited-6b1c902450dbf78b782e2f85?utm_source=github-software-us)<br>[Apply Directly](https://www.jobs.global.fujitsu.com/job/Richardson%2C-Texas-Software-Engineer%2C-Applications-%28Oracle%29-TX-75080/4741950/) |
+
+[← Previous](backend-4.md) · Page 5 of 5
+
+**[Browse All 52,089 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+
+---
+
+## Data methodology
+
+- **Source:** software engineering jobs read from employers' own career sites and applicant tracking systems, posted in the last 7 days. Job boards and aggregators are not used.
+- **Checks:** a real employer, a software role, and open to people in the US. A remote job is listed only when the posting says it hires in the US (or North America or the Americas); on-site and hybrid jobs are in the US. Internships and new-grad roles are not included.
+- **Selection:** this repo publishes up to 60% of the eligible jobs; the rest are on [CodeMind](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us). A job is in or out by a fixed hash of its id, the same on every update and in every CodeMind repo, so the selection does not rotate and spreads evenly over fields, levels, work types and employers. Exclusive Jobs follow the same selection and are listed without their employer. The complete set is on CodeMind and through the [Developer API](https://jobs.codemind.site/developers?utm_source=github-software-us).
+- **Salary:** shown as the posting states it (a yearly range, an hourly or monthly rate). The statistics use yearly US-dollar ranges only, at the middle of each range.
+- **Updates:** rebuilt twice a day. A job that closes, or is older than 7 days, leaves at the next update.
+
+*Apply Directly* opens the employer's own posting. *Details & Match* opens the job on [CodeMind Jobs](https://jobs.codemind.site/?utm_source=github-software-us), which shows how well your resume matches it.
+
+[← All jobs](../README.md) · [Report a job](https://github.com/codemind-hq/software-jobs-us/issues/new?template=report-a-job.md)
