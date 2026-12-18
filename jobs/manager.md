@@ -4,7 +4,7 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-5 jobs from the last 7 days, newest first. Updated 2026-12-18 00:00 UTC.
+5 jobs from the last 7 days, newest first. Updated 2026-12-18 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -12,9 +12,9 @@ Manager jobs open to people in the US: remote, hybrid and on-site.
 | **AVP, Cloud Database Engineer**<br>LPL Financial<br>AWS, MariaDB, Fivetran, DynamoDB | Fort Mill, SC +1 · On-site | $114K–$190K | 2d | [Details & Match](https://jobs.codemind.site/jobs/avp-cloud-database-engineer-lpl-financial-6b21973b23132084604c0035?utm_source=github-software-us)<br>[Apply Directly](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/AVP--Cloud-Database-Engineer_R-054954-2) |
 | **Managing Engineer- Enterprise Cyber Security**<br>Allstate<br>Networking, CISSP, CISM, Java | Remote (US) | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/managing-engineer-enterprise-cyber-security-remote-us-allstate-6b21973623132084604bff9e?utm_source=github-software-us)<br>[Apply Directly](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Managing-Engineer--Enterprise-Cyber-Security--Remote--US-_R36780-1) |
 | **Supervisor - Cloud Engineering**<br>Westinghouse Electric Company<br>Automation, Authentication, PowerShell, Azure Functions | Cranberry Township, PA · Hybrid | $117K–$146K | 2d | [Details & Match](https://jobs.codemind.site/jobs/supervisor-cloud-engineering-westinghouse-electric-company-llc-6b214733231320846048d8bb?utm_source=github-software-us)<br>[Apply Directly](http://careers.westinghousenuclear.com/job/Cranberry-Township-Supervisor-Cloud-Engineering-PA-16066/1360658600/) |
-| **Technical System Owner - Infrastructure**<br>Takeda<br>SCADA, Nist, ITIL, PMP | Social Circle, GA · On-site | $116K–$182K | 2d | [Details & Match](https://jobs.codemind.site/jobs/technical-system-owner-infrastructure-takeda-6b2257bc1d9402a03046563b?utm_source=github-software-us)<br>[Apply Directly](https://jobs.takeda.com/job/social-circle/technical-system-owner-infrastructure/1113/104663453248) |
+| **Technical System Owner - Infrastructure**<br>Takeda<br>SCADA, Nist, ITIL, PMP | Social Circle, GA · On-site | $116K–$182K | 3d | [Details & Match](https://jobs.codemind.site/jobs/technical-system-owner-infrastructure-takeda-6b2257bc1d9402a03046563b?utm_source=github-software-us)<br>[Apply Directly](https://jobs.takeda.com/job/social-circle/technical-system-owner-infrastructure/1113/104663453248) |
 
-**[Browse All 52,089 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 51,773 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
