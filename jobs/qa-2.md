@@ -4,23 +4,15 @@
 
 QA / Test jobs open to people in the US: remote, hybrid and on-site.
 
-109 jobs from the last 7 days, newest first. Updated 2026-12-22 00:00 UTC.
+101 jobs from the last 7 days, newest first. Updated 2026-12-22 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Staff Software Test Automation Engineer, Camera/ADAS**<br>Ford<br>Python, pytest, Linux, Git | Palo Alto, CA · Hybrid | $150K–$284K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-software-test-automation-engineer-camera-adas-ford-6b21939a23132084604be43a?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75441) |
-| **Senior Systems Integration Engineer, IVI Software**<br>Ford<br>Test Automation, Git, CI/CD, Jenkins | Palo Alto, CA · Hybrid | $139K–$233K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-systems-integration-engineer-ivi-software-ford-6b21939a23132084604be434?utm_source=github-software-us)<br>[Apply Directly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75400) |
-| **Senior Engineer, Software HPSC**<br>Ricoh<br>Python, C++, OOP, Git | Boulder, CO · Hybrid | $80K–$94K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-engineer-software-hpsc-ricoh-6b21a7c3e46d633211b29318?utm_source=github-software-us)<br>[Apply Directly](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9305) |
-| **Test Automation Engineer**<br>Markon<br>Playwright, Selenium, JMeter, Python | Remote (US) | $130K–$140K | 6d | [Details & Match](https://jobs.codemind.site/jobs/test-automation-engineer-markon-6b216b3123132084604a6500?utm_source=github-software-us)<br>[Apply Directly](https://careers-markon.icims.com/jobs/9199/test-automation-engineer/job) |
-| **Test Engineer**<br>DMI<br>Test Automation, TypeScript, Vitest, Jest | Remote (US) | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/test-engineer-dmi-6b2203271d9402a030427bbc?utm_source=github-software-us)<br>[Apply Directly](https://careers-dminc.icims.com/jobs/29560/test-engineer/job) |
-| **Test Automation Engineer**<br>Regions<br>Test Automation, CI/CD, Machine Learning, Power BI | Hoover, AL · On-site | $78K | 6d | [Details & Match](https://jobs.codemind.site/jobs/test-automation-engineer-regions-6b21e0c21d9402a03040f8ab?utm_source=github-software-us)<br>[Apply Directly](https://regions.wd5.myworkdayjobs.com/Regions_Careers/job/Hoover-AL---Riverchase-Operations-Center-Birmingham-AL/Test-Automation-Engineer_R108292) |
-| **Software Automated Test Developer**<br>Northrop Grumman<br>Robot Framework, Python, CI/CD, Distributed Systems | CA · On-site | $114K–$143K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-automated-test-developer-northrop-grumman-6b21de191d9402a03040d73f?utm_source=github-software-us)<br>[Apply Directly](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/Software-Automated-Test-Developer_R10264326) |
-| **Test Engineer / Principal Test Engineer**<br>Northrop Grumman | UT · On-site | $7K–$111K/mo | 6d | [Details & Match](https://jobs.codemind.site/jobs/test-engineer-principal-test-engineer-northrop-grumman-6b21d56f1d9402a030405902?utm_source=github-software-us)<br>[Apply Directly](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/Test-Engineer---Principal-Test-Engineer---19822_R10249284) |
-| **R&amp;D Software Development Engineer in Test (SDET)**<br>Broadcom<br>Test Automation, Python, JCL, Jenkins | US · On-site | $91K–$146K | 6d | [Details & Match](https://jobs.codemind.site/jobs/r-d-software-development-engineer-in-test-sdet-broadcom-6b21d5621d9402a0304057e0?utm_source=github-software-us)<br>[Apply Directly](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-IL-Lisle-Warrenville-Road/R-D-Software-Development-Engineer-in-Test--SDET-_R028250) |
+| **Sr. Intelligent Automation Engineer**<br>TTI Latin America<br>REST, SOAP, JSON, XML | US · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/sr-intelligent-automation-engineer-fort-worth-tx-tti-latin-america-6b2185d523132084604b5799?utm_source=github-software-us)<br>[Apply Directly](https://recruiting2.ultipro.com/TTI1000TTI/JobBoard/17573315-0f39-4be7-b82a-2deaa977586c/OpportunityDetail?opportunityId=9ff6fa44-a6b8-43c1-a6b3-6216efb92ec6) |
 
 [← Previous](qa.md) · Page 2 of 2
 
-**[Browse All 47,827 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 47,850 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
