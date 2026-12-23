@@ -4,15 +4,18 @@
 
 QA / Test jobs open to people in the US: remote, hybrid and on-site.
 
-101 jobs from the last 7 days, newest first. Updated 2026-12-22 12:00 UTC.
+104 jobs from the last 7 days, newest first. Updated 2026-12-23 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Sr. Intelligent Automation Engineer**<br>TTI Latin America<br>REST, SOAP, JSON, XML | US · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/sr-intelligent-automation-engineer-fort-worth-tx-tti-latin-america-6b2185d523132084604b5799?utm_source=github-software-us)<br>[Apply Directly](https://recruiting2.ultipro.com/TTI1000TTI/JobBoard/17573315-0f39-4be7-b82a-2deaa977586c/OpportunityDetail?opportunityId=9ff6fa44-a6b8-43c1-a6b3-6216efb92ec6) |
+| **Senior Software Test Engineer**<br>Abbott<br>TypeScript, JavaScript, Playwright, Cypress | Alameda, CA · On-site | $100K–$200K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-test-engineer-abbott-6b22e2ea61305ff158d50287?utm_source=github-software-us)<br>[Apply Directly](https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---California---Alameda/Senior-Software-Test-Engineer_31169989) |
+| **Senior-Staff Integration &amp; Verification Engineer**<br>Antares<br>Test Automation | Los Angeles, CA · On-site | $175K–$260K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-staff-integration-verification-engineer-antares-6b224b5f1d9402a030459d38?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/Antares/6802e444-bd9e-4570-93cb-f2bbbb8198bb/application) |
+| **Senior Software Quality Engineer**<br>NuevoSono<br>ISO 13485, C, C++, Test Automation | Santa Clara, CA · On-site | $170K–$200K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-quality-engineer-nuevosono-inc-6b2212761d9402a030432463?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/nuevosono-inc/j/A8CBDC0AB5) |
+| **Senior Software Test Engineer**<br>NuevoSono<br>Python, C++, CI/CD | Santa Clara, CA · On-site | $172K–$200K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-test-engineer-nuevosono-inc-6b2212761d9402a030432469?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/nuevosono-inc/j/82389DE4A1) |
 
 [← Previous](qa.md) · Page 2 of 2
 
-**[Browse All 47,850 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 48,425 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
