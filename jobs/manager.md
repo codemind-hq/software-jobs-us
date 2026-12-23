@@ -4,7 +4,7 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-4 jobs from the last 7 days, newest first. Updated 2026-12-23 00:00 UTC.
+4 jobs from the last 7 days, newest first. Updated 2026-12-23 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -13,7 +13,7 @@ Manager jobs open to people in the US: remote, hybrid and on-site.
 | **Mgr, Software Development**<br>Lam Research<br>OOP, Bitbucket, Git, SVN | Tualatin +1 · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/mgr-software-development-lam-research-6b25a3a14c69666ed38100b7?utm_source=github-software-us)<br>[Apply Directly](https://careers.lamresearch.com/careers/job/1099557085587) |
 | **Dir, Software Engineering**<br>UnitedHealth Group<br>Salesforce Marketing Cloud, Snowflake, Data Lineage | Remote (US) | $135K–$231K | 6d | [Details & Match](https://jobs.codemind.site/jobs/dir-software-engineering-remote-unitedhealth-group-6b231e9fdbfdc9984b0d7216?utm_source=github-software-us)<br>[Apply Directly](https://careers.unitedhealthgroup.com/job/minnetonka/dir-software-engineering-remote/34088/104698071632) |
 
-**[Browse All 48,425 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 48,441 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

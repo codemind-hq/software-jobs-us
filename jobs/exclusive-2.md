@@ -4,22 +4,22 @@
 
 Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply.
 
-108 jobs from the last 7 days, newest first. Updated 2026-12-23 00:00 UTC.
+108 jobs from the last 7 days, newest first. Updated 2026-12-23 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Senior Software Engineer, Mobile**<br>React Native, iOS, Android, React | Remote (US) | $150K–$180K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-software-engineer-mobile-6b22f5f41aea37071cf8d4b7?utm_source=github-software-us) |
+| **C Plus Plus Full Stack Developer**<br>C, C++, PostgreSQL, SQL | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/c-plus-plus-full-stack-developer-6b22d6693e42f369658e6be1?utm_source=github-software-us) |
+| **Tableau Platform Engineer**<br>Python, SQL | Remote (US) | $65–$85/hr | 6d | [View Job](https://jobs.codemind.site/jobs/tableau-platform-engineer-6b22b75bf172c62e151b02d5?utm_source=github-software-us) |
+| **Information Security Engineer**<br>AWS, GitHub, Azure DevOps, SAST | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/information-security-engineer-6b22b877f172c62e151b10f4?utm_source=github-software-us) |
+| **Senior Application Security Engineer**<br>SAST, C#, .NET, Java | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/senior-application-security-engineer-6b22dd74efd521a089af8f9b?utm_source=github-software-us) |
 | **Senior AI/ML developer**<br>Python, PyTorch, TensorFlow, scikit-learn | Remote (US) | $94K–$140K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-ai-ml-developer-6b22a3373cb753c512107d99?utm_source=github-software-us) |
 | **Forward Deployed Engineer Lead**<br>Agentic AI, Prompt Engineering, Python, ERP | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/forward-deployed-engineer-lead-6b22ac16f172c62e151a808d?utm_source=github-software-us) |
 | **Principal Software Engineer**<br>Go, Python, AWS, Data Pipelines | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/principal-software-engineer-6b2954290e9c9bc81462f1e7?utm_source=github-software-us) |
-| **DevOps Engineer I**<br>AWS, Terraform, Salesforce, IAM | Remote (US) | $86K–$113K | 6d | [View Job](https://jobs.codemind.site/jobs/devops-engineer-i-6b23bc22a692f989824963dc?utm_source=github-software-us) |
-| **Product, Platform &amp; Enterprise Full Stack Sr/Staff Software Engineer**<br>Java, JavaScript, TypeScript, Distributed Systems | Remote (US) | $165K–$300K | 6d | [View Job](https://jobs.codemind.site/jobs/product-platform-enterprise-full-stack-sr-staff-software-engineer-6b2266a21d9402a03046f2bf?utm_source=github-software-us) |
-| **Software Engineer – AI Projects**<br>Python, JavaScript, TypeScript, Go | Remote (US) | — | 6d | [View Job](https://jobs.codemind.site/jobs/software-engineer-ai-projects-6b227f5aedbfb5d8d9cf50c4?utm_source=github-software-us) |
-| **Senior BI &amp; Analytics Developer**<br>Python, SQL, Snowflake, Databricks | Remote (US) | $105K–$135K | 6d | [View Job](https://jobs.codemind.site/jobs/senior-bi-analytics-developer-6b29faeaa5c8bde133e5ca3e?utm_source=github-software-us) |
-| **ETL Developer (CEMI)**<br>SQL, PostgreSQL, Oracle, ETL | Remote (US) | $88K–$103K | 6d | [View Job](https://jobs.codemind.site/jobs/etl-developer-cemi-6b233012dbfdc9984b0e6df1?utm_source=github-software-us) |
 
 [← Previous](exclusive.md) · Page 2 of 2
 
-**[Browse All 48,425 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 48,441 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
