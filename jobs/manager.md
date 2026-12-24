@@ -4,16 +4,15 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-4 jobs from the last 7 days, newest first. Updated 2026-12-23 12:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-24 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Supervisor, Enterprise Cyber Security Engineering**<br>Tep<br>Cybersecurity, Network Security, Cloud Security, CISSP | Tucson, AZ · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/supervisor-enterprise-cyber-security-engineering-tep-6b2aef3aa5c8bde133f26b18?utm_source=github-software-us)<br>[Apply Directly](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Downtown/Supervisor--Enterprise-Cyber-Security-Engineering_JR589) |
-| **Member of Technical Staff, TLM: Forward Deployed Machine Learning**<br>Odyssey<br>Machine Learning, Reinforcement Learning, Computer Vision, Fine Tuning | Palo Alto, CA · Hybrid | $228K–$343K | 2d | [Details & Match](https://jobs.codemind.site/jobs/member-of-technical-staff-tlm-forward-deployed-machine-learning-odyssey-6b2980560e9c9bc81465519b?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693/application) |
-| **Mgr, Software Development**<br>Lam Research<br>OOP, Bitbucket, Git, SVN | Tualatin +1 · On-site | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/mgr-software-development-lam-research-6b25a3a14c69666ed38100b7?utm_source=github-software-us)<br>[Apply Directly](https://careers.lamresearch.com/careers/job/1099557085587) |
-| **Dir, Software Engineering**<br>UnitedHealth Group<br>Salesforce Marketing Cloud, Snowflake, Data Lineage | Remote (US) | $135K–$231K | 6d | [Details & Match](https://jobs.codemind.site/jobs/dir-software-engineering-remote-unitedhealth-group-6b231e9fdbfdc9984b0d7216?utm_source=github-software-us)<br>[Apply Directly](https://careers.unitedhealthgroup.com/job/minnetonka/dir-software-engineering-remote/34088/104698071632) |
+| **Supervisor, Enterprise Cyber Security Engineering**<br>Tep<br>Cybersecurity, Network Security, Cloud Security, CISSP | Tucson, AZ · On-site | — | 1d | [Details & Match](https://jobs.codemind.site/jobs/supervisor-enterprise-cyber-security-engineering-tep-6b2aef3aa5c8bde133f26b18?utm_source=github-software-us)<br>[Apply Directly](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Downtown/Supervisor--Enterprise-Cyber-Security-Engineering_JR589) |
+| **Member of Technical Staff, TLM: Forward Deployed Machine Learning**<br>Odyssey<br>Machine Learning, Reinforcement Learning, Computer Vision, Fine Tuning | Palo Alto, CA · Hybrid | $228K–$343K | 3d | [Details & Match](https://jobs.codemind.site/jobs/member-of-technical-staff-tlm-forward-deployed-machine-learning-odyssey-6b2980560e9c9bc81465519b?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693/application) |
+| **Mgr, Software Development**<br>Lam Research<br>OOP, Bitbucket, Git, SVN | Tualatin +1 · On-site | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/mgr-software-development-lam-research-6b25a3a14c69666ed38100b7?utm_source=github-software-us)<br>[Apply Directly](https://careers.lamresearch.com/careers/job/1099557085587) |
 
-**[Browse All 48,441 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 48,924 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
