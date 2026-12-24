@@ -4,7 +4,7 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-3 jobs from the last 7 days, newest first. Updated 2026-12-24 00:00 UTC.
+3 jobs from the last 7 days, newest first. Updated 2026-12-24 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
@@ -12,7 +12,7 @@ Manager jobs open to people in the US: remote, hybrid and on-site.
 | **Member of Technical Staff, TLM: Forward Deployed Machine Learning**<br>Odyssey<br>Machine Learning, Reinforcement Learning, Computer Vision, Fine Tuning | Palo Alto, CA · Hybrid | $228K–$343K | 3d | [Details & Match](https://jobs.codemind.site/jobs/member-of-technical-staff-tlm-forward-deployed-machine-learning-odyssey-6b2980560e9c9bc81465519b?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693/application) |
 | **Mgr, Software Development**<br>Lam Research<br>OOP, Bitbucket, Git, SVN | Tualatin +1 · On-site | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/mgr-software-development-lam-research-6b25a3a14c69666ed38100b7?utm_source=github-software-us)<br>[Apply Directly](https://careers.lamresearch.com/careers/job/1099557085587) |
 
-**[Browse All 48,924 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 48,808 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
