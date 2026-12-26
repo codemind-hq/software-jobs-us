@@ -4,14 +4,14 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-2 jobs from the last 7 days, newest first. Updated 2026-12-26 00:00 UTC.
+2 jobs from the last 7 days, newest first. Updated 2026-12-26 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Supervisor, Enterprise Cyber Security Engineering**<br>Tep<br>Cybersecurity, Network Security, Cloud Security, CISSP | Tucson, AZ · On-site | — | 3d | [Details & Match](https://jobs.codemind.site/jobs/supervisor-enterprise-cyber-security-engineering-tep-6b2aef3aa5c8bde133f26b18?utm_source=github-software-us)<br>[Apply Directly](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Downtown/Supervisor--Enterprise-Cyber-Security-Engineering_JR589) |
 | **Member of Technical Staff, TLM: Forward Deployed Machine Learning**<br>Odyssey<br>Machine Learning, Reinforcement Learning, Computer Vision, Fine Tuning | Palo Alto, CA · Hybrid | $228K–$343K | 5d | [Details & Match](https://jobs.codemind.site/jobs/member-of-technical-staff-tlm-forward-deployed-machine-learning-odyssey-6b2980560e9c9bc81465519b?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693/application) |
 
-**[Browse All 48,659 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 48,392 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
