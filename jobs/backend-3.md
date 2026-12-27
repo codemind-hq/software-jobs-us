@@ -4,18 +4,16 @@
 
 Backend jobs open to people in the US: remote, hybrid and on-site.
 
-204 jobs from the last 7 days, newest first. Updated 2026-12-26 12:00 UTC.
+202 jobs from the last 7 days, newest first. Updated 2026-12-27 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Software Engineer - Level 5**<br>Northrop Grumman<br>Java, Maven, Hibernate, JDBC | Redondo Beach, CA · On-site | $184K–$275K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-level-5-northrop-grumman-6b2a08b6a5c8bde133e66afc?utm_source=github-software-us)<br>[Apply Directly](https://jobs.northropgrumman.com/careers/job/1340076090632) |
-| **Software Engineer - Level 3/4**<br>Northrop Grumman<br>Java, Maven, Hibernate, JDBC | Redondo Beach, CA · On-site | $118K–$221K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-level-3-4-northrop-grumman-6b2a08b6a5c8bde133e66af5?utm_source=github-software-us)<br>[Apply Directly](https://jobs.northropgrumman.com/careers/job/1340076090595) |
-| **Principal Software Engineer**<br>RTX<br>Docker, Kubernetes, AWS, GCP | Annapolis, MD · Hybrid | $118K–$225K | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-hybrid-rtx-6b28b4e358cd0bdff127f7ef?utm_source=github-software-us)<br>[Apply Directly](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MD-ANNAPOLIS-905--2551-Riva-Rd--BLDG-905/Principal-Software-Engineer--Hybrid-_01895631) |
-| **Implementation Engineer**<br>Raydar<br>Containerization, Infrastructure as Code, Cloud, Data Pipelines | San Francisco, CA · Hybrid | $150K–$205K | 6d | [Details & Match](https://jobs.codemind.site/jobs/implementation-engineer-raydar-6b26bb4216dcf7dd0acdbf38?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/raydar/j/B633BCDC8F) |
+| **Software Engineer II**<br>Rochester<br>HL7, FHIR, REST, JSON | Remote (US) | $71K–$106K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ii-rochester-6b299d060e9c9bc81466f70e?utm_source=github-software-us)<br>[Apply Directly](https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/30-Corporate-Woods/Software-Engineer-II_R277197) |
+| **Software Architect**<br>DraftKings<br>Distributed Systems, Kafka, Go, .NET | Remote (US) | $185K–$232K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-architect-draftkings-inc-6b294193d3ad971fd3b2a963?utm_source=github-software-us)<br>[Apply Directly](https://draftkings.wd1.myworkdayjobs.com/DraftKings/job/Remote---US/Software-Architect_JR15572-1) |
 
 [← Previous](backend-2.md) · Page 3 of 3
 
-**[Browse All 48,392 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 48,178 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
