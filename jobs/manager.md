@@ -4,13 +4,13 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-1 jobs from the last 7 days, newest first. Updated 2026-12-29 00:00 UTC.
+1 jobs from the last 7 days, newest first. Updated 2026-12-29 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Supervisor, Enterprise Cyber Security Engineering**<br>Tep<br>Cybersecurity, Network Security, Cloud Security, CISSP | Tucson, AZ · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/supervisor-enterprise-cyber-security-engineering-tep-6b2aef3aa5c8bde133f26b18?utm_source=github-software-us)<br>[Apply Directly](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Downtown/Supervisor--Enterprise-Cyber-Security-Engineering_JR589) |
 
-**[Browse All 47,576 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 47,285 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
