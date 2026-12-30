@@ -4,20 +4,18 @@
 
 Mobile jobs open to people in the US: remote, hybrid and on-site.
 
-8 jobs from the last 7 days, newest first. Updated 2026-12-30 00:00 UTC.
+6 jobs from the last 7 days, newest first. Updated 2026-12-30 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Lead Software Engineer - Apple**<br>Paramount<br>Swift, iOS, Xcode, REST | San Francisco, CA · On-site | $157K–$235K | today | [Details & Match](https://jobs.codemind.site/jobs/lead-software-engineer-apple-paramount-6b34efa0901182e74ca49329?utm_source=github-software-us)<br>[Apply Directly](https://careers.paramount.com/job/San-Francisco-Lead-Software-Engineer-Apple-CA-94107/1398341800/) |
 | **Mobile Developer**<br>Fresh Consulting<br>iOS, Android, Swift, SwiftUI | Salt Lake City, UT · Hybrid | $60–$85/hr | today | [Details & Match](https://jobs.codemind.site/jobs/mobile-developer-fresh-consulting-6b34413a901182e74c9c4b67?utm_source=github-software-us)<br>[Apply Directly](https://freshconsulting.applytojob.com/apply/i5kLnZxDWi/Mobile-Developer) |
+| **Senior iOS Engineer**<br>Angel Studios<br>Swift, SwiftUI, UIKit, GraphQL | Remote (US) | $137K–$168K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-ios-engineer-angel-studios-6b3431cd901182e74c9ba338?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745683) |
 | **Lead Engineer, Software Engineering**<br>XPO<br>Android, C#, Xamarin, React Native | Ann Arbor, MI · Hybrid | — | 2d | [Details & Match](https://jobs.codemind.site/jobs/lead-engineer-software-engineering-hybrid-xpo-6b32bfd44079533ac5c3affc?utm_source=github-software-us)<br>[Apply Directly](https://jobs.xpo.com/job/Ann-Arbor-Lead-Engineer%2C-Software-Engineering-Hybrid-MI-48105/1392999500/) |
 | **iOS Engineer**<br>The New York Times<br>iOS, Swift, Unit Testing, HTML | New York, NY · Hybrid | $110K–$130K | 2d | [Details & Match](https://jobs.codemind.site/jobs/ios-engineer-the-new-york-times-6b3188d574d143f44edfdd67?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005) |
-| **Founding Mobile Engineer: React Native, iOS, Android &amp; AI Agents**<br>Big Wave Digital<br>React Native, iOS, Android, Distributed Systems | Palo Alto, CA · Hybrid | $400K | 3d | [Details & Match](https://jobs.codemind.site/jobs/founding-mobile-engineer-react-native-ios-android-ai-agents-big-wave-digital-6b323dd174d143f44ee84a14?utm_source=github-software-us)<br>[Apply Directly](https://bigwavedigital.com/jobs/founding-mobile-engineer-react-native-palo-alto/) |
-| **React Native Front End Engineer**<br>Bilt<br>React, React Native, iOS, Android | New York, NY · On-site | $180K–$240K | 6d | [Details & Match](https://jobs.codemind.site/jobs/react-native-front-end-engineer-bilt-6b2c8b823502d26fb13c3ab7?utm_source=github-software-us)<br>[Apply Directly](https://jobs.gem.com/bilt/am9icG9zdDrxlej4UATze85TW3TJQcbc) |
-| **Android Developer**<br>Gallup<br>Kotlin, MVVM, REST, Java | Omaha, NE · Hybrid | $100K–$110K | 6d | [Details & Match](https://jobs.codemind.site/jobs/android-developer-gallup-6b2c10bf4fdc1be8d0e70169?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/gallup/jobs/4552174009) |
-| **Senior Software Engineer, iOS**<br>Braze<br>Swift, TypeScript, React Native, Dart | New York, NY +3 · Hybrid | CA$154k–277k | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-ios-braze-6b2c63d53502d26fb13a3433?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/braze/jobs/8498505) |
-| **Senior Engineer, Digital Customer Journey**<br>Independence Pet Group<br>iOS, Android, React Native, React | Chicago, IL · Hybrid | $123K–$154K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-engineer-digital-customer-journey-independence-pet-group-6b2c1d73e7e46c2af8971f46?utm_source=github-software-us)<br>[Apply Directly](https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/Chicago-IL/Senior-Engineer--Digital-Customer-Journey_JR103314-1) |
+| **Founding Mobile Engineer: React Native, iOS, Android &amp; AI Agents**<br>Big Wave Digital<br>React Native, iOS, Android, Distributed Systems | Palo Alto, CA · Hybrid | $400K | 4d | [Details & Match](https://jobs.codemind.site/jobs/founding-mobile-engineer-react-native-ios-android-ai-agents-big-wave-digital-6b323dd174d143f44ee84a14?utm_source=github-software-us)<br>[Apply Directly](https://bigwavedigital.com/jobs/founding-mobile-engineer-react-native-palo-alto/) |
 
-**[Browse All 47,201 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 46,916 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 

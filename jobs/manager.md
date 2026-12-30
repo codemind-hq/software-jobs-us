@@ -4,14 +4,14 @@
 
 Manager jobs open to people in the US: remote, hybrid and on-site.
 
-2 jobs from the last 7 days, newest first. Updated 2026-12-30 00:00 UTC.
+2 jobs from the last 7 days, newest first. Updated 2026-12-30 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **VP1, Software Engin**<br>Comcast Advertising<br>Cloud, Networking, Scrum, SDLC | Reston, VA · Hybrid | $237K–$389K | today | [Details & Match](https://jobs.codemind.site/jobs/vp1-software-engin-comcast-advertising-6b33ef70901182e74c986b66?utm_source=github-software-us)<br>[Apply Directly](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/VP1--Software-Engineering-0076_R450181) |
 | **IT Infrastructure Supervisor**<br>Terracon<br>Playwright, Azure, Terraform, CloudFormation | US · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/it-infrastructure-supervisor-terracon-6b33d77e901182e74c977652?utm_source=github-software-us)<br>[Apply Directly](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4251) |
 
-**[Browse All 47,201 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 46,916 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
