@@ -4,20 +4,18 @@
 
 Backend jobs open to people in the US: remote, hybrid and on-site.
 
-106 jobs from the last 7 days, newest first. Updated 2026-12-30 12:00 UTC.
+104 jobs from the last 7 days, newest first. Updated 2026-12-31 00:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Software Engineer, Commerce Engineering**<br>Apple<br>Java, OOP, Data Modeling, Distributed Systems | Seattle, WA · On-site | $142K–$263K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-commerce-engineering-apple-6b2c16ab4fdc1be8d0e74c81?utm_source=github-software-us)<br>[Apply Directly](https://jobs.apple.com/en-us/details/200702797-3337/software-engineer-commerce-engineering) |
-| **Senior GTM Partner Systems Engineer (Salesforce)**<br>Klaviyo<br>Salesforce, Apex, GitHub, Git | Denver, CO +1 · Hybrid | $116K–$174K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-gtm-partner-systems-engineer-salesforce-klaviyo-6b2c071a4fdc1be8d0e69082?utm_source=github-software-us)<br>[Apply Directly](https://www.klaviyo.com/careers/jobs/8242557003?gh_jid=8242557003) |
-| **C#.NET APPLICATIONS DEVELOPER SENIOR**<br>Arizona Department of Administration<br>C#, .NET, Agile, JavaScript | Phoenix, AZ · Hybrid | $83K–$86K | 6d | [Details & Match](https://jobs.codemind.site/jobs/c-net-applications-developer-senior-arizona-department-of-administration-6b2c624e3502d26fb13a24bb?utm_source=github-software-us)<br>[Apply Directly](https://secure.dc4.pageuppeople.com/apply/1045/gateway/default.aspx?c=apply&lJobID=545858&lJobSourceTypeID=796&sLanguage=en-us) |
-| **Model Context Protocol (MCP) Developer**<br>Saalex<br>Python, JavaScript, TypeScript, REST | Reston, VA +2 · On-site | $155K–$205K | 6d | [Details & Match](https://jobs.codemind.site/jobs/model-context-protocol-mcp-developer-saalex-6b2c05e74fdc1be8d0e685b8?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/saalex/j/5FE7901247) |
-| **Senior Software Engineer, Go – Instant Payments**<br>Form3<br>Go, AWS, GCP, Azure | Remote (US) | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-go-instant-payments-form3-6b2bf747b803120271cca313?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/541/jobs/8998748002) |
-| **Principal Software Engineer- Quantitative Research and Investment Technology**<br>Fmr<br>Python, REST, Microservices, Oracle | Boston MA · On-site | $107K–$216K | 6d | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-quantitative-research-and-investment-technology-fmr-6b2c32a9323c3e18db769ac2?utm_source=github-software-us)<br>[Apply Directly](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/200-Seaport-Blvd-Boston-MA/Principal-Software-Engineer--Quantitative-Research-and-Investment-Technology_2137760-1) |
+| **Staff Engineer Software**<br>Paylocity<br>Distributed Systems, Observability, C#, Java | Remote (US) | $114K–$162K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-engineer-software-paylocity-6b2cd6af3502d26fb13fc494?utm_source=github-software-us)<br>[Apply Directly](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/50116) |
+| **Core Developer I (Hybrid preferred/Remote may be considered)**<br>Red Canoe Credit Union<br>JSON, GitHub, AI | Longview, WA · Hybrid | $41–$44/hr | 6d | [Details & Match](https://jobs.codemind.site/jobs/core-developer-i-hybrid-preferred-remote-may-be-considered-red-canoe-credit-unio-6b2e5fa4d51e98e30e5e8f4d?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ffce81f-6ae6-4921-a71b-52dc52d2c423&jobId=578207) |
+| **Software Engineers**<br>American Express<br>AJAX, CSS, DB2, J2EE | Phoenix, AZ · Hybrid | $157K–$175K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineers-american-express-6b2cd0a43502d26fb13f85c4?utm_source=github-software-us)<br>[Apply Directly](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018502) |
+| **Senior Software Engineer**<br>Overstory<br>Data Modeling, API, Data Pipelines, LiDAR | Remote (US) | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-overstory-6b2c78f63502d26fb13b45ad?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/overstory/a001fbdb-0ca9-4735-8e31-c1410f200c17/application) |
 
 [← Previous](backend.md) · Page 2 of 2
 
-**[Browse All 46,916 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 46,846 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
