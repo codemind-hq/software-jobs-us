@@ -4,18 +4,18 @@
 
 Backend jobs open to people in the US: remote, hybrid and on-site.
 
-104 jobs from the last 7 days, newest first. Updated 2026-12-31 00:00 UTC.
+104 jobs from the last 7 days, newest first. Updated 2026-12-31 12:00 UTC.
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Staff Engineer Software**<br>Paylocity<br>Distributed Systems, Observability, C#, Java | Remote (US) | $114K–$162K | 6d | [Details & Match](https://jobs.codemind.site/jobs/staff-engineer-software-paylocity-6b2cd6af3502d26fb13fc494?utm_source=github-software-us)<br>[Apply Directly](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/50116) |
-| **Core Developer I (Hybrid preferred/Remote may be considered)**<br>Red Canoe Credit Union<br>JSON, GitHub, AI | Longview, WA · Hybrid | $41–$44/hr | 6d | [Details & Match](https://jobs.codemind.site/jobs/core-developer-i-hybrid-preferred-remote-may-be-considered-red-canoe-credit-unio-6b2e5fa4d51e98e30e5e8f4d?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ffce81f-6ae6-4921-a71b-52dc52d2c423&jobId=578207) |
-| **Software Engineers**<br>American Express<br>AJAX, CSS, DB2, J2EE | Phoenix, AZ · Hybrid | $157K–$175K | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-engineers-american-express-6b2cd0a43502d26fb13f85c4?utm_source=github-software-us)<br>[Apply Directly](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018502) |
-| **Senior Software Engineer**<br>Overstory<br>Data Modeling, API, Data Pipelines, LiDAR | Remote (US) | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-overstory-6b2c78f63502d26fb13b45ad?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/overstory/a001fbdb-0ca9-4735-8e31-c1410f200c17/application) |
+| **Senior Ruby on Rails Engineer**<br>Capital Technology Group<br>Ruby, Rails, React, Java | Remote (US) | $120K–$150K | 6d | [Details & Match](https://jobs.codemind.site/jobs/senior-ruby-on-rails-engineer-capital-technology-group-6b2d7341d0714ef64f16d3a6?utm_source=github-software-us)<br>[Apply Directly](https://boards.greenhouse.io/capitaltg/jobs/5336708007?gh_jid=5336708007) |
+| **Associate Staff Engineer - Java Developer**<br>Nagarro<br>Java, Spring, Angular, PostgreSQL | New York, NY · Hybrid | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/associate-staff-engineer-java-developer-nagarro-6b2d55ca8168beb59c2f60f9?utm_source=github-software-us)<br>[Apply Directly](https://jobs.smartrecruiters.com/Nagarro1/744000168904809-associate-staff-engineer-java-developer?oga=true) |
+| **Java Microservices Development Lead**<br>Citi<br>Java, Spring, RabbitMQ, GitHub Copilot | JERSEY CITY, NJ +2 · Hybrid | $142K–$213K | 6d | [Details & Match](https://jobs.codemind.site/jobs/java-microservices-development-lead-citi-6b2d387b9edcd78ec53c62f7?utm_source=github-software-us)<br>[Apply Directly](https://citi.wd5.myworkdayjobs.com/2/job/Jersey-City-New-Jersey-United-States/Java-Microservices-Development-Lead_261014251/apply?source=Eightfold&src=Eightfold) |
+| **Software Integration Engineer**<br>E&amp;M Technologies<br>Authentication, SAML, Linux, OAuth | Chantilly, VA · On-site | — | 6d | [Details & Match](https://jobs.codemind.site/jobs/software-integration-engineer-e-m-technologies-inc-6b2d54758168beb59c2f4df6?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3127361) |
 
 [← Previous](backend.md) · Page 2 of 2
 
-**[Browse All 46,846 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 45,646 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ---
 
