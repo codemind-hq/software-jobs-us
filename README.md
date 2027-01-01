@@ -6,31 +6,31 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 | Jobs | |
 |:--|--:|
-| [US software jobs on CodeMind](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us) | **45,136** |
-| Jobs in this repo | **641** |
+| [US software jobs on CodeMind](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us) | **44,467** |
+| Jobs in this repo | **660** |
 
-126 remote · 165 hybrid · 350 on-site · 59 Exclusive · 66% state a salary · Updated 2027-01-01 00:00 UTC
+129 remote · 168 hybrid · 363 on-site · 54 Exclusive · 66% state a salary · Updated 2027-01-01 12:00 UTC
 
-**[Browse All 45,136 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
+**[Browse All 44,467 US Jobs →](https://jobs.codemind.site/jobs-in/united-states?utm_source=github-software-us)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-software-us)**
 
 ⭐ **Star this repo** to keep it one click away in your GitHub stars: new jobs land twice a day, each with its skills, its salary when stated, and a link to apply on the employer's own site.
 
-**This week:** 19% remote · 67% state a salary (median $158K a year) · most hiring in DevOps / SRE, Backend, Full Stack · [All statistics ↓](#hiring-statistics)
+**This week:** 19% remote · 68% state a salary (median $158K a year) · most hiring in DevOps / SRE, Backend, Full Stack · [All statistics ↓](#hiring-statistics)
 
 ## Browse
 
-**Work type:** [Remote](jobs/remote.md) 126 · [Hybrid](jobs/hybrid.md) 165 · [On-site](jobs/onsite.md) 350  
-**Level:** [Junior](jobs/junior.md) 16 · [Mid-level](jobs/mid-level.md) 43 · [Senior](jobs/senior.md) 237 · [Staff & Principal](jobs/staff.md) 109 · [Manager](jobs/manager.md) 2 · [Unspecified](jobs/level-unspecified.md) 234  
-**Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 59
+**Work type:** [Remote](jobs/remote.md) 129 · [Hybrid](jobs/hybrid.md) 168 · [On-site](jobs/onsite.md) 363  
+**Level:** [Junior](jobs/junior.md) 17 · [Mid-level](jobs/mid-level.md) 44 · [Senior](jobs/senior.md) 241 · [Staff & Principal](jobs/staff.md) 113 · [Manager](jobs/manager.md) 2 · [Unspecified](jobs/level-unspecified.md) 243  
+**Exclusive:** [Exclusive Jobs](jobs/exclusive.md) 54
 
 | Field | Jobs | Field | Jobs |
 |:--|--:|:--|--:|
-| [Backend](jobs/backend.md) | 105 | [Full Stack](jobs/fullstack.md) | 85 |
-| [Frontend](jobs/frontend.md) | 10 | [Mobile](jobs/mobile.md) | 8 |
-| [Data Engineering](jobs/data.md) | 66 | [ML / AI](jobs/ml-ai.md) | 47 |
-| [DevOps / SRE](jobs/devops.md) | 134 | [Security](jobs/security.md) | 86 |
-| [QA / Test](jobs/qa.md) | 38 | [Embedded](jobs/embedded.md) | 13 |
-| [Software Engineer](jobs/software.md) | 49 |  |  |
+| [Backend](jobs/backend.md) | 111 | [Full Stack](jobs/fullstack.md) | 86 |
+| [Frontend](jobs/frontend.md) | 11 | [Mobile](jobs/mobile.md) | 8 |
+| [Data Engineering](jobs/data.md) | 68 | [ML / AI](jobs/ml-ai.md) | 53 |
+| [DevOps / SRE](jobs/devops.md) | 138 | [Security](jobs/security.md) | 83 |
+| [QA / Test](jobs/qa.md) | 38 | [Embedded](jobs/embedded.md) | 14 |
+| [Software Engineer](jobs/software.md) | 50 |  |  |
 
 ## Related Job Boards
 
@@ -40,7 +40,22 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Cloud Software Engineer CSWE3-from a**<br>Kepora<br>React, Vite, Python, Bash | MD · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/cloud-software-engineer-cswe3-from-a-kepora-6b378c620d3a83d05f7759d4?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/kepora/92facf7a-81c1-414d-9620-74502cd212e9/application) |
+| **Senior Lead Cloud Engineer**<br>Quality Ai<br>AWS, Terraform, Infrastructure as Code, Networking | Santa Clara, CA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-lead-cloud-engineer-quality-ai-6b3784810d3a83d05f76ed49?utm_source=github-software-us)<br>[Apply Directly](https://careers.quality-ai.com/job/Santa-Clara-Senior-Lead-Cloud-Engineer-CA-95054/61215144/) |
+| **Software Engineer IV**<br>Broadcom<br>Embedded Software, RTOS, C, C++ | US · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-iv-broadcom-6b3767cb0d3a83d05f758287?utm_source=github-software-us)<br>[Apply Directly](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/Software-Engineer-IV_R028296-1) |
+| **Systems Engineer II**<br>CareSource<br>Windows Server, SQL, Linux, Ccna | Remote (US) | $63K–$100K | today | [Details & Match](https://jobs.codemind.site/jobs/systems-engineer-ii-caresource-6b3767cb0d3a83d05f758276?utm_source=github-software-us)<br>[Apply Directly](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Systems-Engineer-II_R14757) |
+| **Hybrid**<br>24-MAG<br>Python, LLM, Agentic AI, Data Pipelines | Washington, DC · Hybrid | $150K–$500K | today | [Details & Match](https://jobs.codemind.site/jobs/hybrid-forward-deployed-engineer-u-s-government-200-000-500-000-year-24-mag-6b3767b30d3a83d05f758117?utm_source=github-software-us)<br>[Apply Directly](https://www.careers-page.com/24-mag/job/RYW57X9R) |
+| **Senior Software Engineer, Growth Engineering**<br>Workiva<br>TypeScript, Java, Kotlin, PostgreSQL | Remote (US) | $111K–$180K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-growth-engineering-workiva-6b3760820d3a83d05f7540d8?utm_source=github-software-us)<br>[Apply Directly](https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/Senior-Software-Engineer--Growth-Engineering_R12849-1) |
+| **Senior Network Security Engineer**<br>RWE<br>Network Security, Firewall, VPN, SCADA | Chicago, IL · On-site | $127K–$171K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-network-security-engineer-rwe-6b3737fe0d3a83d05f73afbf?utm_source=github-software-us)<br>[Apply Directly](https://jobs.rwe.com/RWE/job/Chicago-Senior-Network-Security-Engineer-IL-60654-4704/1454323633/) |
+| **Microsoft Windows Infrastructure Engineer**<br>Lyntris<br>Windows Server, DNS, DHCP, Active Directory | San Diego, CA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/microsoft-windows-infrastructure-engineer-lyntris-6b37315c0d3a83d05f735db5?utm_source=github-software-us)<br>[Apply Directly](https://ats.rippling.com/accelintjobboardtest/jobs/1c6c0d4c-360f-4a87-88c3-a592d1ba0d7f) |
+| **IBM Cúram Application Developer**<br>AHU Technologies<br>Java, J2EE, Oracle, SQL | Washington, DC · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/ibm-curam-application-developer-ahu-technologies-inc-6b3706920d3a83d05f716b3d?utm_source=github-software-us)<br>[Apply Directly](https://ahu-technologies-inc.careerplug.com/jobs/3752875) |
+| **Senior Server Windows Engineer**<br>SAIC<br>AWS, Azure, GCP, Oracle | Washington, DC · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-server-windows-engineer-saic-6b37096c0d3a83d05f718b03?utm_source=github-software-us)<br>[Apply Directly](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620347) |
 | **Power BI &amp; Microsoft Fabric Analytics Engineer**<br>KIDDE-FENWAL<br>Power BI, Microsoft Fabric, Lakehouse, Dimensional Modeling | Ashland, MA · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/power-bi-microsoft-fabric-analytics-engineer-kidde-fenwal-6b36c2be0d3a83d05f6eaaef?utm_source=github-software-us)<br>[Apply Directly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=634315) |
+| **Senior Data Engineer**<br>The LaunchCode Foundation<br>AWS, Kubernetes, Prometheus, AWS Glue | St. Louis, MO · Hybrid | $110K–$180K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-data-engineer-the-launchcode-foundation-6b36fdc30d3a83d05f7113ff?utm_source=github-software-us)<br>[Apply Directly](https://secure10.saashr.com/ta/6193982.careers?ShowJob=738881601) |
+| **System Administrator 2-IT - Storage Engineer**<br>Oracle<br>Automation | Lee's Summit, MO · On-site | $28–$57/hr | today | [Details & Match](https://jobs.codemind.site/jobs/system-administrator-2-it-storage-engineer-oracle-6b36fcd70d3a83d05f7108a1?utm_source=github-software-us)<br>[Apply Directly](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348052) |
+| **Junior Java Developer**<br>OmegaHires<br>Java, OOP, Spring, REST | Alpharetta, GA · On-site | $23–$33/hr | today | [Details & Match](https://jobs.codemind.site/jobs/junior-java-developer-omegahires-6b3720150d3a83d05f726cb3?utm_source=github-software-us)<br>[Apply Directly](https://omegahires.applytojob.com/apply/zAHabdAKYI/Junior-Java-Developer) |
+| **Senior Java Spring Boot Microservices Engineer**<br>OmegaHires<br>Java, Spring, Microservices, REST | Alpharetta, GA · On-site | $57–$67/hr | today | [Details & Match](https://jobs.codemind.site/jobs/senior-java-spring-boot-microservices-engineer-omegahires-6b3720160d3a83d05f726cc3?utm_source=github-software-us)<br>[Apply Directly](https://omegahires.applytojob.com/apply/3izZHYtf1V/Senior-Java-Spring-Boot-Microservices-Engineer) |
+| **Principal System/Network Services Engineer**<br>Oracle<br>Terraform, Ansible, WAN, SD-WAN | Broomfield, CO · On-site | $102K–$210K | today | [Details & Match](https://jobs.codemind.site/jobs/principal-system-network-services-engineer-oracle-6b36f50f0d3a83d05f70affd?utm_source=github-software-us)<br>[Apply Directly](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349301) |
 | **ACAS Engineer**<br>ASRC Federal<br>Nessus, Network Security, Nist, IAM | Quantico, VA · Hybrid | $110K–$160K | today | [Details & Match](https://jobs.codemind.site/jobs/acas-engineer-asrc-federal-6b36e8050d3a83d05f7015ea?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33508/apply) |
 | **Information Systems Security Engineer**<br>ASRC Federal<br>Nist, Cloud, Networking, AWS | Quantico, VA · Hybrid | $110K–$141K | today | [Details & Match](https://jobs.codemind.site/jobs/information-systems-security-engineer-asrc-federal-6b36e8050d3a83d05f7015e3?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33504/apply) |
 | **Information Systems Security Engineer (ISSE) Team Lead**<br>ASRC Federal<br>AWS, Azure | Quantico, VA · On-site | $150K–$191K | today | [Details & Match](https://jobs.codemind.site/jobs/information-systems-security-engineer-isse-team-lead-asrc-federal-6b36e8050d3a83d05f7015d9?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33500/apply) |
@@ -50,10 +65,10 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **Cybersecurity Engineer (Elastic SIEM/SOAR)**<br>ASRC Federal<br>Elasticsearch, Logstash, Kibana, AWS | Fort Meade, MD · Hybrid | $125K–$160K | today | [Details & Match](https://jobs.codemind.site/jobs/cybersecurity-engineer-elastic-siem-soar-asrc-federal-6b36e8040d3a83d05f7015af?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33476/apply) |
 | **Sr. DevSecOps Engineer 5**<br>Base-2 Solutions<br>DevOps, CI/CD, Jenkins, Infrastructure as Code | Reston, VA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/sr-devsecops-engineer-5-base-2-solutions-llc-6b36e46e0d3a83d05f6ff8b4?utm_source=github-software-us)<br>[Apply Directly](https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BASESOLU&cws=37&rid=6260) |
 | **Senior Active Directory Engineer**<br>Humana<br>Active Directory, PowerShell, SQL, IAM | Remote (US) | $129K–$178K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-active-directory-engineer-humana-6b36dc760d3a83d05f6fae20?utm_source=github-software-us)<br>[Apply Directly](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Chicago-IL/Senior-Active-Directory-Engineer_R-441335) |
-| **Software Developer**<br>Clio<br>C#, .NET, SaaS, Agile | NY · Hybrid | $194K–$200K | today | [Details & Match](https://jobs.codemind.site/jobs/software-developer-clio-6b36daba0d3a83d05f6f9839?utm_source=github-software-us)<br>[Apply Directly](https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/New-York/Software-Developer_REQ-4732) |
-| **Principal Software Engineer – .NET, AWS &amp; AI**<br>Thomson Reuters<br>C#, .NET, AWS, EC2 | DC · Hybrid | $183K–$340K | today | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-net-aws-ai-thomson-reuters-6b36da1f0d3a83d05f6f8c5e?utm_source=github-software-us)<br>[Apply Directly](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Washington-District-of-Columbia/Principal-Engineer_JREQ199519) |
+| **Principal Software Engineer – .NET, AWS &amp; AI**<br>Thomson Reuters<br>C#, .NET, AWS, EC2 | Washington, DC · Hybrid | $183K–$340K | today | [Details & Match](https://jobs.codemind.site/jobs/principal-software-engineer-net-aws-ai-thomson-reuters-6b36da1f0d3a83d05f6f8c5e?utm_source=github-software-us)<br>[Apply Directly](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Washington-District-of-Columbia/Principal-Engineer_JREQ199519) |
+| **Performance Engineer**<br>Akuna Capital<br>C++, Python, Networking | Chicago, IL · On-site | $150K | today | [Details & Match](https://jobs.codemind.site/jobs/performance-engineer-akuna-capital-6b36f4e00d3a83d05f70ae52?utm_source=github-software-us)<br>[Apply Directly](https://www.akunacapital.com/careers/job/8521698/?gh_jid=8521698) |
 | **27-104: Fire Weather Testbed Cloud Developer**<br>Csusystem<br>AWS, SQS, EC2, S3 | Boulder, CO · Hybrid | $100K–$110K | today | [Details & Match](https://jobs.codemind.site/jobs/27-104-fire-weather-testbed-cloud-developer-csusystem-6b36d0f90d3a83d05f6f3205?utm_source=github-software-us)<br>[Apply Directly](https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Boulder-CO/XMLNAME-27-104--Fire-Weather-Testbed-Cloud-Developer_R2026109420-1) |
-| **Sr Full Stack-Delphi Odyssey**<br>Barclays<br>OOP, API, DevOps | Jefferson Park · On-site | $120K–$175K | today | [Details & Match](https://jobs.codemind.site/jobs/sr-full-stack-delphi-odyssey-barclays-6b36d0fb0d3a83d05f6f3226?utm_source=github-software-us)<br>[Apply Directly](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Building-400-Whippany-Campus-Jefferson-Park/Sr-Full-Stack-Delphi-Odyssey_JR-0000139052-1) |
+| **Software Engineer - Frontend**<br>CaseGuard<br>Next.js, React, TypeScript, HTML | Arlington, VA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-frontend-caseguard-6b36ecd90d3a83d05f704be2?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/caseguard/jobs/5522408008) |
 | **Software Engineer Associate**<br>SAIC<br>C#, .NET, Java, Python | Houston, TX · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-associate-saic-6b36d5040d3a83d05f6f6035?utm_source=github-software-us)<br>[Apply Directly](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620255) |
 | **Data &amp; Analytics Senior Engineer**<br>Anaplan<br>Anaplan, Python, pandas, REST | Reston, VA +1 · On-site | $112K–$145K | today | [Details & Match](https://jobs.codemind.site/jobs/data-analytics-senior-engineer-anaplan-6b36e6c60d3a83d05f700acb?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.greenhouse.io/anaplan/jobs/9004612002) |
 | **Software Quality Engineer**<br>Bastion Technologies<br>GitLab, Jira | Huntsville, AL · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-quality-engineer-bastion-technologies-6b36c94c0d3a83d05f6eef83?utm_source=github-software-us)<br>[Apply Directly](https://bastiontechnologies.applicantpro.com/jobs/4324853) |
@@ -61,6 +76,7 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **Senior Security Engineer**<br>Veeam Software<br>AWS, SAML, SCIM, Terraform | San Jose, CA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-security-engineer-veeam-software-6b36d1ba0d3a83d05f6f3cb3?utm_source=github-software-us)<br>[Apply Directly](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5084583101) |
 | **Infrastructure Software Engineer, Fleet Automation**<br>Dropbox<br>Python, Go, C++, Java | Remote (US) | $163K–$248K | today | [Details & Match](https://jobs.codemind.site/jobs/infrastructure-software-engineer-fleet-automation-dropbox-6b36d9a40d3a83d05f6f861d?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) |
 | **Software Developer I (Summer 2027 IT Boot Camper)**<br>Medical Mutual of Ohio<br>A new-graduate Software Developer I role in a 12-month IT department rotation. | Brooklyn, OH · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/software-developer-i-summer-2027-it-boot-camper-medical-mutual-of-ohio-6b36d24f0d3a83d05f6f4654?utm_source=github-software-us)<br>[Apply Directly](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42) |
+| **Senior/Principal Software Engineer - Full Stack**<br>Endurance Energy<br>Microcontrollers, Rust, CMMC, FedRAMP | Seattle, WA · On-site | $200K–$250K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-principal-software-engineer-full-stack-endurance-energy-6b36eb830d3a83d05f70396f?utm_source=github-software-us)<br>[Apply Directly](https://jobs.ashbyhq.com/endurance-energy/f8b3d108-da6f-4a91-ab44-af941793ada2/application) |
 | **Senior DevOps Engineer**<br>United Airlines<br>CI/CD, Jenkins, Teamcity, GitHub Actions | WHQ · On-site | $115K–$149K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-devops-engineer-united-airlines-6b36b7700d3a83d05f6e10dd?utm_source=github-software-us)<br>[Apply Directly](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Senior-DevOps-Engineer_WHQ00026985-2) |
 | **Cyber Hunt Engineer**<br>CACI<br>Linux | St. Louis, MO · On-site | $90K–$190K | today | [Details & Match](https://jobs.codemind.site/jobs/cyber-hunt-engineer-caci-6b36b6120d3a83d05f6e0461?utm_source=github-software-us)<br>[Apply Directly](https://searchcareers.caci.com/careers/job/1443155486233) |
 | **Space System Security Engineer**<br>Booz Allen Hamilton<br>Cybersecurity, CISSP, CISM | Houston, TX · On-site | $87K–$198K | today | [Details & Match](https://jobs.codemind.site/jobs/space-system-security-engineer-booz-allen-hamilton-6b36b5d30d3a83d05f6e022c?utm_source=github-software-us)<br>[Apply Directly](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Houston-TX/Space-System-Security-Engineer_R0255899) |
@@ -71,61 +87,45 @@ This repository contains a curated selection of up to 60% of recent eligible sof
 | **Test Engineer**<br>AnaVation<br>Selenium, Cypress, Postman, CI/CD | Huntsville, AL · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/test-engineer-anavation-6b36bb130d3a83d05f6e3f5b?utm_source=github-software-us)<br>[Apply Directly](https://jobs.lever.co/anavationllc/7239960b-ccc2-4015-a20c-6a8544edf00f/apply) |
 | **Network Infrastructure Engineer, AVP**<br>State Street<br>Cisco, SD-WAN, IPsec, BGP | Princeton, NJ · On-site | $100K–$168K | today | [Details & Match](https://jobs.codemind.site/jobs/network-infrastructure-engineer-avp-state-street-6b36a7a20d3a83d05f6d7e00?utm_source=github-software-us)<br>[Apply Directly](https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Network-Infrastructure-Engineer--AVP_R-784829) |
 | **Neo4j Engineer**<br>Amida Technology Solutions<br>NEO4J, Data Modeling | Washington, DC · Hybrid | $150K–$175K | today | [Details & Match](https://jobs.codemind.site/jobs/neo4j-engineer-amida-technology-solutions-6b36a69d0d3a83d05f6d7512?utm_source=github-software-us)<br>[Apply Directly](https://amida.isolvedhire.com/jobs/1930732) |
-| **Software and Systems Engineer, Mid**<br>Booz Allen Hamilton<br>AWS, Agile, Jira, Confluence | Chantilly, VA · On-site | $69K–$158K | today | [Details & Match](https://jobs.codemind.site/jobs/software-and-systems-engineer-mid-booz-allen-hamilton-6b36a4d70d3a83d05f6d667b?utm_source=github-software-us)<br>[Apply Directly](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Chantilly-VA/Software-and-Systems-Engineer--Mid_R0256123) |
 | **GA DOR TOSCA Platform Test Automation - Atlanta Local**<br>AiQualTest | Atlanta, GA · On-site | $43/hr | today | [Details & Match](https://jobs.codemind.site/jobs/ga-dor-tosca-platform-test-automation-atlanta-local-aiqualtest-6b36a3f90d3a83d05f6d5f2f?utm_source=github-software-us)<br>[Apply Directly](https://aiqualtest.zohorecruit.com/jobs/Careers/870041000003096001/ga-dor-tosca-platform-test-automation-atlanta-local-818945) |
-| **Senior Software Engineer**<br>Koniag Government Services<br>Java, Oracle, Jboss, SQL | Montgomery, AL · On-site | $180K–$230K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-software-engineer-koniag-government-services-6b36a1200d3a83d05f6d3fcc?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17747/apply) |
 | **QA Engineer**<br>Koniag Government Services<br>Java, Oracle, REST, SQL | Montgomery, AL · On-site | $110K–$130K | today | [Details & Match](https://jobs.codemind.site/jobs/qa-engineer-koniag-government-services-6b36a1200d3a83d05f6d3fc4?utm_source=github-software-us)<br>[Apply Directly](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17743/apply) |
 | **AI Engineer**<br>Candidate Experience site (CX)<br>Python, OOP, LLM, Machine Learning | Dallas, TX · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/ai-engineer-candidate-experience-site-cx-6b36b86b0d3a83d05f6e2037?utm_source=github-software-us)<br>[Apply Directly](https://ebhu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/7060) |
-| **Forward Deployed Software Engineer**<br>Raydar<br>Data Pipelines | Palo Alto, CA · On-site | $120K–$170K | today | [Details & Match](https://jobs.codemind.site/jobs/forward-deployed-software-engineer-raydar-6b369eef0d3a83d05f6d2c13?utm_source=github-software-us)<br>[Apply Directly](https://apply.workable.com/raydar/j/C57CE70DA8) |
-| **Senior DevOps Software Engineer**<br>Base-2 Solutions<br>Kubernetes, Elasticsearch, Kafka, CI/CD | Bethesda, MD · Hybrid | — | today | [Details & Match](https://jobs.codemind.site/jobs/senior-devops-software-engineer-base-2-solutions-llc-6b369ce60d3a83d05f6d192f?utm_source=github-software-us)<br>[Apply Directly](https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BASESOLU&cws=37&rid=6233) |
-| **Software Engineer**<br>Ardent Principles<br>Java, JavaScript, SQL, Angular | Chantilly, VA · On-site | $130K–$260K | today | [Details & Match](https://jobs.codemind.site/jobs/software-engineer-ardent-principles-6b36cf4b0d3a83d05f6f2477?utm_source=github-software-us)<br>[Apply Directly](https://ardentprinciples.pinpointhq.com/en/postings/5493e9a3-5c98-4724-8970-7ffb0b886346) |
-| **Technical Support III - QA Automation**<br>JPMorgan Chase<br>Playwright, Selenium, Cucumber, JMeter | Tampa, FL · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/technical-support-iii-qa-automation-jpmorgan-chase-6b369b9f0d3a83d05f6d0ccf?utm_source=github-software-us)<br>[Apply Directly](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210758571) |
-| **Computer Engineer**<br>TRISTAR<br>TypeScript, React, Node.js, Express.js | Bloomington, IN · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/computer-engineer-tristar-6b36b7480d3a83d05f6e0f86?utm_source=github-software-us)<br>[Apply Directly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3721410) |
-| **Lead Platform Engineer - Security**<br>Campbellsoup<br>IAM, Azure, AWS, RBAC | NJ · Hybrid | $134K–$184K | today | [Details & Match](https://jobs.codemind.site/jobs/lead-platform-engineer-security-campbellsoup-6b368d810d3a83d05f6c5fdd?utm_source=github-software-us)<br>[Apply Directly](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Lead-Platform-Engineer---Security_Req-70032) |
-| **Full Stack Java Engineer - Associate**<br>Db<br>Java, OOP, JavaScript, React | Cary · Hybrid | $85K–$118K | today | [Details & Match](https://jobs.codemind.site/jobs/full-stack-java-engineer-associate-db-6b368d320d3a83d05f6c5b5a?utm_source=github-software-us)<br>[Apply Directly](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Cary-3000-CentreGreen-Way/Full-Stack-Java-Engineer---Associate_R0459170-1) |
-| **Power BI Developer**<br>Alpha Omega Integration<br>Power BI | Vienna, VA · Hybrid | $96K–$115K | today | [Details & Match](https://jobs.codemind.site/jobs/power-bi-developer-alpha-omega-integration-llc-6b368a540d3a83d05f6c38e1?utm_source=github-software-us)<br>[Apply Directly](https://secure7.saashr.com/ta/6195637.careers?ShowJob=654825996) |
-| **Staff AI/ML Engineer**<br>CACI International<br>LLM, NLP, ETL, Python | King of Prussia, PA +1 · On-site | $99K–$207K | today | [Details & Match](https://jobs.codemind.site/jobs/staff-ai-ml-engineer-caci-international-inc-6b3689e70d3a83d05f6c3131?utm_source=github-software-us)<br>[Apply Directly](https://caci.wd1.myworkdayjobs.com/External/job/King-of-Prussia-PA-US/Staff-AI-ML-Engineer_332792-1) |
-| **Windows System Engineer**<br>GCyber<br>Windows Server, Active Directory, DNS, DHCP | Arlington, VA · On-site | — | today | [Details & Match](https://jobs.codemind.site/jobs/windows-system-engineer-gcyber-6b3689040d3a83d05f6c2509?utm_source=github-software-us)<br>[Apply Directly](https://careers.gcyber.com/apply/RhiPX7Bnxc/Windows-System-Engineer) |
-| **Senior System Engineer**<br>Belay Technologies<br>Python, Kafka, ETL, Data Ingestion | Annapolis Junction, MD · On-site | $168K–$240K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-system-engineer-belay-technologies-6b3687b30d3a83d05f6c1391?utm_source=github-software-us)<br>[Apply Directly](https://belaytechnologies.applytojob.com/apply/Beo7AWgCQY/Senior-System-Engineer) |
-| **Mid-Level Application Developer**<br>Belay Technologies<br>Linux, Assembly, Python, C++ | Fort Meade, MD · On-site | $70K–$190K | today | [Details & Match](https://jobs.codemind.site/jobs/mid-level-application-developer-belay-technologies-6b3687b30d3a83d05f6c1389?utm_source=github-software-us)<br>[Apply Directly](https://belaytechnologies.applytojob.com/apply/OgYY89xBJd/MidLevel-Application-Developer) |
-| **Senior Application Developer - Reverse Engineer**<br>Belay Technologies<br>Rust, C, C++, Python | Columbia, MD · On-site | $164K–$200K | today | [Details & Match](https://jobs.codemind.site/jobs/senior-application-developer-reverse-engineer-belay-technologies-6b3687b30d3a83d05f6c1382?utm_source=github-software-us)<br>[Apply Directly](https://belaytechnologies.applytojob.com/apply/KIQ1QAVxdg/Senior-Application-Developer-Reverse-Engineer) |
-| **Data Engineer II**<br>Northwestern Mutual<br>Python, Java, Scala, SQL | Milwaukee · On-site | $89K–$134K | today | [Details & Match](https://jobs.codemind.site/jobs/data-engineer-ii-northwestern-mutual-6b3686b60d3a83d05f6c0945?utm_source=github-software-us)<br>[Apply Directly](https://northwesternmutual.wd5.myworkdayjobs.com/CORPORATE-CAREERS/job/Milwaukee-WI-Corporate/Data-Engineer-II_JR-46562-1) |
 
-The 50 newest of 641. Browse above for the rest.
+The 50 newest of 660. Browse above for the rest.
 
 ## Exclusive Jobs
 
-Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply. [All 59 Exclusive Jobs →](jobs/exclusive.md)
+Exclusive Jobs are fresh postings from smaller employers' own career sites that CodeMind did not find on LinkedIn, Indeed or hiring.cafe. They are listed here without the employer's name: [a free CodeMind account](https://jobs.codemind.site/register?utm_source=github-software-us) shows the employer and the link to apply. [All 54 Exclusive Jobs →](jobs/exclusive.md)
 
 | Job | Location | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
+| **Senior Security Engineer**<br>AWS, PKI, Container Security, CISM | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/senior-security-engineer-6b3784800d3a83d05f76ecee?utm_source=github-software-us) |
+| **SAP Fiori Developer**<br>JavaScript, HTML, CSS, XML | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/sap-fiori-developer-6b3784870d3a83d05f76efd2?utm_source=github-software-us) |
 | **Agent Engineer**<br>TypeScript, Node.js, LLM, React Native | Remote (US) | $170K–$220K | today | [View Job](https://jobs.codemind.site/jobs/agent-engineer-6b36b88d0d3a83d05f6e227c?utm_source=github-software-us) |
 | **DevOps Engineer**<br>Rails, AWS, ECS, Kubernetes | Remote (US) | $90K–$120K | today | [View Job](https://jobs.codemind.site/jobs/devops-engineer-6b36bb540d3a83d05f6e4194?utm_source=github-software-us) |
-| **Automation Engineer**<br>TypeScript, Node.js, LLM, React Native | Remote (US) | $170K–$220K | today | [View Job](https://jobs.codemind.site/jobs/automation-engineer-6b36b1a70d3a83d05f6dd9e8?utm_source=github-software-us) |
-| **AI Enablement Engineer**<br>AI, Python, Git, Claude Code | Remote (US) | $200K–$240K | today | [View Job](https://jobs.codemind.site/jobs/ai-enablement-engineer-6b36aab60d3a83d05f6d9885?utm_source=github-software-us) |
 | **Senior AI Forward Deployed Engineer**<br>Generative AI, Machine Learning, MLOps, CI/CD | Remote (US) | — | today | [View Job](https://jobs.codemind.site/jobs/senior-ai-forward-deployed-engineer-6b368fda0d3a83d05f6c764b?utm_source=github-software-us) |
 
 ## Hiring statistics
 
-From all 1,072 software jobs open to people in the US that CodeMind read from 626 employers' own career sites in the last 7 days (this list shows a selection of them). Recounted with every update.
+From all 1,107 software jobs open to people in the US that CodeMind read from 647 employers' own career sites in the last 7 days (this list shows a selection of them). Recounted with every update.
 
 | Field | Jobs | States a salary | Median salary |
 |:--|--:|--:|--:|
-| DevOps / SRE | 220 | 67% | $155K |
-| Backend | 189 | 65% | $161K |
-| Full Stack | 140 | 69% | $162K |
-| Security | 133 | 73% | $155K |
-| Data Engineering | 111 | 64% | $140K |
-| ML / AI | 82 | 63% | $169K |
-| Software Engineer | 77 | 61% | $170K |
-| QA / Test | 55 | 67% | $128K |
-| Embedded | 32 | 72% | $163K |
-| Frontend | 19 | 74% | — |
-| Mobile | 14 | 79% | — |
+| DevOps / SRE | 231 | 67% | $155K |
+| Backend | 197 | 64% | $163K |
+| Full Stack | 144 | 69% | $162K |
+| Security | 127 | 72% | $155K |
+| Data Engineering | 117 | 65% | $145K |
+| ML / AI | 90 | 66% | $170K |
+| Software Engineer | 81 | 63% | $170K |
+| QA / Test | 53 | 75% | $129K |
+| Embedded | 34 | 71% | $163K |
+| Frontend | 20 | 70% | — |
+| Mobile | 13 | 77% | — |
 
-**Work type:** 19% remote · 25% hybrid · 55% on-site  
-**Level:** 3% junior · 6% mid-level · 37% senior · 18% staff & principal · <1% manager · 35% no stated level  
-**Salary:** 67% of jobs state one; the median stated yearly salary is $158K.
+**Work type:** 19% remote · 25% hybrid · 56% on-site  
+**Level:** 3% junior · 6% mid-level · 36% senior · 18% staff & principal · <1% manager · 36% no stated level  
+**Salary:** 68% of jobs state one; the median stated yearly salary is $158K.
 
 _Median salary: the middle of each yearly US-dollar range a posting states, shown for fields with at least 20 of them._ Salaries, skills and market trends in depth: [CodeMind Career Insights →](https://jobs.codemind.site/career-insights?utm_source=github-software-us)
 
